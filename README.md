@@ -9,7 +9,7 @@ I have opened my "Code Box" and am now storing rare code snippets and files for 
 - **[src/personal](src/personal)**: Original complex projects (e.g., `orp4`).
 - **[src/learning](src/learning)**: Personal coursework solutions and learning progress.
 - **[src/utilities](src/utilities)**: Custom tools and helper programs.
-- **[src/external](src/external)**: Third-party tools and templates preserved for context. (if applicable)
+- **[src/external](src/external)**: Third-party tools and templates preserved for context. (If applicable)
 - **[docs](docs)**: Technical research and archival findings.
 
 ## AI-Generated Code Declaration
@@ -28,7 +28,7 @@ I have opened my "Code Box" and am now storing rare code snippets and files for 
 [*H/100*](https://humangehalt.md)
 
 ## Contributing
-This project is open source, but Pull Requests are not accepted. If you wish to modify the code or add features, please Fork the repository.
+This project is open source, but Pull Requests are not accepted. If you wish to modify the code or add features, please fork the repository.
 
 ## License
 [MIT](LICENSE) © 2026 Bernhard Dorn

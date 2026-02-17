@@ -7,7 +7,7 @@ This document tracks technical discoveries and analysis results made during the 
 **Status:** Completed (2026-02-17)
 
 ### Summary of Reorganization
-The codebase was found to be a mixture of course work, vendor samples, and personal projects. It was reorganized into a clean structure for archiving:
+The codebase was found to be a mixture of coursework, vendor samples, and personal projects. It was reorganized into a clean structure for archiving:
 - **`src/personal/orp4`**: Inventory/Order system for "Müller & Maier" (Original source files, screens, and data structures).
 - **`src/utilities`**: Original tools like `BINTEC.CBL` (Log analysis) and `rsatz.cbl`.
 - **`src/learning`**: Solutions for the SGD COBOL course (1997), identified by author `DORN301639`.
@@ -42,10 +42,10 @@ To open these files, the original **Common Ground Viewer** for Windows 3.x/95/98
 **Analysis Date:** 2026-02-17
 
 ### Source Code Findings
-- **Course Work Leftovers:** 
+- **Coursework Leftovers:** 
     - `UP02.CBL` / `UP2KONST.CBL`: Solutions for SGD Lehrbrief CBL09.
     - Subdirectories `P10-4-X` and `P9-2-1` contain further exercise modules.
-- **src/utilities & Tools:** 
+- **`src/utilities` & Tools:** 
     - `ZEILEN-N.CBL` / `ZEILEN_N.CBL`: A utility for automatic line numbering of COBOL source files, authored by **Latt Christophe**.
     - `test.cbl`: A small experiment by B. Dorn (1998) to call the DOS command prompt (`command.com`) from COBOL.
 - **Data Files Mislabeled as `.CBL`:**
