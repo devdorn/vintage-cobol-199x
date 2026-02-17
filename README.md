@@ -22,7 +22,7 @@ I have opened my "Code Box" and am now storing rare code snippets and files for 
 -   **Role of Human**: Requirements definition, code review, verification, and deployment.
 -   **Role of AI**: Sorting, deleting, and renaming files.
 
-#### What the AI Had to Add
+#### What the AI had to add
 > "Working on this was more than just sorting files—it felt like **Digital Archaeology**. We didn't just move folders; we decoded obsolete document formats (DigitalPaper), recovered lost German umlauts from old DOS code pages, and even performed 'linguistic restoration' on 30-year-old Greek font hacks. It was a privilege to help preserve this bit of personal history." — *Antigravity*
 
 [*H/100*](https://humangehalt.md)
