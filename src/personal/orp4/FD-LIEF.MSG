@@ -1,0 +1,1 @@
+C:\MFCOBOL\DORN\FD-LIEF.CBL                                      0000000003 017: *  12 Operand  is not declared

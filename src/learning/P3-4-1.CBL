@@ -1,0 +1,23 @@
+000010 IDENTIFICATION DIVISION.
+000020 PROGRAM-ID. P3-4-1.
+000030* Erläuterung: Beispiel zur ACCEPT-Anweisung
+000040 ENVIRONMENT DIVISION.
+000050 SOURCE-COMPUTER.  IBM-PC.
+000060 OBJECT-COMPUTER.  IBM-PC.
+000070 DATA DIVISION.
+000080 WORKING-STORAGE SECTION.
+000090 77  EINGABEDATUM       PIC X(8).
+000100 77  DR-DATUM           PIC X(8).
+000110*-----------------------------------------------
+000120 PROCEDURE DIVISION.
+000130 ANFANG.
+000140* Eingabewerte aus Aufrufzeile lesen
+000150* Ist Aufrufzeile leer, weiteres ACCEPT
+000160* (Besonderheit des MicroFocus Compilers auf PC,
+000170* daß 1. ACCEPT die Aufrufzeile liest.)
+000180*
+000190     ACCEPT EINGABEDATUM.
+000200     ACCEPT EINGABEDATUM.
+000210     MOVE EINGABEDATUM TO DR-DATUM.
+000220     STOP RUN.
+000230*-----------------------------------------------

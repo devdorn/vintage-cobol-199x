@@ -1,0 +1,21 @@
+000010* COPY-Element PAR-ALLE.CBL
+000020* Prarameterbereich für alle
+000030* Unterprogramme
+000040
+000050 01  PAR-ALLE.
+000060     05 DIALOG-NEU           PIC X(03).
+000070     05 DIALOG-ALT           PIC X(03).
+000080     05 HILFE-NR             PIC 9(04).
+000090     05 H-UNTERTITEL         PIC X(55).
+000100     05 H-STATUSNUMMER       PIC 9(03).
+000110     05 H-STATUSZEILE        PIC X(80).
+000120     05 DATUM.
+000130        10 JAHR              PIC XX.
+000140        10 MONAT             PIC XX.
+000150        10 TAG               PIC XX.
+000160     05 H-DATUM-AKTUELL.
+000170        10 H-AKTUELL-TAG     PIC XX.
+000180        10 FILLER            PIC X.
+000190        10 H-AKTUELL-MONAT   PIC XX.
+000200        10 FILLER            PIC X.
+000210        10 H-AKTUELL-JAHR    PIC XX.

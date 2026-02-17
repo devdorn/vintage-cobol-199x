@@ -1,0 +1,36 @@
+000010* COPY-Element M000.DDS
+000020* f걊 Maske M000
+000030 01      M000-00   .
+000040     03     M000-00-0101 PIC X(0004) VALUE "M000".
+000050     03 FILLER           PIC X(0013).
+000060     03     M000-00-0118 PIC X(0042) VALUE "DEMONSTRATION EINER KO
+000070-    "NTEXTBEZOGENEN HILFE".
+000080     03 FILLER           PIC X(0013).
+000090     03     M000-00-0173 PIC X(0007) VALUE "P10-4-4".
+000100     03 FILLER           PIC X(0032).
+000110     03     M000-00-0232 PIC X(0013) VALUE "Hilfe Auswahl".
+000120     03 FILLER           PIC X(0036).
+000130     03     M000-00-0301 PIC X(0080) VALUE "컴컴컴컴컴컴컴컴컴컴컴
+000140-    "컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴".
+000150     03 FILLER           PIC X(0169).
+000160     03     M000-00-0610 PIC X(0057) VALUE "Durch die Eingabe eine
+000170-    "r bestimmten Hilfenummer k봭nen die".
+000180     03 FILLER           PIC X(0023).
+000190     03     M000-00-0710 PIC X(0056) VALUE "Hilfetexte, die in der
+000200-    " Datei HILFE.DAT gespeichert sind,".
+000210     03 FILLER           PIC X(0024).
+000220     03     M000-00-0810 PIC X(0017) VALUE "angezeigt werden.".
+000230     03 FILLER           PIC X(0303).
+000240     03     M000-00-1210 PIC X(0053) VALUE "Geben Sie hier die gew
+000250-    "걆schte Hilfenummer ein: [    ]".
+000260     03 FILLER           PIC X(0267).
+000270     03     M000-00-1610 PIC X(0054) VALUE "Bei der Eingabe der Hi
+000280-    "lfenummer 0000 wird das Programm".
+000290     03 FILLER           PIC X(0026).
+000300     03     M000-00-1710 PIC X(0008) VALUE "beendet.".
+000310     03 FILLER           PIC X(0303).
+000320     03     M000-00-2101 PIC X(0080) VALUE "컴컴컴컴컴컴컴컴컴컴컴
+000330-    "컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴컴".
+000340 01      M000-01    REDEFINES     M000-00   .
+000350     03 FILLER           PIC X(0937).
+000360     03     M000-01-1258 PIC 9(0004).

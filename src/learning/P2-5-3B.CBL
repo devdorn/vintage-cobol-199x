@@ -1,0 +1,31 @@
+000010 IDENTIFICATION DIVISION.
+000020 PROGRAM-ID. P2-5-3B.
+000030*--------------------------------------------------
+000040 ENVIRONMENT DIVISION.
+000050 CONFIGURATION SECTION.
+000060 SOURCE-COMPUTER. IBM-PC.
+000070 OBJECT-COMPUTER. IBM-PC.
+000080 SPECIAL-NAMES.
+000090   DECIMAL-POINT IS COMMA.
+000100*--------------------------------------------------
+000110* Erläuterungen:
+000120* Funktionsumkehrung von "." und "," durch die
+000130* "DECIMAL-POINT IS COMMA"-Klausel.
+000140*--------------------------------------------------
+000150 DATA DIVISION.
+000160 WORKING-STORAGE SECTION.
+000170*
+000180* Austausch der Funktionen von Punkt und Komma
+000190* Beispiel mit DECIMAL-POINT IS COMMA-Klausel
+000200*
+000210 01  S-FELD    PIC 9(5)V99.
+000220 01  D-FELD    PIC 99.999,99.
+000230*
+000240*-----------------------------------------------------
+000250 PROCEDURE DIVISION.
+000260 ANFANG.
+000270     DISPLAY "Programm: P2-5-3B".
+000280     MOVE 12345,67 TO S-FELD.
+000290     MOVE S-FELD  TO D-FELD.
+000300     DISPLAY "S: "  ">" D-FELD "<".
+000310     STOP RUN.

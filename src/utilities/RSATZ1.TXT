@@ -1,0 +1,1084 @@
+011                      D
+011                      DK
+011                      E
+011                      F
+011                      GB
+011                      GR
+011                      I
+011                      NL
+011                      P
+011  -                   -
+011  R 1                 D  In trockenem Zustand explosionsgefährlich.
+011  R 1                 DK Eksplosiv i tør tilstand.
+011  R 1                 E  Explosivo en estado seco.
+011  R 1                 F  Explosif à l'état sec.
+011  R 1                 GB Explosive when dry.
+011  R 1                 GR Eκρηκτικό  ε σηρη κητρ τη η.
+011  R 1                 I  Esplosivo allo stato secco.
+011  R 1                 NL In droge toestand ontplofbaar.
+011  R 1                 P  Explosivo no estado seco.
+011  R 10                D  Entzündlich.
+011  R 10                DK Brandfarlig.
+011  R 10                E  Inflamable.
+011  R 10                F  Inflammable.
+011  R 10                GB Flammable.
+011  R 10                GR Eª¶¤εκτ┌.
+011  R 10                I  Infiammabile.
+011  R 10                NL Ontvlambaar.
+011  R 10                P  Inflamável.
+011  R 11                D  Leichtentzündlich.
+011  R 11                DK Meget brandfarlig.
+011  R 11                E  Fácilmente inflamable.
+011  R 11                F  Facilement inflammable.
+011  R 11                GB Highly flammable.
+011  R 11                GR ╣┌¤ª εª¶¤εκτ┌.
+011  R 11                I  Facilmente infiammabile.
+011  R 11                NL Licht ontvlambaar.
+011  R 11                P  Facilmente inflamável.
+011  R 12                D  Hochentzündlich.
+011  R 12                DK Yderst brandfarlig.
+011  R 12                E  Extremadamente inflamable.
+011  R 12                F  Extrêmement inflammable.
+011  R 12                GB Extremely flammable.
+011  R 12                GR Eσηιρετικρ εª¶¤εκτ┌.
+011  R 12                I  Estremamente infiammabile.
+011  R 12                NL Zeer licht ontvlambaar.
+011  R 12                P  Extremamente inflamável.
+011  R 14                D  Reagiert heftig mit Wasser.
+011  R 14                DK Reagerer voldsomt med vand.
+011  R 14                E  Reacciona violentamente con el agua.
+011  R 14                F  Réagit violemment au contact de l'eau.
+011  R 14                GB Reacts violently with water.
+011  R 14                GR AÐτι╚ρρ ─¬ηιη ðε Ðερό.
+011  R 14                I  Reagisce violentemente con l'acqua.
+011  R 14                NL Reageert heftig met water.
+011  R 14                P  Reage violentamente em contacto com a água.
+011  R 14/15             D  Reagiert heftig mit Wasser unter Bildung hoch-              entzündlicher Gase.
+011  R 14/15             DK Reagerer voldsomt med vand under dannelse af                yderst brandfarlige gasser.
+011  R 14/15             E  Reacciona violentamente con el agua, liberando              gases extremadamente inflamables.
+011  R 14/15             F  Réagit violemment au contact de l'eau en dégageant          des gaz extrêmement inflammables.
+011  R 14/15             GB Reacts violently with water, liberating extremely           flammable gases.
+011  R 14/15             GR AÐτι╚ρρ ─¬ηιη  ε ε█η¶η ðε Ðερό εκ¤ª┌Ðτη┬ ηƒριη              εσό¯­┬ εª¶¤εκτη.
+011  R 14/15             I  Reagisce violentemente con l'acqua liberando gas            estremamente infiammabili.
+011  R 14/15             NL Reageert heftig met water en vormt daarbij zeer             ontvlambaar gas.
+011  R 14/15             P  Reage violentamente com a água libertando gases             extremamente inflamáveis.
+011  R 15                D  Reagiert mit Wasser unter Bildung hoch-                     entzündlicher Gase.
+011  R 15                DK Reagerer med vand under dannelse af yderst                  brandfarlige gasser.
+011  R 15                E  Reacciona con el agua liberando gases extrem-               adamente inflamables.
+011  R 15                F  Au contact de l'eau, dégage des gaz extrêmement             inflammables.
+011  R 15                GB Contact with water liberates extremely flammable            gases.
+011  R 15                GR ║ε ε█η¶η ðε τ┌ Ðερό εκ¤ªει εσηιρετικρ εª¶¤εκτη              ηƒριη.
+011  R 15                I  A contatto con l'acqua libera gas estremamente              infiammabili.
+011  R 15                NL Vormt zeer licht ontvlambaar gas in contact met             water.
+011  R 15                P  Em contacto com a água liberta gases extremamente           inflamáveis.
+011  R 15/29             D  Reagiert mit Wasser unter Bildung giftiger und              hochentzündlicher Gase.
+011  R 15/29             DK Reagerer med vand under dannelse af giftige og              yderst brandfarlige gasser.
+011  R 15/29             E  En contacto con el agua, libera gases tóxicos y             extremadamente inflamables.
+011  R 15/29             F  Au contact de l'eau dégage des gaz toxiques et              extrêmement inflammables.
+011  R 15/29             GB Contact with water liberates toxic, extremely               flammable gas.
+011  R 15/29             GR ║ε ε█η¶η ðε Ðερό ε¤εþ‗ερ×Ð┌Ðτηι τ┌σικρ, εσό¯­┬              εª¶¤εκτη ηƒριη.
+011  R 15/29             I  A contatto con acqua libera gas tossici e                   estremamente infiammabili.
+011  R 15/29             NL Vormt vergiftig en zeer ontvlambaar gas in contact          met water.
+011  R 15/29             P  Em contacto com a água liberta gases tóxicos e              extremamente inflamáveis.
+011  R 16                D  Explosionsgefährlich in Mischung mit brand-                 fördernden Stoffen.
+011  R 16                DK Eksplosionsfarlig ved blanding med oxiderende               stoffer.
+011  R 16                E  Puede explosionar en mezcla con substancias                 comburentes.
+011  R 16                F  Peut exploser en mélange avec des substances                comburantes.
+011  R 16                GB  Explosive when mixed with oxidizing substances.
+011  R 16                GR Eκρηκτικό ότηÐ ηÐηðι¯‗ε¬ ðε ┌σει╚­τικƒ┬ ┌þ ¬ε┬.
+011  R 16                I  Pericolo di esplosione se mescolato con sostanze            comburenti.
+011  R 16                NL Ontploffingsgevaar bij menging met oxyderende               stoffen.
+011  R 16                P  Explosivo quando misturado com substâncias                  comburentes.
+011  R 17                D  Selbstentzündlich an der Luft.
+011  R 17                DK Selvantændelig i luft.
+011  R 17                E  Se inflama espontáneamente en contacto con el aire.
+011  R 17                F  Spontanément inflammable à l'air.
+011  R 17                GB Spontaneously flammable in air.
+011  R 17                GR Aþτ┌ηÐη¶¤ƒ┼ετηι  τ┌Ð ηƒρη.
+011  R 17                I  Spontaneamente infiammabile all'aria.
+011  R 17                NL Spontaan ontvlambaar in lucht.
+011  R 17                P  Espontaneamente inflamável ao ar.
+011  R 18                D  Bei Gebrauch Bildung explosionsfähiger/leichtent-           zündlicher Dampf/Luft-Gemische möglich.
+011  R 18                DK Ved brug kan brændbare dampe/eksplosive damp-               luftblandinger dannes.
+011  R 18                E  Al usarlo pueden formarse mezclas aire-vapor                explosivas/inflamables.
+011  R 18                F  Lors de l'utilisation, formation posssible de               mélange vapeur-air inflammable/explosif.
+011  R 18                GB In use, may form flammable/explosive vapour-air             mixture.
+011  R 18                GR Kητρ τη ¯ρη η ð█┌ρε¬ Ðη  ¯ηðητ¬ ει εª¶¤εκτη/                εκρηκτικρ ðε¬┼ðητη ητð┌ª-ηƒρ┌┬.
+011  R 18                I  Durante l'uso può formare con aria miscele                  esplosive/infiammabili.
+011  R 18                NL Kan bij gebruik een ontvlambaar/ontplofbaar damp-           lluchtmengse vormen.
+011  R 18                P  Pode formar mistura vapor-ar explosiva/inflamável           durante a utilização.
+011  R 19                D  Kann explosionsfähige Peroxide bilden.
+011  R 19                DK Kan danne eksplosive peroxider.
+011  R 19                E  Puede formar peróxidos explosivos.
+011  R 19                F  Peut former des peroxydes explosifs.
+011  R 19                GB May form explosive peroxides.
+011  R 19                GR M█┌ρε¬ Ðη  ¯ηðητ¬ ει εκρηκτικρ þ█ερ┌σε¬╚ιη.
+011  R 19                I  Può formare perossidi esplosivi.
+011  R 19                NL Kan ontplofbare peroxiden vormen.
+011  R 19                P  Pode formar peróxidos explosivos.
+011  R 2                 D  Durch Schlag, Reibung, Feuer oder andere                    Zündquellen explosionsgefährlich.
+011  R 2                 DK Eksplosionsfarlig ved stød, gnidning, ild                   eller andre antændelseskilder.
+011  R 2                 E  Riesgo de explosión por choque, fricción,                   fuego u otras fuentes de ignición.
+011  R 2                 F  Risque d'explosion par le choc, la friction,                le feu ou d'autres sources d'ignition.
+011  R 2                 GB Risk of explosion by shock, friction, fire                  or other sources of ignition.
+011  R 2                 GR K¬Ð╚þÐ┌┬ εκρησε­┬ η█ό κρ┌ªρη, τρι─η, ¶­τιρ                  η ρ¤¤ε┬ █η┼ƒ┬ ηÐη¶¤ƒσε­┬.
+011  R 2                 I  Rischio di esplosione per urto, sfregamento,                fuoco o altre sorgenti d'ignizione.
+011  R 2                 NL Ontploffingsgevaar door schok, wrijving, vuur               of andere ontstekingsoorzaken.
+011  R 2                 P  Risco de explosão por choque, fricção, fogo                 ou outras fontes de ignição.
+011  R 20                D  Gesundheitsschädlich beim Einatmen.
+011  R 20                DK Farlig ved indånding.
+011  R 20                E  Nocivo per inhalación.
+011  R 20                F  Nocif par inhalation.
+011  R 20                GB Harmful by inhalation.
+011  R 20                GR E█ι─¤η─ƒ┬ ότηÐ ει █Ðƒετηι.
+011  R 20                I  Nocivo per inalazione.
+011  R 20                NL Schadelijk bij inademing.
+011  R 20                P  Nocivo por inalação.
+011  R 20/21             D  Gesundheitsschädlich beim Einatmen und bei                  Berührung mit der Haut.
+011  R 20/21             DK Farlig ved indånding og ved hudkontakt.
+011  R 20/21             E  Nocivo por inhalación y en contacto con la piel.
+011  R 20/21             F  Nocif par inhalation et par contact avec la peau.
+011  R 20/21             GB Harmful by inhalation and in contact with skin.
+011  R 20/21             GR E█ι─¤η─ƒ┬ ότηÐ ει █Ðƒετηι κηι  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011  R 20/21             I  Nocivo per inalazione e contatto con la pelle.
+011  R 20/21             NL Schadelijk bij inademing en bij aanraking met               de huid.
+011  R 20/21             P  Nocivo por inalação e em contacto com a pele.
+011  R 20/21/22          D  Gesundheitsschädlich beim Einatmen, Verschlucken            und Berührung mit der Haut.
+011  R 20/21/22          DK Farlig ved indånding, ved hudkontakt og ved                 indtagelse.
+011  R 20/21/22          E  Nocivo por inhalación, por ingestión y en contacto          con la piel.
+011  R 20/21/22          F  Nocif par inhalation, par contact avec la peau et           par ingestion.
+011  R 20/21/22          GB Harmful by inhalation, in contact with skin and if          swallowed.
+011  R 20/21/22          GR E█ι─¤η─ƒ┬ ότηÐ ει █Ðƒετηι,  ε ε█η¶η ðε τ┌ ╚ƒρðη             κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 20/21/22          I  Nocivo per inalazione, contatto con la pelle e per          ingestione.
+011  R 20/21/22          NL Schadelijk bij inademing, opname door de mond en            aanraking met de huid.
+011  R 20/21/22          P  Nocivo por inalação, em contacto com a pele e por           ingestão.
+011  R 20/22             D  Gesundheitsschädlich beim Einatmen und                      Verschlucken.
+011  R 20/22             DK Farlig ved indånding og ved indtagelse.
+011  R 20/22             E  Nocivo por inhalación y por ingestión.
+011  R 20/22             F  Nocif par inhalation et par ingestion.
+011  R 20/22             GB Harmful by inhalation and if swallowed.
+011  R 20/22             GR E█ι─¤η─ƒ┬ ότηÐ ει █Ðƒετηι κηι  ε █ερ¬█τ­ η                  κητη█ό ε­┬.
+011  R 20/22             I  Nocivo per inalazione e ingestione.
+011  R 20/22             NL Schadelijk bij inademing en opname door de mond.
+011  R 20/22             P  Nocivo por inalação e ingestão.
+011  R 21                D  Gesundheitsschädlich bei Berührung mit der Haut.
+011  R 21                DK Farlig ved hudkontakt.
+011  R 21                E  Nocivo en contacto con la piel.
+011  R 21                F  Nocif par contact avec la peau.
+011  R 21                GB Harmful in contact with skin.
+011  R 21                GR E█ι─¤η─ƒ┬  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011  R 21                I  Nocivo a contatto con la pelle.
+011  R 21                NL Schadelijk bij aanraking met de huid.
+011  R 21                P  Nocivo em contacto com a pele.
+011  R 21/22             D  Gesundheitsschädlich bei Berührung mit der Haut             und beim Verschlucken.
+011  R 21/22             DK Farlig ved hudkontakt og ved indtagelse.
+011  R 21/22             E  Nocivo en contacto con la piel y por ingestión.
+011  R 21/22             F  Nocif par contact avec la peau et par ingestion.
+011  R 21/22             GB Harmful in contact with skin and if swallowed.
+011  R 21/22             GR E█ι─¤η─ƒ┬  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η             κητη█ό ε­┬.
+011  R 21/22             I  Nocivo a contatto con la pelle e per ingestione.
+011  R 21/22             NL Schadelijk bij aanraking met de huid en bij opname          door de mond.
+011  R 21/22             P  Nocivo em contacto com a pele e por ingestão.
+011  R 22                D  Gesundheitsschädlich beim Verschlucken.
+011  R 22                DK Farlig ved indtagelse.
+011  R 22                E  Nocivo por ingestión.
+011  R 22                F  Nocif en cas d'ingestion.
+011  R 22                GB Harmful if swallowed.
+011  R 22                GR E█ι─¤η─ƒ┬  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 22                I  Nocivo per ingestione.
+011  R 22                NL Schadelijk bij opname door de mond.
+011  R 22                P  Nocivo por ingestão.
+011  R 23                D  Giftig beim Einatmen.
+011  R 23                DK Giftig ved indånding.
+011  R 23                E  Tóxico por inhalación.
+011  R 23                F  Toxique par inhalation.
+011  R 23                GB Toxic by inhalation.
+011  R 23                GR T┌σικό ότηÐ ει █Ðƒετηι.
+011  R 23                I  Tossico per inalazione.
+011  R 23                NL Vergiftig bij inademing.
+011  R 23                P  Tóxico por inalação.
+011  R 23/24             D  Giftig beim Einatmen und bei Berührung mit der              Haut.
+011  R 23/24             DK Giftig ved indånding og ved hudkontakt.
+011  R 23/24             E  Tóxico por inhalación y en contacto con la piel.
+011  R 23/24             F  Toxique par inhalation et par contact avec la peau.
+011  R 23/24             GB Toxic by inhalation and in contact with skin.
+011  R 23/24             GR T┌σικό ότηÐ ει █Ðƒετηι κηι  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011  R 23/24             I  Tossico per inalazione e contatto con la pelle.
+011  R 23/24             NL Vergiftig bij inademing en bij aanraking met de             huid.
+011  R 23/24             P  Tóxico por inalação e em contacto com a pele.
+011  R 23/24/25          D  Giftig beim Einatmen, Verschlucken und Berührung            mit der Haut.
+011  R 23/24/25          DK Giftig ved indånding, ved hudkontakt og ved                 indtagelse.
+011  R 23/24/25          E  Tóxico por inhalación, por ingestión y en contacto          con la piel.
+011  R 23/24/25          F  Toxique par inhalation, par contact avec la peau et         par ingestion.
+011  R 23/24/25          GB Toxic by inhalation, in contact with skin and if            swallowed.
+011  R 23/24/25          GR T┌σικό ότηÐ ει █Ðƒετηι,  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι             ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 23/24/25          I  Tossico per inalazione, contatto con la pelle e             per ingestione.
+011  R 23/24/25          NL Vergiftig bij inademing, opname door de mond en             aanraking met de huid.
+011  R 23/24/25          P  Tóxico por inalação, em contacto com a pele e por           ingestão.
+011  R 23/25             D  Giftig beim Einatmen und Verschlucken.
+011  R 23/25             DK Giftig ved indånding og ved indtagelse.
+011  R 23/25             E  Tóxico por inhalación y por ingestión.
+011  R 23/25             F  Toxique par inhalation et par ingestion.
+011  R 23/25             GB Toxic by inhalation and if swallowed.
+011  R 23/25             GR T┌σικό ότηÐ ει █Ðƒετηι κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 23/25             I  Tossico per inalazione e ingestione.
+011  R 23/25             NL Vergiftig bij inademing en opname door de mond.
+011  R 23/25             P  Tóxico por inalação e ingestão.
+011  R 24                D  Giftig bei Berührung mit der Haut.
+011  R 24                DK Giftig ved hudkontakt.
+011  R 24                E  Tóxico en contacto con la piel.
+011  R 24                F  Toxique par contact avec la peau.
+011  R 24                GB Toxic in contact with skin.
+011  R 24                GR T┌σικό  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011  R 24                I  Tossico a contatto con la pelle.
+011  R 24                NL Vergiftig bij aanraking met de huid.
+011  R 24                P  Tóxico em contacto com a pele.
+011  R 24/25             D  Giftig bei Berührung mit der Haut und beim                  Verschlucken.
+011  R 24/25             DK Giftig ved hudkontakt og ved indtagelse.
+011  R 24/25             E  Tóxico en contacto con la piel y por ingestión.
+011  R 24/25             F  Toxique par contact avec la peau et par ingestion.
+011  R 24/25             GB Toxic in contact with skin and if swallowed.
+011  R 24/25             GR T┌σικό  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η                κητη█ό ε­┬.
+011  R 24/25             I  Tossico a contatto con la pelle e per ingestione.
+011  R 24/25             NL Vergiftig bij aanraking met de huid en bij opname           door de mond.
+011  R 24/25             P  Tóxico em contacto com a pele e por ingestão.
+011  R 25                D  Giftig beim Verschlucken.
+011  R 25                DK Giftig ved indtagelse.
+011  R 25                E  Tóxico por ingestión.
+011  R 25                F  Toxique en cas d'ingestion.
+011  R 25                GB Toxic if swallowed.
+011  R 25                GR T┌σικό  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 25                I  Tossico per ingestione.
+011  R 25                NL Vergiftig bij opname door de mond.
+011  R 25                P  Tóxico por ingestão.
+011  R 26                D  Sehr giftig beim Einatmen.
+011  R 26                DK Meget giftig ved indånding.
+011  R 26                E  Muy tóxico por inhalación.
+011  R 26                F  Très toxique par inhalation.
+011  R 26                GB Very toxic by inhalation.
+011  R 26                GR ╣┌¤ª τ┌σικό ότηÐ ει █Ðƒετηι.
+011  R 26                I  Molto tossico per inalazione.
+011  R 26                NL Zeer vergiftig bij inademing.
+011  R 26                P  Muito tóxico por inalação.
+011  R 26/27             D  Sehr giftig beim Einatmen und bei Berührung                 mit der Haut.
+011  R 26/27             DK Meget giftig ved indånding og ved hudkontakt.
+011  R 26/27             E  Muy tóxico por inhalación y en contacto con                 la piel.
+011  R 26/27             F  Très toxique par inhalation et par contact avec             la peau.
+011  R 26/27             GB Very toxic by inhalation and in contact with skin.
+011  R 26/27             GR ╣┌¤ª τ┌σικό ότηÐ ει █Ðƒετηι κηι  ε ε█η¶η ðε τ┌              ╚ƒρðη.
+011  R 26/27             I  Molto tossico per inalazione e contatto con                 la pelle.
+011  R 26/27             NL Zeer vergiftig bij inademing en bij aanraking               met de huid.
+011  R 26/27             P  Muito tóxico por inalação e em contacto com a pele.
+011  R 26/27/28          D  Sehr giftig beim Einatmen, Verschlucken und                 Berührung mit der Haut.
+011  R 26/27/28          DK Meget giftig ved indånding, ved hudkontakt og ved           indtagelse.
+011  R 26/27/28          E  Muy tóxico por inhalación, por ingestión y en               contacto con la piel.
+011  R 26/27/28          F  Très toxique par inhalation, par contact avec la            peau et par ingestion.
+011  R 26/27/28          GB Very toxic by inhalation, in contact with skin and          if swallowed.
+011  R 26/27/28          GR ╣┌¤ª τ┌σικό ότηÐ ει █Ðƒετηι,  ε ε█η¶η ðε τ┌ ╚ƒρðη           κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 26/27/28          I  Molto tossico per inalazione, contatto con la               pelle e per ingestione.
+011  R 26/27/28          NL Zeer vergiftig bij inademing, opname door de mond           en aanraking met de huid.
+011  R 26/27/28          P  Muito tóxico por inalação, em contacto com a pele           e por ingestão.
+011  R 26/28             D  Sehr giftig beim Einatmen und Verschlucken.
+011  R 26/28             DK Meget giftig ved indånding og ved indtagelse.
+011  R 26/28             E  Muy tóxico por inhalación y por ingestión.
+011  R 26/28             F  Très toxique par inhalation et par ingestion.
+011  R 26/28             GB Very toxic by inhalation and if swallowed.
+011  R 26/28             GR ╣┌¤ª τ┌σικό ότηÐ ει █Ðƒετηι κηι  ε █ερ¬█τ­ η                κητη█ό ε­┬.
+011  R 26/28             I  Molto tossico per inalazione e per ingestione.
+011  R 26/28             NL Zeer vergiftig bij inademing en opname door                 de mond.
+011  R 26/28             P  Muito tóxico por inalação e ingestão.
+011  R 27                D  Sehr giftig bei Berührung mit der Haut.
+011  R 27                DK Meget giftig ved hudkontakt.
+011  R 27                E  Muy tóxico en contacto con la piel.
+011  R 27                F  Très toxique par contact avec la peau.
+011  R 27                GB Very toxic in contact with skin.
+011  R 27                GR ╣┌¤ª τ┌σικό  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011  R 27                I  Molto tossico a contatto con la pelle.
+011  R 27                NL Zeer vergiftig bij aanraking met de huid.
+011  R 27                P  Muito tóxico em contacto com a pele.
+011  R 27/28             D  Sehr giftig bei Berührung mit der Haut und beim             Verschlucken.
+011  R 27/28             DK Meget giftig ved hudkontakt og ved indtagelse.
+011  R 27/28             E  Muy tóxico en contacto con la piel y por ingestión.
+011  R 27/28             F  Très toxique par contact avec la peau et par                ingestion.
+011  R 27/28             GB Very toxic in contact with skin and if swallowed.
+011  R 27/28             GR ╣┌¤ª τ┌σικό  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η           κητη█ό ε­┬.
+011  R 27/28             I  Molto tossico a contatto con la pelle e per                 ingestione.
+011  R 27/28             NL Zeer vergiftig bij aanraking met de huid en bij             opname door de mond.
+011  R 27/28             P  Muito tóxico em contacto com a pele e por ingestão.
+011  R 28                D  Sehr giftig beim Verschlucken.
+011  R 28                DK Meget giftig ved indtagelse.
+011  R 28                E  Muy tóxico por ingestión.
+011  R 28                F  Très toxique en cas d'ingestion.
+011  R 28                GB Very toxic if swallowed.
+011  R 28                GR ╣┌¤ª τ┌σικό  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 28                I  Molto tossico per ingestione.
+011  R 28                NL Zeer vergiftig bij opname door de mond.
+011  R 28                P  Muito tóxico por ingestão.
+011  R 29                D  Entwickelt bei Berührung mit Wasser giftige Gase.
+011  R 29                DK Udvikler giftig gas ved kontakt med vand.
+011  R 29                E  En contacto con agua libera gases tóxicos.
+011  R 29                F  Au contact de l'eau, dégage des gaz toxique.
+011  R 29                GB Contact with water liberates toxic gas.
+011  R 29                GR ║ε ε█η¶η ðε τ┌ Ðερό ε¤εþ‗ερ×Ð┌Ðτηι τ┌σικρ ηƒριη.
+011  R 29                I  A contatto con l'acqua libera gas tossici.
+011  R 29                NL Vormt vergiftig gas in contact met water.
+011  R 29                P  Em contacto com a água liberta gases tóxicos.
+011  R 3                 D  Durch Schlag, Reibung, Feuer oder andere                    Zündquellen besonders explosionsgefährlich.
+011  R 3                 DK Meget eksplosionsfarlig ved stød, gnidning,                 ild eller andreantændelseskilder.
+011  R 3                 E  Alto riesgo de explosión por choque, fricción,              fuego u otras fuentes de ignición.
+011  R 3                 F  Grand risque d'explosion par le choc, la friction,          le feu ou d'autres sources d'ignition.
+011  R 3                 GB Extreme risk of explosion by shock, friction,               fire or other sources of ignition.
+011  R 3                 GR ╣┌¤ª ðε┼ρ¤┌┬ κ¬Ð╚þÐ┌┬ εκρησε­┬ η█ό κρ┌ª η, τρι─η,           ¶­τιρ η ρ¤¤ε┬ █η┼ƒ┬ ηÐη¶¤ƒσε­┬.
+011  R 3                 I  Elevato rischio di esplosione per urto,                     sfregamento, fuoco o altre sorgenti d'ignizione.
+011  R 3                 NL Ernstig ontploffingsgevaar door schok, wrijving,            vuur of andere ontstekingsoorzaken.
+011  R 3                 P  Grande risco de explosão por choque, fricção,               fogo ou outras fontes de ignição.
+011  R 30                D  Kann bei Gebrauch leicht entzündlich werden.
+011  R 30                DK Kan blive meget brandfarlig under brug.
+011  R 30                E  Puede inflamarse fácilmente al usarlo.
+011  R 30                F  Peut devenir facilement inflammable pendant                 l'utilisition.
+011  R 30                GB Can become highly flammable in use.
+011  R 30                GR Kητρ τη ¯ρη η ┼¬Ðετηι █┌¤ª εª¶¤εκτ┌.
+011  R 30                I  Può divenire facilmente infiammabile durante l'uso.
+011  R 30                NL Kan bij gebruik licht ontvlambaar worden.
+011  R 30                P  Pode-se tornar facilmente inflamável durante o uso.
+011  R 31                D  Entwickelt bei Berührung mit Säure giftige Gase.
+011  R 31                DK Udvikler giftig gas ved kontakt med syre.
+011  R 31                E  En contacto con ácidos libera gases tóxicos.
+011  R 31                F  Au contact d'un acide, dégage un gaz toxique.
+011  R 31                GB Contact with acids liberates toxic gas.
+011  R 31                GR ║ε ε█η¶η ðε ┌σƒη ε¤εþ‗ερ×Ð┌Ðτηι τ┌σικρ ηƒριη.
+011  R 31                I  A contatto con acidi libera gas tossico.
+011  R 31                NL Vormt vergiftige gassen in contact met zuren.
+011  R 31                P  Em contacto com ácidos liberta gases tóxicos.
+011  R 32                D  Entwickelt bei Berührung mit Säure sehr giftige             Gase.
+011  R 32                DK Udvikler meget giftig gas ved kontakt med syre.
+011  R 32                E  En contacto con ácidos libera gases muy tóxicos.
+011  R 32                F  Au contact d'un acide, dégage un gaz très toxique.
+011  R 32                GB Contact with acids liberates very toxic gas.
+011  R 32                GR ║ε ε█η¶η ðε  ┌σƒη ε¤εþ‗ερ×Ð┌Ðτηι █┌¤ª τ┌σικρ ηƒριη.
+011  R 32                I  A contatto con acidi libera gas molto tossico.
+011  R 32                NL Vormt zeer vergiftige gassen in contact met zuren.
+011  R 32                P  Em contacto com ácidos liberta gases muito tóxicos.
+011  R 33                D  Gefahr kumulativer Wirkungen.
+011  R 33                DK Kan ophobes i kroppen efter gentagen brug.
+011  R 33                E  Peligro de efectos acumulativos.
+011  R 33                F  Danger d'effets cumulatifs.
+011  R 33                GB Danger of cumulative effects.
+011  R 33                GR K¬Ð╚þÐ┌┬ η‗ρ┌ι τικ×Ð ε█ι╚ρρ ε­Ð.
+011  R 33                I  Pericolo di effetti cumulativi.
+011  R 33                NL Gevaar voor cumulatieve effecten.
+011  R 33                P  Perigo de efeitos cumulativos.
+011  R 34                D  Verursacht Verätzungen.
+011  R 34                DK Ætsningsfare.
+011  R 34                E  Provoca quemaduras.
+011  R 34                F  Provoque des brûlures.
+011  R 34                GB Causes burns.
+011  R 34                GR ╣ρ┌κη¤ε¬ ε┼κηªðητη.
+011  R 34                I  Provoca ustioni.
+011  R 34                NL Veroorzaakt brandwonden.
+011  R 34                P  Provoca queimaduras.
+011  R 35                D  Verursacht schwere Verätzungen.
+011  R 35                DK Alvorlig ætsningsfare.
+011  R 35                E  Provoca quemaduras graves.
+011  R 35                F  Provoque de graves brûlures.
+011  R 35                GB Causes severe burns.
+011  R 35                GR ╣ρ┌κη¤ε¬  ┌─ηρρ ε┼κηªðητη.
+011  R 35                I  Provoca gravi ustioni.
+011  R 35                NL Veroorzaakt ernstige brandwonden.
+011  R 35                P  Provoca queimaduras graves.
+011  R 36                D  Reizt die Augen.
+011  R 36                DK Irriterer øjnene.
+011  R 36                E  Irrita los ojos.
+011  R 36                F  Irritant pour les yeux.
+011  R 36                GB Irritating to eyes.
+011  R 36                GR Eρε‗¬╩ει τη ðρτιη.
+011  R 36                I  Irritante per gli occhi.
+011  R 36                NL Irriterend voor de ogen.
+011  R 36                P  Irritante para os olhos.
+011  R 36/37             D  Reizt die Augen und die Atmungsorgane.
+011  R 36/37             DK Irriterer øjnene og åndedrætsorganerne.
+011  R 36/37             E  Irrita los ojos y las vías respiratorias.
+011  R 36/37             F  Irritant pour les yeux et les voies respiratoires.
+011  R 36/37             GB Irritating to eyes and respiratory system.
+011  R 36/37             GR Eρε‗¬╩ει τη ðρτιη κηι τ┌ ηÐη█Ðεþ τικό  ª τηðη.
+011  R 36/37             I  Irritante per gli occhi e le vie respiratorie.
+011  R 36/37             NL Irriterend voor de ogen en de ademhalingswegen.
+011  R 36/37             P  Irritante para os olhos e vias respiratórias.
+011  R 36/37/38          D  Reizt die Augen, Atmungsorgane und die Haut.
+011  R 36/37/38          DK Irriterer øjnene, åndedrætsorganerne og huden.
+011  R 36/37/38          E  Irrita los ojos, la piel y las vías respiratorias.
+011  R 36/37/38          F  Irritant pour les yeux, les voies respiratoires et          la peau.
+011  R 36/37/38          GB Irritating to eyes, respiratory system and skin.
+011  R 36/37/38          GR Eρε‗¬╩ει τη ðρτιη, τ┌ ηÐη█Ðεþ τικό  ª τηðη κηι τ┌           ╚ƒρðη.
+011  R 36/37/38          I  Irritante per gli occhi, le vie respiratorie e la           pelle.
+011  R 36/37/38          NL Irriterend voor de ogen, de ademhalingswegen en de          huid.
+011  R 36/37/38          P  Irritante para os olhos, vias respiratórias e pele.
+011  R 36/38             D  Reizt die Augen und die Haut.
+011  R 36/38             DK Irriterer øjnene og huden.
+011  R 36/38             E  Irrita los ojos y la piel.
+011  R 36/38             F  Irritant pour les yeux et la peau.
+011  R 36/38             GB Irritating to eyes and skin.
+011  R 36/38             GR Eρε‗¬╩ει τη ðρτιη κηι τ┌ ╚ƒρðη.
+011  R 36/38             I  Irritante per gli occhi e la pelle.
+011  R 36/38             NL Irriterend voor de ogen en de huid.
+011  R 36/38             P  Irritante para os olhos e pele.
+011  R 37                D  Reizt die Atmungsorgane.
+011  R 37                DK Irriterer åndedrætsorganerne.
+011  R 37                E  Irrita las vías respiratorias.
+011  R 37                F  Irritant pour les voies respiratoires.
+011  R 37                GB Irritating to respiratory system.
+011  R 37                GR Eρε‗¬╩ει τ┌ ηÐη█Ðεþ τικό  ª τηðη.
+011  R 37                I  Irritante per le vie respiratorie.
+011  R 37                NL Irriterend voor de ademhalingswegen.
+011  R 37                P  Irritante para as vias respiratórias.
+011  R 37/38             D  Reizt die Atmungsorgane und die Haut.
+011  R 37/38             DK Irriterer åndedrætsorganerne og huden.
+011  R 37/38             E  Irrita las vías respiratorias y la piel.
+011  R 37/38             F  Irritant pour les voies respiratoires et la peau.
+011  R 37/38             GB Irritating to respiratory system and skin.
+011  R 37/38             GR Eρε‗¬╩ει τ┌ ηÐη█Ðεþ τικό  ª τηðη κηι τ┌ ╚ƒρðη.
+011  R 37/38             I  Irritante per le vie respiratorie e la pelle.
+011  R 37/38             NL Irriterend voor de ademhalingswegen en de huid.
+011  R 37/38             P  Irritante para as vias respiratórias e pele.
+011  R 38                D  Reizt die Haut.
+011  R 38                DK Irriterer huden.
+011  R 38                E  Irrita la piel.
+011  R 38                F  Irritant pour la peau.
+011  R 38                GB Irritating to skin.
+011  R 38                GR Eρε‗¬╩ει τ┌ ╚ƒρðη.
+011  R 38                I  Irritante per la pelle.
+011  R 38                NL Irriterend voor de huid.
+011  R 38                P  Irritante para a pele.
+011  R 39                D  Ernste Gefahr irreversiblen Schadens.
+011  R 39                DK Fare for varig alvorlig skade på helbred.
+011  R 39                E  Peligro de efectos irreversibles muy graves.
+011  R 39                F  Danger d'effets irréversibles très graves.
+011  R 39                GB Danger of very serious irreversible effects.
+011  R 39                GR K¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ð┌Ð¬ð­Ð ε█ι╚ρρ ε­Ð.
+011  R 39                I  Pericolo di effetti irreversibili molto gravi.
+011  R 39                NL Gevaar voor ernstige onherstelbare effecten.
+011  R 39                P  Perigo de efeitos irreversíveis muito graves.
+011  R 39/23             D  Giftig: ernste Gefahr irreversiblen Schadens durch          Einatmen.
+011  R 39/23             DK Giftig: fare for varig alvorlig skade på helbred            ved indånding.
+011  R 39/23             E  Tóxico: peligro de efectos irreversibles muy                graves por inhalación.
+011  R 39/23             F  Toxique: danger d'effets irréversibles très graves          par inhalation.
+011  R 39/23             GB Toxic: danger of very serious irreversible effects          through inhalation.
+011  R 39/23             GR T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð ε█ι╚ρρ ε­Ð            ότηÐ ει █Ðƒετηι.
+011  R 39/23             I  Tossico: pericolo di effetti irreversibili molto            gravi per inalazione.
+011  R 39/23             NL Vergiftig: gevaar voor ernstige onherstelbare               effecten bij inademing.
+011  R 39/23             P  Tóxico: perigo de efeitos irreversíveis muito               graves por inalação.
+011  R 39/23/24          D  Giftig: ernste Gefahr irreversiblen Schadens durch          Einatmen und bei Berührung mit der Haut.
+011  R 39/23/24          DK Giftig: fare for varig alvorlig skade på helbred            ved indånding og hudkontakt.
+011  R 39/23/24          E  Tóxico: peligro de efectos irreversibles muy                graves por inhalación y contacto con la piel.
+011  R 39/23/24          F  Toxique: danger d'effets irréversibles très graves          par inhalion et par contact avec la peau.
+011  R 39/23/24          GB Toxic: danger of very serious irreversible effects          through inhalation and in contact with skin.
+011  R 39/23/24          GR T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð µόÐιµ­Ð ε█ι╚ρρ ε­Ð            ότηÐ ει █Ðƒετηι κηι  ε ε█η¶η µε τ┌ ╚ƒρµη.
+011  R 39/23/24          I  Tossico: pericolo di effetti irreversibili molto            gravi per inalazione e a contatto con la pelle.
+011  R 39/23/24          NL Vergiftig: gevaar voor ernstige onherstelbare               effecten bij inademing en aanraking met de huid.
+011  R 39/23/24          P  Tóxico: perigo de efeitos irreversíveis muito               graves por inalação e em contacto com a pele.
+011  R 39/23/24/25       D  Giftig: ernste Gefahr irreversiblen Schadens durch          Einatmen, Berührung mit der Haut und durch                  Verschlucken.
+011  R 39/23/24/25       DK Giftig: fare for varig alvorlig skade på helbred            ved indånding, hudkontakt og indtagelse.
+011  R 39/23/24/25       E  Tóxico: peligro de efectos irreversibles muy                graves por inhalación, contacto con la piel e               ingestión.
+011  R 39/23/24/25       F  Toxique: danger d'effets irréversibles très graves          par inhalation, par contact avec la peau et par             ingestion.
+011  R 39/23/24/25       GB Toxic: danger of very serious irreversible effects          through inhalation, in contact with skin and if             swallowed.
+011  R 39/23/24/25       GR T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð ε█ι╚ρρ ε­Ð            ότηÐ ει █Ðƒετηι,  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε                █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 39/23/24/25       I  Tossico: pericolo di effetti irreversibili molto            gravi per inalazione, a contatto con la pelle e             per ingestione.
+011  R 39/23/24/25       NL Vergiftig: gevaar voor ernstige onherstelbare               effecten bij inademing, aanraking met de huid en            opname door de mond.
+011  R 39/23/24/25       P  Tóxico: perigo de efeitos irreversíveis muito               graves por inalação, em contacto com a pele e               por ingestão.
+011  R 39/23/25          D  Giftig: ernste Gefahr irreversiblen Schadens durch          Einatmen und durch Verschlucken.
+011  R 39/23/25          DK Giftig: fare for varig alvorlig skade på helbred            ved indånding og indtagelse.
+011  R 39/23/25          E  Tóxico: peligro de efectos irreversibles muy                graves por inhalación e ingestión.
+011  R 39/23/25          F  Toxique: danger d'effets irréversibles très graves          par inhalation et par ingestion.
+011  R 39/23/25          GB Toxic: danger of very serious irreversible effects          through inhalation and if swallowed.
+011  R 39/23/25          GR T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð ε█ι╚ρρ ε­Ð            ότηÐ ει █Ðƒετηι κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 39/23/25          I  Tossico: pericolo di effetti irreversibili molto            gravi per inalazione ed ingestione.
+011  R 39/23/25          NL Vergiftig: gevaar voor ernstige onherstelbare               effecten bij inademing en opname door de mond.
+011  R 39/23/25          P  Tóxico: perigo de efeitos irreversíveis muito               graves por inalação e ingestão.
+011  R 39/24             D  Giftig: ernste Gefahr irreversiblen Schadens bei            Berührung mit der Haut.
+011  R 39/24             DK Giftig: fare for varig alvorlig skade på helbred            ved hudkontakt.
+011  R 39/24             E  Tóxico: peligro de efectos irreversibles muy                graves por contacto con la piel.
+011  R 39/24             F  Toxique: danger d'effets irréversibles très graves          par contact avec la peau.
+011  R 39/24             GB Toxic: danger of very serious irreversible effects          in contact with skin.
+011  R 39/24             GR T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð ε█ι╚ρρ ε­Ð             ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011  R 39/24             I  Tossico: pericolo di effetti irreversibili molto            gravi a contatto con la pelle.
+011  R 39/24             NL Vergiftig: gevaar voor ernstige onherstelbare               effecten bij aanraking met de huid.
+011  R 39/24             P  Tóxico: perigo de efeitos irreversíveis muito               graves em contacto com a pele.
+011  R 39/24/25          D  Giftig: ernste Gefahr irreversiblen Schadens bei            Berührung mit der Haut und durch Verschlucken.
+011  R 39/24/25          DK Giftig: fare for varig alvorlig skade på helbred            ved hudkontakt og indtagelse.
+011  R 39/24/25          E  Tóxico: peligro de efectos irreversibles muy                graves por contacto con la piel e ingestión.
+011  R 39/24/25          F  Toxique: danger d'effets irréversibles très graves          par contact avec la peau et par ingestion.
+011  R 39/24/25          GB Toxic: danger of very serious irreversible effects          in contact with skin and if swallowed.
+011  R 39/24/25          GR T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð ε█ι╚ρρ ε­Ð             ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 39/24/25          I  Tossico: pericolo di effetti irreversibili molto            gravi a contatto con la pelle e per ingestione.
+011  R 39/24/25          NL Vergiftig: gevaar voor ernstige onherstelbare               effecten bij aanraking met de huid en opname door           de mond.
+011  R 39/24/25          P  Tóxico: perigo de efeitos irreversíveis muito               graves em contacto com a pele e por ingestão.
+011  R 39/25             D  Giftig: ernste Gefahr irreversiblen Schadens durch          Verschlucken.
+011  R 39/25             DK Giftig: fare for varig alvorlig skade på helbred            ved indtagelse.
+011  R 39/25             E  Tóxico: peligro de efectos irreversibles muy                graves por ingestión.
+011  R 39/25             F  Toxique: danger d'effets irréversibles très graves          par ingestion.
+011  R 39/25             GB Toxic: danger of very serious irreversible effects          if swallowed.
+011  R 39/25             GR T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð ε█ι╚ρρ ε­Ð             ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 39/25             I  Tossico: pericolo di effetti irreversibili molto            gravi per ingestione.
+011  R 39/25             NL Vergiftig: gevaar voor ernstige onherstelbare               effecten bij opname door de mond.
+011  R 39/25             P  Tóxico: perigo de efeitos irreversíveis muito               graves por ingestão.
+011  R 39/26             D  Sehr giftig: ernste Gefahr irreversiblen Schadens           durch Einatmen.
+011  R 39/26             DK Meget giftig: fare for varig alvorlig skade på              helbred ved indånding.
+011  R 39/26             E  Muy tóxico: peligro de efectos irreversibles muy            graves por nhalación.
+011  R 39/26             F  Très toxique: danger d'effets irréversibles très            graves par inhalation.
+011  R 39/26             GB Very toxic: danger of very serious irreversible             effects through inhalation.
+011  R 39/26             GR ╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð                  ε█ι╚ρρ ε­Ð ότηÐ ε ι █Ðƒετηι.
+011  R 39/26             I  Molto tossico: pericolo di effetti irreversibili            molto gravi per inalazione.
+011  R 39/26             NL Zeer vergiftig: gevaar voor ernstige onherstelbare          effecten bij inademing.
+011  R 39/26             P  Muito tóxico: perigo de efeitos irreversíveis               muito graves por inalação.
+011  R 39/26/27          D  Sehr giftig: ernste Gefahr irreversiblen Schadens           durch Einatmen und bei Berührung mit der Haut.
+011  R 39/26/27          DK Meget giftig: fare for varig alvorlig skade på              helbred ved indånding og hudkontakt.
+011  R 39/26/27          E  Muy tóxico: peligro de efectos irreversibles muy            graves por inhalación y contacto con la piel.
+011  R 39/26/27          F  Très toxique: danger d'effets irréversibles très            graves par inhalation et par contact avec la peau.
+011  R 39/26/27          GB Very toxic: danger of very serious irreversible             effects through inhalation and in contact with              skin.
+011  R 39/26/27          GR ╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð                  ε█ι╚ρρ ε­Ð ότηÐ ε ι █Ðƒετηι κηι  ε ε█η¶η ðε τ┌              ╚ƒρðη.
+011  R 39/26/27          I  Molto tossico: pericolo di effetti irreversibili            molto gravi per inalazione e a contatto con la              pelle.
+011  R 39/26/27          NL Zeer vergiftig: gevaar voor ernstige onherstelbare          effecten bij inademing en aanraking met de huid.
+011  R 39/26/27          P  Muito tóxico: perigo de efeitos irreversíveis               muito graves por inalação e em contacto com a               pele.
+011  R 39/26/27/28       D  Sehr giftig: ernste Gefahr irreversiblen Schadens           durch Einatmen, Berührung mit der Haut und durch            Verschlucken.
+011  R 39/26/27/28       DK Meget giftig: fare for varig alvorlig skade på              helbred ved indånding, hudkontakt og indtagelse.
+011  R 39/26/27/28       E  Muy tóxico: peligro de efectos irreversibles muy            graves por inhalación, contacto con la piel e               ingestión.
+011  R 39/26/27/28       F  Très toxique: danger d'effets irréversibles très            graves par inhalation, par contact avec la peau             et par ingestion.
+011  R 39/26/27/28       GB Very toxic: danger of very serious irreversible             effects through inhalation, in contact with skin            and if swallowed.
+011  R 39/26/27/28       GR ╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð                  ε█ι╚ρρ ε­Ð ότηÐ ει █Ðƒετηι,  ε ε█η¶η ðε τ┌                  ╚ƒρðη κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 39/26/27/28       I  Molto tossico: pericolo di effetti irreversibili            molto gravi per inalazione, a contatto con la               pelle e per ingestione.
+011  R 39/26/27/28       NL Zeer vergiftig: gevaar voor ernstige onherstelbare          effecten bij inademing, aanraking met de huid en            opname door de mond.
+011  R 39/26/27/28       P  Muito tóxico: perigo de efeitos irreversíveis               muito graves por inalação, em contacto com a pele           e por ingestão.
+011  R 39/26/28          D  Sehr giftig: ernste Gefahr irreversiblen Schadens           durch Einatmen und durch Verschlucken.
+011  R 39/26/28          DK Meget giftig: fare for varig alvorlig skade på              helbred ved indånding og indtagelse.
+011  R 39/26/28          E  Muy tóxico: peligro de efectos irreversibles muy            graves por inhalación e ingestión.
+011  R 39/26/28          F  Très toxique: danger d'effets irréversibles très            graves par inhalation et par ingestion.
+011  R 39/26/28          GB Very toxic: danger of very serious irreversible             effects through inhalation and if swallowed.
+011  R 39/26/28          GR ╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð                  ε█ι╚ρρ ε­Ð ότηÐ ει █Ðƒετηι κηι  ε █ερ¬█τ­ η                 κητη█ό ε­┬.
+011  R 39/26/28          I  Molto tossico: pericolo di effetti irreversibili            molto gravi per inalazione ed ingestione.
+011  R 39/26/28          NL Zeer vergiftig: gevaar voor ernstige onherstelbare          effecten bij inademing en opname door de mond.
+011  R 39/26/28          P  Muito tóxico: perigo de efeitos irreversíveis               muito graves por inalação e ingestão.
+011  R 39/27             D  Sehr giftig: ernste Gefahr irreversiblen Schadens           bei Berührung mit der Haut.
+011  R 39/27             DK Meget giftig: fare for varig alvorlig skade på              helbred ved hudkontakt.
+011  R 39/27             E  Muy tóxico: peligro de efectos irreversibles muy            graves por contacto con la piel.
+011  R 39/27             F  Très toxique: danger d'effets irréversibles très            graves par contact avec la peau.
+011  R 39/27             GB Very toxic: danger of very serious irreversible             effects in contact with skin.
+011  R 39/27             GR ╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð                  ε█ι╚ρρ ε­Ð  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011  R 39/27             I  Molto tossico: pericolo di effetti irreversibili            molto gravi a contatto con la pelle.
+011  R 39/27             NL Zeer vergiftig: gevaar voor ernstige onherstelbare          effecten bij aanraking met de huid.
+011  R 39/27             P  Muito tóxico: perigo de efeitos irreversíveis               muito graves em contacto com a pele.
+011  R 39/27/28          D  Sehr giftig: ernste Gefahr irreversiblen Schadens           bei Berührung mit der Haut und durch Verschlucken.
+011  R 39/27/28          DK Meget giftig: fare for varig alvorlig skade på              helbred ved hudkontakt og indtagelse.
+011  R 39/27/28          E  Muy tóxico: peligro de efectos irreversibles muy            graves por contacto con la piel e ingestión.
+011  R 39/27/28          F  Très toxique: danger d'effets irréversibles très            graves par contact avec la peau et par ingestion.
+011  R 39/27/28          GB Very toxic: danger of very serious irreversible             effects in contact with skin and if swallowed.
+011  R 39/27/28          GR ╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð                  ε█ι╚ρρ ε­Ð  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η            κητη█ό ε­┬.
+011  R 39/27/28          I  Molto tossico: pericolo di effetti irreversibili            molto gravi a contatto con la pelle e per                   ingestione.
+011  R 39/27/28          NL Zeer vergiftig: gevaar voor ernstige onherstelbare          effecten bij aanraking met de huid en opname door           de mond.
+011  R 39/27/28          P  Muito tóxico: perigo de efeitos irreversíveis               muito graves em contacto com a pele e por ingestão.
+011  R 39/28             D  Sehr giftig: ernste Gefahr irreversiblen Schadens           durch Verschlucken.
+011  R 39/28             DK Meget giftig: fare for varig alvorlig skade på              helbred ved indtagelse.
+011  R 39/28             E  Muy tóxico: peligro de efectos irreversibles muy            graves por ingestión.
+011  R 39/28             F  Très toxique: danger d'effets irréversibles très            graves par ingestion.
+011  R 39/28             GB Very toxic: danger of very serious irreversible             effects if swallowed.
+011  R 39/28             GR ╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð                  ε█ι╚ρρ ε­Ð  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 39/28             I  Molto tossico: pericolo di effetti irreversibili            molto gravi  per ingestione.
+011  R 39/28             NL Zeer vergiftig: gevaar voor ernstige onherstelbare          effecten bij opname door de mond.
+011  R 39/28             P  Muito tóxico: perigo de efeitos irreversíveis muito         graves por ingestão.
+011  R 4                 D  Bildet hochempfindliche explosionsgefährliche               Metallverbindungen.
+011  R 4                 DK Danner meget følsomme eksplosive metalforbindelser.
+011  R 4                 E  Forma compuestos metálicos explosivos muy                   sensibles.
+011  R 4                 F  Forme des composés métalliques explosifs très               sensibles.
+011  R 4                 GB Forms very sensitive explosive metallic compounds.
+011  R 4                 GR ║¯ηðητ¬╩ει █┌¤ª εþη¬ ‗ητε┬ εκρηκτικƒ┬ ðετη¤¤ικƒ┬            εÐ× ει┬.
+011  R 4                 I  Forma composti metallici esplosivi molto                    sensibili.
+011  R 4                 NL Vormt met metalen zeer gemakkelijk ontplofbare              verbindingen.
+011  R 4                 P  Forma compostos metálicos explosivos muito                  sensíveis.
+011  R 40                D  Irreversibler Schaden möglich.
+011  R 40                DK Mulighed for varig skade på helbred.
+011  R 40                E  Posibilidad de efectos irreversibles.
+011  R 40                F  Possibilité d'effets irréversibles.
+011  R 40                GB Possible risks of irreversible effects.
+011  R 40                GR ╣ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ð┌Ð¬ð­Ð ε█ι╚ρρ ε­Ð.
+011  R 40                I  Possibilità di effetti irreversibili.
+011  R 40                NL Onherstelbare effecten zijn niet uitgesloten.
+011  R 40                P  Possibilidades de efeitos irreversíveis.
+011  R 40/20             D  Gesundheitsschädlich: Möglichkeit irreversiblen             Schadens durch Einatmen.
+011  R 40/20             DK Farlig: mulighed for varig skade på helbred                 ved indånding.
+011  R 40/20             E  Nocivo: posibilidad de efectos irreversibles                por inhalación.
+011  R 40/20             F  Nocif: possibilité d'effets irréversibles                   par inhalation.
+011  R 40/20             GB Harmful: possible risk of irreversible effects              through inhalation.
+011  R 40/20             GR E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð              ότηÐ ει █Ðƒετηι.
+011  R 40/20             I  Nocivo: possibilità di effetti irreversibili per            inalazione.
+011  R 40/20             NL Schadelijk: bij inademing zijn onherstelbare                effecten niet uitgesloten.
+011  R 40/20             P  Nocivo: possibilidade de efeitos irreversíveis              por inalação.
+011  R 40/20/21          D  Gesundheitsschädlich: Möglichkeit irreversiblen             Schadens durch Einatmen und bei Berührung mit               der Haut.
+011  R 40/20/21          DK Farlig: mulighed for varig skade på helbred ved             indånding og hudkontakt.
+011  R 40/20/21          E  Nocivo: posibilidad de efectos irreversibles por            inhalación y contacto con la piel.
+011  R 40/20/21          F  Nocif: possibilité d'effets irréversibles par               inhalation et par contact avec la peau.
+011  R 40/20/21          GB Harmful: possible risk of irreversible effects              through inhalation and in contact with skin.
+011  R 40/20/21          GR E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð              ότηÐ ει █Ðƒετηι κηι  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011  R 40/20/21          I  Nocivo: possibilità di effetti irreversibili per            inalazione e a contatto con la pelle.
+011  R 40/20/21          NL Schadelijk: bij inademing en aanraking met de huid          zijn onherstelbare effecten niet uitgesloten.
+011  R 40/20/21          P  Nocivo: possibilidade de efeitos irreversíveis por          inalaçãoe em contacto com a pele.
+011  R 40/20/21/22       D  Gesundheitsschädlich: Möglichkeit irreversiblen             Schadens durch Einatmen, Berührung mit der Haut             und durch Verschlucken.
+011  R 40/20/21/22       DK Farlig: mulighed for varig skade på helbred ved             indånding, hudkontakt og indtagelse.
+011  R 40/20/21/22       E  Nocivo: posibilidad de efectos irreversibles por            inhalación, contacto con la piel e ingestión.
+011  R 40/20/21/22       F  Nocif: possibilité d'effets irréversibles par               inhalation, par contact avec la peau et par                 ingestion.
+011  R 40/20/21/22       GB Harmful: possible risk of irreversible effects              through inhalation, in contact with skin and if             swallowed.
+011  R 40/20/21/22       GR E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð              ότηÐ ει █Ðƒετηι,  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε                █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 40/20/21/22       I  Nocivo: possibilità di effetti irreversibili per            inalazione, a contatto con la pelle e per                   ingestione.
+011  R 40/20/21/22       NL Schadelijk: bij inademing, aanraking met de huid            en opname door de mond zijn onherstelbare effecten          niet uitgesloten.
+011  R 40/20/21/22       P  Nocivo: possibilidade de efeitos irreversíveis por          inalação, em contacto com a pele e por ingestão.
+011  R 40/20/22          D  Gesundheitsschädlich: Möglichkeit irreversiblen             Schadens durch Einatmen und durch Verschlucken.
+011  R 40/20/22          DK Farlig: mulighed for varig skade på helbred ved             indånding og indtagelse.
+011  R 40/20/22          E  Nocivo: posibilidad de efectos irreversibles por            inhalación e ingestión.
+011  R 40/20/22          F  Nocif: possibilité d'effets irréversibles par               inhalation et par ingestion.
+011  R 40/20/22          GB Harmful: possible risk of irreversible effects              through inhalation and if swallowed.
+011  R 40/20/22          GR E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð              ότηÐ ει █Ðƒετηι κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 40/20/22          I  Nocivo: possibilità di effetti irreversibili per            inalazione ed ingestione.
+011  R 40/20/22          NL Schadelijk: bij inademing en opname door de mond            zijn onherstelbare effecten niet uitgesloten.
+011  R 40/20/22          P  Nocivo: possibilidade de efeitos irreversíveis por          inalação e ingestão.
+011  R 40/21             D  Gesundheitsschädlich: Möglichkeit irreversiblen             Schadens bei Berührung mit der Haut.
+011  R 40/21             DK Farlig: mulighed for varig skade på helbred ved             hudkontakt.
+011  R 40/21             E  Nocivo: posibilidad de efectos irreversibles en             contacto con la piel.
+011  R 40/21             F  Nocif: possibilité d'effets irréversibles par               contact avec la peau.
+011  R 40/21             GB Harmful: possible risk of irreversible effects in           contact with skin.
+011  R 40/21             GR E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð  ε           ε█η¶η ðε τ┌ ╚ƒρðη.
+011  R 40/21             I  Nocivo: possibilità di effetti irreversibili a              contatto con la pelle.
+011  R 40/21             NL Schadelijk: bij aanraking met de huid zijn                  onherstelbare effecten niet uitgesloten.
+011  R 40/21             P  Nocivo: possibilidade de efeitos irreversíveis em           contacto com a pele.
+011  R 40/21/22          D  Gesundheitsschädlich: Möglichkeit irreversiblen             Schadens bei Berührung mit der Haut und durch               Verschlucken.
+011  R 40/21/22          DK Farlig: mulighed for varig skade på helbred ved             hudkontakt og indtagelse.
+011  R 40/21/22          E  Nocivo: posibilidad de efectos irreversibles en             contacto con la piel e ingestión.
+011  R 40/21/22          F  Nocif: possibilité d'effets irréversibles par               contact avec la peau et par ingestion.
+011  R 40/21/22          GB Harmful: possible risk of irreversible effects in           contact with skin and if swallowed.
+011  R 40/21/22          GR E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð  ε           ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 40/21/22          I  Nocivo: possibilità di effetti irreversibili a              contatto con la pelle e per ingestione.
+011  R 40/21/22          NL Schadelijk: bij aanraking met de huid en opname             door de mond zijn onherstelbare effecten niet               uitgesloten.
+011  R 40/21/22          P  Nocivo: possibilidade de efeitos irreversíveis em           contacto com a pele e por ingestão.
+011  R 40/22             D  Gesundheitsschädlich: Möglichkeit irreversiblen             Schadens durch Verschlucken.
+011  R 40/22             DK Farlig: mulighed for varig skade på helbred ved             indtagelse.
+011  R 40/22             E  Nocivo: posibilidad de efectos irreversibles por            ingestión.
+011  R 40/22             F  Nocif: possibilité d'effets irréversibles par               ingestion.
+011  R 40/22             GB Harmful: possible risk of irreversible effects if           swallowed.
+011  R 40/22             GR E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð  ε           █ερ¬█τ­ ηκητη█ό ε­┬.
+011  R 40/22             I  Nocivo: possibilità di effetti irreversibili per            ingestione.
+011  R 40/22             NL Schadelijk: bij opname door de mond zijn                    onherstelbare effecten niet uitgesloten.
+011  R 40/22             P  Nocivo: possibilidade de efeitos irreversíveis              por ingestão.
+011  R 41                D  Gefahr ernster Augenschäden.
+011  R 41                DK Risiko for alvorlig øjenskade.
+011  R 41                E  Riesgo de lesiones oculares graves.
+011  R 41                F  Risque de lésions oculaires graves.
+011  R 41                GB Risk of serious damage to eyes.
+011  R 41                GR K¬Ð╚þÐ┌┬  ┌─ηρ×Ð ┌¶‗η¤ðικ×Ð ─¤η─×Ð.
+011  R 41                I  Rischio di gravi lesioni oculari.
+011  R 41                NL Gevaar voor ernstig oogletsel.
+011  R 41                P  Risco de graves lesões oculares.
+011  R 42                D  Sensibilisierung durch Einatmen möglich.
+011  R 42                DK Kan give overfølsomhed ved indånding.
+011  R 42                E  Posibilidad de sensibilización por inhalación.
+011  R 42                F  Peut entraîner une sensibilisation par inhalation.
+011  R 42                GB May cause sensitization by inhalation.
+011  R 42                GR M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει εþηι ‗ητ┌█┌¬η η                        ότηÐ ει █Ðƒετηι.ει █Ðι.
+011  R 42                I  Può provocare sensibilizzazione per inalazione.
+011  R 42                NL Kan overgevoeligheid veroorzaken bij inademing.
+011  R 42                P  Pode causar sensibilização por inalação.
+011  R 42/43             D  Sensibilisierung durch Einatmen und Hautkontakt             möglich.
+011  R 42/43             DK Kan give overfølsomhed ved indånding og ved                 kontakt med huden.
+011  R 42/43             E  Posibilidad de sensibilización por inhalación y             en contacto con la piel.
+011  R 42/43             F  Peut entraîner une sensibilisation par inhalation           et par contact avec la peau.
+011  R 42/43             GB May cause sensitization by inhaltion and skin               contact.
+011  R 42/43             GR M█┌ρε¬ █η █ρ┌κη¤ƒ ει εþηι ‗ητ┌█┌¬η η ότηÐ                   ει █Ðƒετηι κηι  εε█η¶η ðε τ┌ ╚ƒρðη.
+011  R 42/43             I  Può provocare sensibilizzazione per inalazione              e contatto con la pelle.
+011  R 42/43             NL Kan overgevoeligheid veroorzaken bij inademing              of contact met de huid.
+011  R 42/43             P  Pode causar sensibilização por inalação e em                contacto com a pele.
+011  R 43                D  Sensibilisierung durch Hautkontakt möglich.
+011  R 43                DK Kan give overfølsomhed ved kontakt med huden.
+011  R 43                E  Posibilidad de sensibilización en contacto con la           piel.
+011  R 43                F  Peut entraîner une sensibilisation par contact avec         la peau.
+011  R 43                GB May cause sensitization by skin contact.
+011  R 43                GR M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει εþηι ‗ητ┌█┌¬η η  ε ε█η¶η ðε            τ┌ ╚ƒρðη.
+011  R 43                I  Può provocare sensibilizzazione per contatto con            la pelle.
+011  R 43                NL Kan overgevoeligheid veroorzaken bij contact met            de huid.
+011  R 43                P  Pode causar sensibilização em contacto com a pele.
+011  R 44                D  Explosionsgefahr bei Erhitzen unter Einschluß.
+011  R 44                DK Eksplosionsfarlig ved opvarmning under indeslutning.
+011  R 44                E  Riesgo de explosión al calentarlo en ambiente               confinado.
+011  R 44                F  Risque d'explosion si chauffé en ambiance confinée.
+011  R 44                GB Risk of explosion if heated under confinement.
+011  R 44                GR K¬Ð╚þÐ┌┬ εκρησε­┬ ερÐ ‗ερðηÐ‗ε¬ þ█ό █ερι┌ρι ðό.
+011  R 44                I  Rischio di esplosione per riscaldamento in                  ambiente confinato.
+011  R 44                NL Ontploffingsgevaar bij verwarming in afgesloten             toestand.
+011  R 44                P  Risco de explosão se aquecido em ambiente fechado.
+011  R 45                D  Kann Krebs erzeugen.
+011  R 45                DK Kan fremkalde kræft.
+011  R 45                E  Puede causar cáncer.
+011  R 45                F  Peut provoquer le cancer.
+011  R 45                GB May cause cancer.
+011  R 45                GR M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει κηρκ¬Ð┌.
+011  R 45                I  Può provocare il cancro.
+011  R 45                NL Kan kanker veroorzaken.
+011  R 45                P  Pode causar o cancro.
+011  R 45/22             D  Kann Krebs erzeugen./ Auch Gesundheitsschädlich             beim Verschlucken.
+011  R 46                D  Kann vererbbare Schäden verursachen.
+011  R 46                DK Kan forårsage arvelige genetiske skader.
+011  R 46                E  Puede causar alteraciones genéticas hereditarias.
+011  R 46                F  Peut provoquer des altérations génétiques                   héréditaires.
+011  R 46                GB May cause heritable genetic damage.
+011  R 46                GR M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει κ¤ηρ┌Ð┌ðικƒ┬ ┼εÐετικƒ┬ ─¤ρ─ε┬.
+011  R 46                I  Può provocare alterazioni genetiche ereditarie.
+011  R 46                NL Kan erfelijke genetische schade veroorzaken.
+011  R 46                P  Pode causar alterações genéticas hereditárias.
+011  R 48                D  Gefahr ernster Gesundheitsschäden bei längerer              Exposition.
+011  R 48                DK Alvorlig sundhedsfare ved længere tids påvirkning.
+011  R 48                E  Riesgo de efectos graves para la salud en caso de           exposición prolongada.
+011  R 48                F  Risque d'effets graves pour la santé en cas                 d'exposition prolongée.
+011  R 48                GB Danger of serious damage to health by prolonged             exposure.
+011  R 48                GR K¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη η█┌               █ηρητετηðƒÐη ƒ κ‗ε η.
+011  R 48                I  Pericolo di gravi danni per la salute in caso di            esposizione prolungata.
+011  R 48                NL Gevaar voor ernstige schade aan de gezondheid bij           langdurige blootstelling.
+011  R 48                P  Risco di efeitos graves para a saúde em caso de             exposição prolongada.
+011  R 48/20             D  Gesundheitsschädlich: Gefahr ernster Gesundheits-           schäden bei längerer Exposition durch Einatmen.
+011  R 48/20             DK Farlig: alvorlig sundhedsfare ved længere tids              påvirkning ved indånding.
+011  R 48/20             E  Nocivo: riesgo de efectos graves para la salud en           caso de exposición prolongada por inhalación.
+011  R 48/20             F  Nocif: risque d'effets graves pour la santé en cas          d'exposition prolongée par inhalation.
+011  R 48/20             GB Harmful: danger of serious damage to health by              prolonged exposure through inhalation.
+011  R 48/20             GR E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬               ª τερη η█ό █ηρ ητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι.
+011  R 48/20             I  Nocivo: pericolo di gravi danni per la salute in            caso di esposizione prolungata per inalazione.
+011  R 48/20             NL Schadelijk: gevaar voor ernstige schade aan de              gezondheid bij langdurige blootstelling bij                 inademing.
+011  R 48/20             P  Nocivo: risco de efeitos graves para a saúde em             caso de exposição prolongada por inalação.
+011  R 48/20/21          D  Gesundheitsschädlich: Gefahr ernster Gesundheits-           schäden bei längerer Exposition durch Einatmen und          durch Berührung mit der Haut.
+011  R 48/20/21          DK Farlig: alvorlig sundhedsfare ved længere tids              påvirkning ved indånding og hudkontakt.
+011  R 48/20/21          E  Nocivo: riesgo de efectos graves para la salud en           caso de exposición prolongada por inhalación y              contacto con la piel.
+011  R 48/20/21          F  Nocif: risque d'effets graves pour la santé en              cas d'exposition prolongée par inhalation et par            contact avec la peau.
+011  R 48/20/21          GB Harmful: danger of serious damage to health by              prolonged exposure through inhalation and in                contact with skin.
+011  R 48/20/21          GR E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬               ª τερη η█ό █ηρητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι              κηι  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011  R 48/20/21          I  Nocivo: pericolo di gravi danni alla salute in              caso di esposizione prolungata per inalazione e a           contatto con la pelle.
+011  R 48/20/21          NL Schadelijk: gevaar voor ernstige schade aan de              gezondheid bij langdurige blootstelling bij                 inademing en aanraking met de huid.
+011  R 48/20/21          P  Nocivo: risco de efeitos graves para a saúde em             caso de exposição prolongada por inalação e em              contacto com a pele.
+011  R 48/20/21/22       D  Gesundheitsschädlich: Gefahr ernster Gesundheits-           schäden bei längerer Exposition durch Einatmen,             Berührung mit der Haut und durch Verschlucken.
+011  R 48/20/21/22       DK Farlig: alvorlig sundhedsfare ved længere tids              påvirkning ved indånding, hudkontakt og indtagelse.
+011  R 48/20/21/22       E  Nocivo: riesgo de efectos graves para la salud en           caso de exposición prolongada por inhalación,               contacto con la piel e ingestión.
+011  R 48/20/21/22       F  Nocif: risque d'effets graves pour la santé en cas          d'exposition prolongée par inhalation, par contact          avec la peau et par ingestion.
+011  R 48/20/21/22       GB Harmful: danger of serious damage to health by              prolonged exposure through inhalation, in contact           with skin and if swallowed.
+011  R 48/20/21/22       GR E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬               ª τερη η█ό█ηρ ητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι,  ε          ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 48/20/21/22       I  Nocivo: pericolo di gravi danni alla salute in              caso di esposizione prolungata per inalazione, a            contatto con la pelle e per ingestione.
+011  R 48/20/21/22       NL Schadelijk: gevaar voor ernstige schade aan de              gezondheid bij langdurige blootstelling bij inade           ming, aanraking met de huid en opname door de mond.
+011  R 48/20/21/22       P  Nocivo: risco de efeitos graves para a saúde em             caso de exposição prolongada por inalação, em               contacto com a pele e por ingestão.
+011  R 48/20/22          D  Gesundheitsschädlich: Gefahr ernster Gesundheits-           schäden bei längerer Exposition durch Einatmen und          durch Verschlucken.
+011  R 48/20/22          DK Farlig: alvorlig sundhedsfare ved længere tids              påvirkning ved indånding og indtagelse.
+011  R 48/20/22          E  Nocivo: riesgo de efectos graves para la salud en           caso de exposición prolongada por inhalación e              ingestión.
+011  R 48/20/22          F  Nocif: risque d'effets graves pour la santé en cas          d'exposition prolongée par inhalation et par                ingestion.
+011  R 48/20/22          GB Harmful: danger of serious damage to health by              prolonged exposure through inhalation and if                swallowed.
+011  R 48/20/22          GR E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬               ª τερη η█ό █ηρητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι              κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 48/20/22          I  Nocivo: pericolo di gravi danni alla salute in              caso di esposizione prolungata per inalazione e             ingestione.
+011  R 48/20/22          NL Schadelijk: gevaar voor ernstige schade aan de              gezondheid bij langdurige blootstelling bij                 inademing en opname door de mond.
+011  R 48/20/22          P  Nocivo: risco de efeitos graves para a saúde em             caso de exposição prolongada por inalação e                 ingestão.
+011  R 48/21             D  Gesundheitsschädlich: Gefahr ernster Gesundheits-           schäden bei längerer Exposition durch Berührung             mit der Haut.
+011  R 48/21             DK Farlig: alvorlig sundhedsfare ved længere tids              påvirkning ved hudkontakt.
+011  R 48/21             E  Nocivo: riesgo de efectos graves para la salud en           caso de exposición prolongada por contacto con la           piel.
+011  R 48/21             F  Nocif: risque d'effets graves pour la santé en cas          d'exposition prolongée par contact avec la peau.
+011  R 48/21             GB Harmful: danger of serious damage to health by              prolonged exposure in contact with skin.
+011  R 48/21             GR E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬               ª τερη η█ό █ηρητετηðƒÐη ƒκ‗ε η  ε ε█η¶η ðε τ┌               ╚ƒρðη.
+011  R 48/21             I  Nocivo: pericolo di gravi danni alla salute in              caso di esposizione prolungata a contatto con               la pelle.
+011  R 48/21             NL Schadelijk: gevaar voor ernstige schade aan de              gezondheid bij langdurige blootstelling bij                 aanraking met de huid.
+011  R 48/21             P  Nocivo: risco de efeitos graves para a saúde em             caso de exposição prolongada em contacto com a              pele.
+011  R 48/21/22          D  Gesundheitsschädlich: Gefahr ernster Gesundheits-           schäden bei längerer Exposition durch Berührung             mit der Haut und durch Verschlucken.
+011  R 48/21/22          DK Farlig: alvorlig sundhedsfare ved længere tids              påvirkning ved hudkontakt og indtagelse.
+011  R 48/21/22          E  Nocivo: riesgo de efectos graves para la salud en           caso de exposición prolongada por contacto con la           piel e ingestión.
+011  R 48/21/22          F  Nocif: risque d'effets graves pour la santé en cas          d'exposition prolongée par contact avec la peau et          par ingestion.
+011  R 48/21/22          GB Harmful: danger of serious damage to health by              prolonged exposure in contact with skin and if              swallowed.
+011  R 48/21/22          GR E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬               ª τερη η█ό █ηρητετηðƒÐη ƒκ‗ε η  ε ε█η¶η ðε τ┌               ╚ƒρðη κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 48/21/22          I  Nocivo: pericolo di gravi danni alla salute in              caso di esposizione prolungata a contatto con la pelle      e per ingestione.
+011  R 48/21/22          NL Schadelijk: gevaar voor ernstige schade aan de              gezondheid bij langdurige blootstelling bij                 aanraking met de huid en opname door de mond.
+011  R 48/21/22          P  Nocivo: risco de efeitos graves para a saúde em             caso de exposição prolongada em contacto com a              pele e por ingestão.
+011  R 48/22             D  Gesundheitsschädlich: Gefahr ernster Gesundheits-           schäden bei längerer Exposition durch Verschlucken.
+011  R 48/22             DK Farlig: alvorlig sundhedsfare ved længere tids              påvirkning ved indtagelse.
+011  R 48/22             E  Nocivo: riesgo de efectos graves para la salud en           caso de exposición prolongada por ingestión.
+011  R 48/22             F  Nocif: risque d'effets graves pour la santé en cas          d'exposition prolongée par ingestion.
+011  R 48/22             GB Harmful: danger of serious damage to health by              prolonged exposure if swallowed.
+011  R 48/22             GR E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬               ª τερη η█ό █ηρητετηðƒÐη ƒκ‗ε η  ε █ερ¬█τ­ η                 κητη█ό ε­┬.
+011  R 48/22             I  Nocivo: pericolo di gravi danni alla salute in              caso di esposizione prolungata per ingestione.
+011  R 48/22             NL Schadelijk: gevaar voor ernstige schade aan de              gezondheid bij langdurige blootstelling bij                 opname door de mond.
+011  R 48/22             P  Nocivo: risco de efeitos graves para a saúde em             caso de exposição prolongada por ingestão.
+011  R 48/23             D  Giftig: Gefahr ernster Gesundheitsschäden bei               längerer Exposition durch Einatmen.
+011  R 48/23             DK Giftig: alvorlig sundhedsfare ved længere tids              påvirkning ved indånding.
+011  R 48/23             E  Tóxico: riesgo de efectos graves para la salud en           caso de exposición prolongada por inhalación.
+011  R 48/23             F  Toxique: risque d'effets graves pour la santé en            cas d'exposition prolongée par inhalation.
+011  R 48/23             GB Toxic: danger of serious damage to health by                prolonged exposure through inhalation.
+011  R 48/23             GR T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη           η█ό █ηρητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι.
+011  R 48/23             I  Tossico: pericolo di gravi danni alla salute in             caso di esposizione prolungata per inalazione.
+011  R 48/23             NL Vergiftig: gevaar voor ernstige schade aan de               gezondheid bij langdurige blootstelling bij                 inademing.
+011  R 48/23             P  Tóxico: risco de efeitos graves para a saúde em             caso de exposição prolongada por inalação.
+011  R 48/23/24          D  Giftig: Gefahr ernster Gesundheitsschäden bei               längerer Exposition durch Einatmen und durch                Berührung mit der Haut.
+011  R 48/23/24          DK Giftig: alvorlig sundhedsfare ved længere tids              påvirkning ved indånding og hudkontakt.
+011  R 48/23/24          E  Tóxico: riesgo de efectos graves para la salud en           caso de exposición prolongada por inhalación y              contacto con la piel.
+011  R 48/23/24          F  Toxique: risque d'effets graves pour la santé en            cas d'exposition prolongée par inhalation et par            contact avec la peau.
+011  R 48/23/24          GB Toxic: danger of serious damage to health by                prolonged exposure through inhalation and in                contact with skin.
+011  R 48/23/24          GR T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη           η█ό █ηρητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι κηι  ε              ε█η¶η ðε τ┌ ╚ƒρðη.
+011  R 48/23/24          I  Tossico: pericolo di gravi danni alla salute in             caso di esposizione prolungata per inalazione e a           contatto con la pelle.
+011  R 48/23/24          NL Vergiftig: gevaar voor ernstige schade aan de               gezondheid bij langdurige blootstelling bij                 inademing en aanraking met de huid.
+011  R 48/23/24          P  Tóxico: risco de efeitos graves para a saúde em             caso de exposição prolongada por inalação e em              contacto com a pele.
+011  R 48/23/24/25       D  Giftig: Gefahr ernster Gesundheitsschäden bei               längerer Exposition durch Einatmen, Berührung               mit der Haut und durch Verschlucken.
+011  R 48/23/24/25       DK Giftig: alvorlig sundhedsfare ved længere tids              påvirkning ved indånding, hudkontakt og indtagelse.
+011  R 48/23/24/25       E  Tóxico: riesgo de efectos graves para la salud en           caso de exposición prolongada por inhalación,               contacto con la piel e ingestión.
+011  R 48/23/24/25       F  Toxique: risque d'effets graves pour la santé en            cas d'exposition prolongée par inhalation, par              contact avec la peau et par ingestion.
+011  R 48/23/24/25       GB Toxic: danger of serious damage to health by                prolonged exposure through inhalation, in contact           with skin and if swallowed.
+011  R 48/23/24/25       GR T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη           η█ό █ηρητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι,  ε ε█η¶η           ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 48/23/24/25       I  Tossico: pericolo di gravi danni alla salute in             caso di esposizione prolungata per inalazione, a            contatto con la pelle e per ingestione.
+011  R 48/23/24/25       NL Vergiftig: gevaar voor ernstige schade aan de               gezondheid bij langdurige blootstelling bij inade-          ming, aanraking met de huid en opname door de mond.
+011  R 48/23/24/25       P  Tóxico: risco de efeitos graves para a saúde em             caso de exposição prolongada por inalação, em               contacto com a pele e poringestão.
+011  R 48/23/25          D  Giftig: Gefahr ernster Gesundheitsschäden bei               längerer Exposition durch Einatmen und durch                Verschlucken.
+011  R 48/23/25          DK Giftig: alvorlig sundhedsfare ved længere tids              påvirkning ved indånding og og indtagelse.
+011  R 48/23/25          E  Tóxico: riesgo de efectos graves para la salud              en caso de exposición prolongada por inhalación             e ingestión.
+011  R 48/23/25          F  Toxique: risque d'effets graves pour la santé en            cas d'exposition prolongée par inhalation et par            ingestion.
+011  R 48/23/25          GB Toxic: danger of serious damage to health by                prolonged exposure through inhalation and if                swallowed.
+011  R 48/23/25          GR T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη           η█ό █ηρητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι κηι  ε              █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 48/23/25          I  Tossico: pericolo di gravi danni alla salute in             caso di esposizione prolungata per inalazione ed            ingestione.
+011  R 48/23/25          NL Vergiftig: gevaar voor ernstige schade aan de               gezondheid bij langdurige blootstelling bij                 inademing en opname door de mond.
+011  R 48/23/25          P  Tóxico: risco de efeitos graves para a saúde em             caso de exposição prolongada por inalação e                 ingestão.
+011  R 48/24             D  Giftig: Gefahr ernster Gesundheitsschäden bei               längerer Exposition durch Berührung mit der Haut.
+011  R 48/24             DK Giftig: alvorlig sundhedsfare ved længere tids              påvirkning ved hudkontakt.
+011  R 48/24             E  Tóxico: riesgo de efectos graves para la salud en           caso de exposición prolongada por contacto con la           piel.
+011  R 48/24             F  Toxique: risque d'effets graves pour la santé en            cas d'exposition prolongée par contact avec la              peau.
+011  R 48/24             GB Toxic: danger of serious damage to health by                prolonged exposure in contact with skin.
+011  R 48/24             GR T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη           η█ό █ηρητετηðƒÐη ƒκ‗ε η  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011  R 48/24             I  Tossico: pericolo di gravi danni alla salute in             caso di esposizione prolungata a contatto con la            pelle.
+011  R 48/24             NL Vergiftig: gevaar voor ernstige schade aan de               gezondheid bij langdurige blootstelling bij                 aanraking met de huid.
+011  R 48/24             P  Tóxico: risco de efeitos graves para a saúde em             caso de exposição prolongada em contacto com a              pele.
+011  R 48/24/25          D  Giftig: Gefahr ernster Gesundheitsschäden bei               längerer Exposition durch Berührung mit der Haut            und durch Verschlucken.
+011  R 48/24/25          DK Giftig: alvorlig sundhedsfare ved længere tids              påvirkning ved hudkontakt og indtagelse.
+011  R 48/24/25          E  Tóxico: riesgo de efectos graves para la salud              en caso de exposición prolongada por contacto               con la piel e ingestión.
+011  R 48/24/25          F  Toxique: risque d'effets graves pour la santé en            cas d'exposition prolongée par contact avec la              peau et par ingestion.
+011  R 48/24/25          GB Toxic: danger of serious damage to health by                prolonged exposure in contact with skin and if              swallowed.
+011  R 48/24/25          GR T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη           η█ό █ηρητετηðƒÐη ƒκ‗ε η  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι             ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 48/24/25          I  Tossico: pericolo di gravi danni alla salute in             caso di esposizione prolungata a contatto con la            pelle e per ingestione.
+011  R 48/24/25          NL Vergiftig: gevaar voor ernstige schade aan de               gezondheid bij langdurige blootstelling bij                 aanraking met de huid en opname door de mond.
+011  R 48/24/25          P  Tóxico: risco de efeitos graves para a saúde em             caso de exposição prolongada em contacto com a              pele e por ingestão.
+011  R 48/25             D  Giftig: Gefahr ernster Gesundheitsschäden bei               längerer Exposition durch Verschlucken.
+011  R 48/25             DK Giftig: alvorlig sundhedsfare ved længere tids              påvirkning ved indtagelse.
+011  R 48/25             E  Tóxico: riesgo de efectos graves para la salud en           caso de exposición prolongada por ingestión.
+011  R 48/25             F  Toxique: risque d'effets graves pour la santé en            cas d'exposition prolongée par ingestion.
+011  R 48/25             GB Toxic: danger of serious damage to health by                prolonged exposure if swallowed.
+011  R 48/25             GR T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη           η█ό █ηρητετηðƒÐη ƒκ‗ε η  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011  R 48/25             I  Tossico: pericolo di gravi danni alla salute in             caso di esposizione prolungata per ingestione.
+011  R 48/25             NL Vergiftig: gevaar voor ernstige schade aan de               gezondheid bij langdurige blootstelling bij                 opname door de mond.
+011  R 48/25             P  Tóxico: risco de efeitos graves para a saúde em             caso de exposição prolongada por ingestão.
+011  R 49                D  Kann Krebs erzeugen beim Einatmen.
+011  R 49                DK Kan fremkalde kræft ved indånding.
+011  R 49                E  Puede causar cáncer por inhalación.
+011  R 49                F  Peut provoquer le cancer par inhalation.
+011  R 49                GB May cause cancer by inhalation.
+011  R 49                GR M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει κηρκ¬Ð┌ ότηÐ ει █Ðƒετηι.
+011  R 49                I  Può provocare il cancro per inalazione.
+011  R 49                NL Kan kanker veroorzaken bij inademing.
+011  R 49                P  Pode causar o cancro por inalação.
+011  R 5                 D  Beim Erwärmen explosionsfähig.
+011  R 5                 DK Eksplosionsfarlig ved opvarmning.
+011  R 5                 E  Peligro de explosión en caso de calentamiento.
+011  R 5                 F  Danger d'explosion sous l'action de la chaleur.
+011  R 5                 GB Heating may cause an explosion.
+011  R 5                 GR ▓ƒρðηÐ η ð█┌ρε¬ Ðη █ρ┌κη¤ƒ ει ƒκρηση.
+011  R 5                 I  Pericolo di esplosione per riscaldamento.
+011  R 5                 NL Ontploffingsgevaar door verwarming.
+011  R 5                 P  Perigo de explosão sob a acção do calor.
+011  R 50                D  Sehr giftig für Wasserorganismen.
+011  R 50                DK Meget giftig for organismer, der lever i vand.
+011  R 50                E  Muy tóxico para los organismos acuáticos.
+011  R 50                F  Très toxique pour les organismes aquatiques.
+011  R 50                GB Very toxic to aquatic organisms.
+011  R 50                GR ╣┌¤ª τ┌σικό ┼ιη τ┌þ┬ þ╚ρό─ι┌þ┬ ┌ρ┼ηÐι ð┌ª┬.
+011  R 50                I  Altamente tossico per gli organismi acquatici.
+011  R 50                NL Zeer vergiftig voor in het water levende                    organismen.
+011  R 50                P  Muito tóxico para organismos aquáticos.
+011  R 50/53             D  Sehr giftig für Wasserorganismen, kann in                   Gewässern längerfristig schädliche Wirkungen haben.
+011  R 50/53             DK Meget giftig for organismer, der lever i vand; kan          forårsage uønskede langtidsvirkninger i                     vandmiljøet.
+011  R 50/53             E  Muy tóxico para los organismos acuáticos, puede             provocar a largo plazo efectos negativos en el              medio ambiente acuático.
+011  R 50/53             F  Très toxique pour les organismes aquatiques, peut           entraîner des effets néfastes à long terme pour             l'environnement aquatique.
+011  R 50/53             GB Very toxic to aquatic organisms, may cause long-            term adverse effects in the aquatic environment.
+011  R 50/53             GR ╣┌¤ª τ┌σικό ┼ιη τ┌þ┬ þ╚ρό─ι┌þ┬ ┌ρ┼ηÐι ð┌ª┬, ð█┌ρε¬          Ðη █ρ┌κη¤ƒ ει ðηκρ┌¯ρόÐιε┬ ╚þ ðεÐε¬┬ ε█ι█τ× ει┬              τ┌ þ╚ρτιÐ┌ █ερι─ρ¤¤┌Ð.
+011  R 50/53             I  Altamente tossico per gli organismi acquatici, può          provocare a lungo termine effetti negativi per              l'ambiente acquatico.
+011  R 50/53             NL Zeer vergiftig voor in het water levende                    organismen; kan in het aquatisch milieu op lange            termijn schadelijke effecten veroorzaken.
+011  R 50/53             P  Muito tóxico para os organismos aquáticos, podendo          causar efeitos nefastos a longo prazo no ambiente           aquático.
+011  R 51                D  Giftig für Wasserorganismen.
+011  R 51                DK Giftig for organismer, der lever i vand.
+011  R 51                E  Tóxico para los organismos acuáticos.
+011  R 51                F  Toxique pour les organismes aquatiques.
+011  R 51                GB Toxic to aquatic organisms.
+011  R 51                GR T┌σικό ┼ιη τ┌þ┬ þ╚ρό─ι┌þ┬ ┌ρ┼ηÐι ð┌ª┬.
+011  R 51                I  Tossico per gli organismi acquatici.
+011  R 51                NL Vergiftig voor in het water levende organismen.
+011  R 51                P  Tóxico para os organismos aquáticos.
+011  R 51/53             D  Giftig für Wasserorganismen, kann in Gewässern              längerfristig schädliche Wirkungen haben.
+011  R 51/53             DK Giftig for organismer, der lever i vand; kan                forårsage uønskede langtidsvirkninger i                     vandmiljøet.
+011  R 51/53             E  Tóxico para los organismos acuáticos, puede                 provocar a largo plazo efectos negativos en el              medio ambiente acuático.
+011  R 51/53             F  Toxique pour les organismes aquatiques, peut                entraîner des effets néfastes à long terme pour             l'environnement aquatique.
+011  R 51/53             GB Toxic to aquatic organisms, may cause long-term             adverse effects in the aquatic environment.
+011  R 51/53             GR T┌σικό ┼ιη τ┌þ┬ þ╚ρό─ι┌þ┬ ┌ρ┼ηÐι ð┌ª┬, ð█┌ρε¬ Ðη            █ρ┌κη¤ƒ ειðηκρ┌¯ρόÐιε┬ ╚þ ðεÐε¬┬ ε█ι█τ× ει┬  τ┌             þ╚ρτιÐ┌ █ερι─ρ¤¤┌Ð.
+011  R 51/53             I  Tossico per gli organismi acquatici, può provocare          a lungo termine effetti negativi per l'ambiente             acquatico.
+011  R 51/53             NL Vergiftig voor in het water levende organismen;             kan in het aquatisch milieu op lange termijn                schadelijke effecten veroorzaken.
+011  R 51/53             P  Tóxico para os organismos aquáticos, podendo                causar efeitos nefastos a longo prazo no ambiente           aquático.
+011  R 52                D  Schädlich für Wasserorganismen.
+011  R 52                DK Skadelig for organismer, der lever i vand.
+011  R 52                E  Nocivo para los organismos acuáticos.
+011  R 52                F  Nocif pour les organismes aquatiques.
+011  R 52                GB Harmful to aquatic organisms.
+011  R 52                GR E█ι─¤η─ƒ┬ ┼ιη τ┌þ┬ þ╚ρό─ι┌þ┬ ┌ρ┼ηÐι ð┌ª┬.
+011  R 52                I  Nocivo per gli organismi acquatici.
+011  R 52                NL Schadelijk voor in het water levende organismen.
+011  R 52                P  Nocivo para os organismos aquáticos.
+011  R 52/53             D  Schädlich für Wasserorganismen, kann in Gewässern           längerfristig schädliche Wirkungen haben.
+011  R 52/53             DK Skadelig for organismer, der lever i vand; kan              forårsage uønskede langtidsvirkninger i                     vandmiljøet.
+011  R 52/53             E  Nocivo para los organismos acuáticos, puede                 provocar a largo plazo efectos negativos en el              medio ambiente acuático.
+011  R 52/53             F  Nocif pour les organismes aquatiques, peut                  entraîner des effets néfastes à long terme pour             l'environnement aquatique.
+011  R 52/53             GB Harmful to aquatic organisms, may cause long-term           adverse effects in the aquatic environment.
+011  R 52/53             GR E█ι─¤η─ƒ┬ ┼ιη τ┌þ┬ þ╚ρό─ι┌þ┬ ┌ρ┼ηÐι ð┌ª┬, ð█┌ρε¬            Ðη █ρ┌κη¤ƒ ει ðηκρ┌¯ρόÐιε┬ ╚þ ðεÐε¬┬ ε█ι█τ× ει┬              τ┌ þ╚ρτιÐ┌ █ερι─ρ¤¤┌Ð.
+011  R 52/53             I  Nocivo per gli organismi acquatici, può provocare           a lungo termine effetti negativi per l'ambiente             acquatico.
+011  R 52/53             NL Schadelijk voor in het water levende organismen;            kan in het aquatisch milieu op lange termijn                schadelijke effecten veroorzaken.
+011  R 52/53             P  Nocivo para os organismos aquáticos, podendo                causar efeitos nefastos a longo prazo no ambiente           aquático.
+011  R 53                D  Kann in Gewässern längerfristig schädliche Wirkungen        haben.
+011  R 53                DK Kan forårsage uønskede langtidsvirkninger i                 vandmiljøet.
+011  R 53                E  Puede provocar a largo plazo efectos negativos en           el medio ambiente acuático.
+011  R 53                F  Peut entraîner des effets néfastes à long terme             pour l'environnement aquatique.
+011  R 53                GB May cause long-term adverse effects in the aquatic          environment.
+011  R 53                GR M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει ðηκρ┌¯ρόÐιε┬                           ╚þ ðεÐε¬┬ ε█ι█τ× ει┬  τ┌ þ╚ρτιÐ┌ █ερι─ρ¤¤┌Ð.
+011  R 53                I  Può provocare a lungo termine effetti negativi per          l'ambiente acquatico.
+011  R 53                NL Kan in het aquatisch milieu op lange termijn                schadelijke effecten veroorzaken.
+011  R 53                P  Pode causar efeitos nefastos a longo prazo no               ambiente aquático.
+011  R 54                D  Giftig für Pflanzen.
+011  R 54                DK Giftig for planter.
+011  R 54                E  Tóxico para la flora.
+011  R 54                F  Toxique pour la flore.
+011  R 54                GB Toxic to flora.
+011  R 54                GR T┌σικό ┼ιη τη ¯¤­ρ¬╚η.
+011  R 54                I  Tossico per la flora.
+011  R 54                NL Vergiftig voor planten.
+011  R 54                P  Tóxico para a flora.
+011  R 55                D  Giftig für Tiere.
+011  R 55                DK Giftig for dyr.
+011  R 55                E  Tóxico para la fauna.
+011  R 55                F  Toxique pour la faune.
+011  R 55                GB Toxic to fauna.
+011  R 55                GR T┌σικό ┼ιη τηÐ █ηÐ¬╚η.
+011  R 55                I  Tossico per la fauna.
+011  R 55                NL Vergiftig voor dieren.
+011  R 55                P  Tóxico para a fauna.
+011  R 56                D  Giftig für Bodenorganismen.
+011  R 56                DK Giftig for organismer i jordbunden.
+011  R 56                E  Tóxico para los organismos del suelo.
+011  R 56                F  Toxique pour les organismes du sol.
+011  R 56                GB Toxic to soil organisms.
+011  R 56                GR T┌σικό ┼ιη τ┌þ┬ ┌ρ┼ηÐι ð┌ª┬ τ┌þ ε╚ρ¶┌þ┬.
+011  R 56                I  Tossico per gli organismi del terreno.
+011  R 56                NL Vergiftig voor bodemorganismen.
+011  R 56                P  Tóxico para os organismos do solo.
+011  R 57                D  Giftig für Bienen.
+011  R 57                DK Giftig for bier.
+011  R 57                E  Tóxico para las abejas.
+011  R 57                F  Toxique pour les abeilles.
+011  R 57                GB Toxic to bees.
+011  R 57                GR T┌σικό ┼ιη τι┬ ðƒ¤ι  ε┬.
+011  R 57                I  Tossico per le api.
+011  R 57                NL Vergiftig voor bijen.
+011  R 57                P  Tóxico para as abelhas.
+011  R 58                D  Kann längerfristig schädliche Wirkungen auf die             Umwelt haben.
+011  R 58                DK Kan forårsage uønskede langtidsvirkninger i                 miljøet.
+011  R 58                E  Puede provocar a largo plazo efectos negativos en           el medio ambiente.
+011  R 58                F  Peut entraîner des effets néfastes à long terme             pour l'environnement.
+011  R 58                GB May cause long-term adverse effects in the                  environment.
+011  R 58                GR M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει ðηκρ┌¯ρόÐιε┬ ╚þ ðεÐε¬┬                 ε█ι█τ× ει┬  τ┌ █ερι─ρ¤¤┌Ð.
+011  R 58                I  Può provocare a lungo termine effetti negativi per          l'ambiente.
+011  R 58                NL Kan in het milieu op lange termijn schadelijke              effecten veroorzaken.
+011  R 58                P  Pode causar efeitos nefastos a longo prazo no               ambiente.
+011  R 59                D  Gefährlich für die Ozonschicht.
+011  R 59                DK Farlig for ozonlaget.
+011  R 59                E  Peligroso para la capa de ozono.
+011  R 59                F  Dangereux pour la couche d'ozone.
+011  R 59                GB Dangerous for the ozone layer.
+011  R 59                GR E█ικ¬Ð╚þÐ┌ ┼ιη τη  τι─ρ╚η τ┌þ ό╩┌Ðτ┌┬.
+011  R 59                I  Pericoloso per lo strato di ozono.
+011  R 59                NL Gevaarlijk voor de ozonlaag.
+011  R 59                P  Perigoso para a camada de ozónio.
+011  R 6                 D  Mit und ohne Luft explosionsfähig.
+011  R 6                 DK Eksplosiv ved og uden kontakt med luft.
+011  R 6                 E  Peligro de explosión, en contacto o sin contacto            con el aire.
+011  R 6                 F  Danger d'explosion en contact ou sans contact               avec l'air.
+011  R 6                 GB Explosive with or without contact with air.
+011  R 6                 GR Eκρηκτικό  ε ε█η¶η η ¯­ρ¬┬ ε█η¶η ðε τ┌Ð ηƒρη.
+011  R 6                 I  Esplosivo a contatto o senza contatto con l'aria.
+011  R 6                 NL Ontplofbaar met en zonder lucht.
+011  R 6                 P  Perigo de explosão com ou sem contacto com o ar.
+011  R 60                D  Kann die Fortpflanzungsfähigkeit beeinträchtigen.
+011  R 60                DK Kan skade forplantningsevnen.
+011  R 60                E  Puede perjudicar la fertilidad.
+011  R 60                F  Peut altérer la fertilité.
+011  R 60                GB May impair fertility.
+011  R 60                GR M█┌ρε¬ Ðη εση ‗εÐ¬ ει τη ┼┌Ðιðότητη.
+011  R 60                I  Può ridurre la fertilità.
+011  R 60                NL Kan de vruchtbaarheid schaden.
+011  R 60                P  Pode comprometer a fertilidade.
+011  R 61                D  Kann das Kind im Mutterleib schädigen.
+011  R 61                DK Kan skade barnet under graviditeten.
+011  R 61                E  Riesgo durante el embarazo de efectos adversos              para el fet.
+011  R 61                F  Risque pendant la grossesse d'effets néfastes               pour l'enfant.
+011  R 61                GB May cause harm to the unborn child.
+011  R 61                GR M█┌ρε¬ Ðη ─¤ρ´ει τ┌ ƒð─ρþ┌ κητρ τη ╚ιρρκειη τη┬             κªη η┬.
+011  R 61                I  Può danneggiare i bambini non ancora nati.
+011  R 61                NL Kan het ongeboren kind schaden.
+011  R 61                P  Risco durante a gravidez com efeitos adversos na            descendência.
+011  R 62                D  Kann möglicherweise die Fortpflanzungsfähigkeit             beeinträchtigen.
+011  R 62                DK Mulighed for skade på forplantningsevnen.
+011  R 62                E  Posible riesgo de perjudicar la fertilidad.
+011  R 62                F  Risque possible d'altération de la fertilité.
+011  R 62                GB Possible risk of impaired fertility.
+011  R 62                GR ╣ι‗ηÐό┬ κ¬Ð╚þÐ┌┬ ┼ιη εση ‗ƒÐη η τη┬ ┼┌Ðιðότητη┬.
+011  R 62                I  Possibile rischio di ridotta fertilità.
+011  R 62                NL Mogelijk gevaar voor verminderde vruchtbaarheid.
+011  R 62                P  Possíveis riscos de comprometer a fertilidade.
+011  R 63                D  Kann das Kind im Mutterleib möglicherweise                  schädigen.
+011  R 63                DK Mulighed for skade på barnet under graviditeten.
+011  R 63                E  Posible riesgo durante el embarazo de efectos               adversos para el feto.
+011  R 63                F  Risque possible pendant la grossesse d'effets               néfastes pour l'enfant.
+011  R 63                GB Possible risk of harm to the unborn child.
+011  R 63                GR ╣ι‗ηÐό┬ κ¬Ð╚þÐ┌┬ ╚þ ðεÐ×Ð ε█ι╚ρρ ε­Ð  τ┌ ƒð─ρþ┌             κητρ τη ╚ιρρ κειη τη┬ κªη η┬.
+011  R 63                I  Possibile rischio di danni ai bambini non ancora            nati.
+011  R 63                NL Mogelijk gevaar voor beschadiging van het                   ongeboren kind.
+011  R 63                P  Possíveis riscos durante a gravidez de efeitos              indesejáveis na descendência.
+011  R 64                D  Kann Säuglinge über die Muttermilch schädigen.
+011  R 64                DK Kan skade børn i ammeperioden.
+011  R 64                E  Puede perjudicar a los niños alimentados con                leche materna.
+011  R 64                F  Risque possible pour les bébés nourris au lait              maternel.
+011  R 64                GB May cause harm to breastfed babies.
+011  R 64                GR M█┌ρε¬ Ðη ─¤ρ´ει τη ─ρƒ¶η █┌þ τρƒ¶┌Ðτηι ðε ðητρικό          ┼ρ¤η.
+011  R 64                I  Possibile rischio per i bambini allattati al seno.
+011  R 64                NL Kan schadelijk zijn via de borstvoeding.
+011  R 64                P  Pode causar danos nas crianças alimentadas com              leite materno.
+011  R 65                D  Gesundheitsschädlich, kann beim Verschlucken Lungenschäden  verursachen.
+011  R 7                 D  Kann Brand verursachen.
+011  R 7                 DK Kan foråsage brand.
+011  R 7                 E  Puede provocar incendios.
+011  R 7                 F  Peut provoquer un incendie.
+011  R 7                 GB May cause fire.
+011  R 7                 GR M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει █þρκη┼ιρ.
+011  R 7                 I  Può provocare un incendio.
+011  R 7                 NL Kan brand veroorzaken.
+011  R 7                 P  Pode provocar incêndio.
+011  R 8                 D  Feuergefahr bei Berührung mit brennbaren Stoffen.
+011  R 8                 DK Brandfarlig ved kontakt med brændbare stoffer.
+011  R 8                 E  Peligro de fuego en contacto con materias                   combustibles.
+011  R 8                 F  Favorise l'inflammation des matières combustibles.
+011  R 8                 GB Contact with combustible material may cause fire.
+011  R 8                 GR H ε█η¶η ðε κηª ιð┌ þ¤ικό ð█┌ρε¬ Ðη █ρ┌κη¤ƒ ει               █þρκη┼ιρ.
+011  R 8                 I  Può provocare l'accensione di materie combustibili.
+011  R 8                 NL Bevordert de ontbranding van brandbare stoffen.
+011  R 8                 P  Favorece a inflamação de matérias combustíveis.
+011  R 9                 D  Explosionsgefahr bei Mischung mit brennbaren                Stoffen.
+011  R 9                 DK Eksplosionsfarlig ved blanding med brændbare                stoffer.
+011  R 9                 E  Peligro de explosión al mezclar con materias                combustibles.
+011  R 9                 F  Peut exploser en mélange avec des matières                  combustibles.
+011  R 9                 GB Explosive when mixed with combustible material.
+011  R 9                 GR Eκρηκτικό ότηÐ ηÐηðι¯‗ε¬ ðε κηª ιðη þ¤ικρ.
+011  R 9                 I  Esplosivo in miscela con materie combustibili.
+011  R 9                 NL Ontploffinsgevaar bij menging met brandbare                 stoffen.
+011  R 9                 P  Pode explodir quando misturado com matérias                 combustíveis.
+

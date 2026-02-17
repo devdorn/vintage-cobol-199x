@@ -1,0 +1,2833 @@
+011		     D
+011		     DK
+011		     E
+011		     F
+011		     GB
+011		     GR
+011		     I
+011		     NL
+011		     P
+011-		     -
+011R 1		     D
+021In trockenem Zustand explosionsgefährlich.
+011R 1		     DK
+021Eksplosiv i tør tilstand.
+011R 1		     E
+021Explosivo en estado seco.
+011R 1		     F
+021Explosif à l'état sec.
+011R 1		     GB
+021Explosive when dry.
+011R 1		     GR
+021Eκρηκτικό  ε σηρη κητρ τη η.
+011R 1		     I
+021Esplosivo allo stato secco.
+011R 1		     NL
+021In droge toestand ontplofbaar.
+011R 1		     P
+021Explosivo no estado seco.
+011R 10 	     D
+021Entzündlich.
+011R 10 	     DK
+021Brandfarlig.
+011R 10 	     E
+021Inflamable.
+011R 10 	     F
+021Inflammable.
+011R 10 	     GB
+021Flammable.
+011R 10 	     GR
+021Eª¶¤εκτ┌.
+011R 10 	     I
+021Infiammabile.
+011R 10 	     NL
+021Ontvlambaar.
+011R 10 	     P
+021Inflamável.
+011R 11 	     D
+021Leichtentzündlich.
+011R 11 	     DK
+021Meget brandfarlig.
+011R 11 	     E
+021Fácilmente inflamable.
+011R 11 	     F
+021Facilement inflammable.
+011R 11 	     GB
+021Highly flammable.
+011R 11 	     GR
+021╣┌¤ª εª¶¤εκτ┌.
+011R 11 	     I
+021Facilmente infiammabile.
+011R 11 	     NL
+021Licht ontvlambaar.
+011R 11 	     P
+021Facilmente inflamável.
+011R 12 	     D
+021Hochentzündlich.
+011R 12 	     DK
+021Yderst brandfarlig.
+011R 12 	     E
+021Extremadamente inflamable.
+011R 12 	     F
+021Extrêmement inflammable.
+011R 12 	     GB
+021Extremely flammable.
+011R 12 	     GR
+021Eσηιρετικρ εª¶¤εκτ┌.
+011R 12 	     I
+021Estremamente infiammabile.
+011R 12 	     NL
+021Zeer licht ontvlambaar.
+011R 12 	     P
+021Extremamente inflamável.
+011R 14 	     D
+021Reagiert heftig mit Wasser.
+011R 14 	     DK
+021Reagerer voldsomt med vand.
+011R 14 	     E
+021Reacciona violentamente con el agua.
+011R 14 	     F
+021Réagit violemment au contact de l'eau.
+011R 14 	     GB
+021Reacts violently with water.
+011R 14 	     GR
+021AÐτι╚ρρ ─¬ηιη ðε Ðερό.
+011R 14 	     I
+021Reagisce violentemente con l'acqua.
+011R 14 	     NL
+021Reageert heftig met water.
+011R 14 	     P
+021Reage violentamente em contacto com a água.
+011R 14/15	     D
+021Reagiert heftig mit Wasser unter Bildung hoch-
+031entzündlicher Gase.
+011R 14/15	     DK
+021Reagerer voldsomt med vand under dannelse af
+031yderst brandfarlige gasser.
+011R 14/15	     E
+021Reacciona violentamente con el agua, liberando
+031gases extremadamente inflamables.
+011R 14/15	     F
+021Réagit violemment au contact de l'eau en dégageant
+031des gaz extrêmement inflammables.
+011R 14/15	     GB
+021Reacts violently with water, liberating extremely
+031flammable gases.
+011R 14/15	     GR
+021AÐτι╚ρρ ─¬ηιη  ε ε█η¶η ðε Ðερό εκ¤ª┌Ðτη┬ ηƒριη
+031εσό¯­┬ εª¶¤εκτη.
+011R 14/15	     I
+021Reagisce violentemente con l'acqua liberando gas
+031estremamente infiammabili.
+011R 14/15	     NL
+021Reageert heftig met water en vormt daarbij zeer
+031ontvlambaar gas.
+011R 14/15	     P
+021Reage violentamente com a água libertando gases
+031extremamente inflamáveis.
+011R 15 	     D
+021Reagiert mit Wasser unter Bildung hoch-
+031entzündlicher Gase.
+011R 15 	     DK
+021Reagerer med vand under dannelse af yderst
+031brandfarlige gasser.
+011R 15 	     E
+021Reacciona con el agua liberando gases extrem-
+031adamente inflamables.
+011R 15 	     F
+021Au contact de l'eau, dégage des gaz extrêmement
+031inflammables.
+011R 15 	     GB
+021Contact with water liberates extremely flammable
+031gases.
+011R 15 	     GR
+021║ε ε█η¶η ðε τ┌ Ðερό εκ¤ªει εσηιρετικρ εª¶¤εκτη
+031ηƒριη.
+011R 15 	     I
+021A contatto con l'acqua libera gas estremamente
+031infiammabili.
+011R 15 	     NL
+021Vormt zeer licht ontvlambaar gas in contact met
+031water.
+011R 15 	     P
+021Em contacto com a água liberta gases extremamente
+031inflamáveis.
+011R 15/29	     D
+021Reagiert mit Wasser unter Bildung giftiger und
+031hochentzündlicher Gase.
+011R 15/29	     DK
+021Reagerer med vand under dannelse af giftige og
+031yderst brandfarlige gasser.
+011R 15/29	     E
+021En contacto con el agua, libera gases tóxicos y
+031extremadamente inflamables.
+011R 15/29	     F
+021Au contact de l'eau dégage des gaz toxiques et
+031extrêmement inflammables.
+011R 15/29	     GB
+021Contact with water liberates toxic, extremely
+031flammable gas.
+011R 15/29	     GR
+021║ε ε█η¶η ðε Ðερό ε¤εþ‗ερ×Ð┌Ðτηι τ┌σικρ, εσό¯­┬
+031εª¶¤εκτη ηƒριη.
+011R 15/29	     I
+021A contatto con acqua libera gas tossici e
+031estremamente infiammabili.
+011R 15/29	     NL
+021Vormt vergiftig en zeer ontvlambaar gas in contact
+031met water.
+011R 15/29	     P
+021Em contacto com a água liberta gases tóxicos e
+031extremamente inflamáveis.
+011R 16 	     D
+021Explosionsgefährlich in Mischung mit brand-
+031fördernden Stoffen.
+011R 16 	     DK
+021Eksplosionsfarlig ved blanding med oxiderende
+031stoffer.
+011R 16 	     E
+021Puede explosionar en mezcla con substancias
+031comburentes.
+011R 16 	     F
+021Peut exploser en mélange avec des substances
+031comburantes.
+011R 16 	     GB
+021 Explosive when mixed with oxidizing substances.
+011R 16 	     GR
+021Eκρηκτικό ότηÐ ηÐηðι¯‗ε¬ ðε ┌σει╚­τικƒ┬ ┌þ ¬ε┬.
+011R 16 	     I
+021Pericolo di esplosione se mescolato con sostanze
+031comburenti.
+011R 16 	     NL
+021Ontploffingsgevaar bij menging met oxyderende
+031stoffen.
+011R 16 	     P
+021Explosivo quando misturado com substâncias
+031comburentes.
+011R 17 	     D
+021Selbstentzündlich an der Luft.
+011R 17 	     DK
+021Selvantændelig i luft.
+011R 17 	     E
+021Se inflama espontáneamente en contacto con el aire.
+011R 17 	     F
+021Spontanément inflammable à l'air.
+011R 17 	     GB
+021Spontaneously flammable in air.
+011R 17 	     GR
+021Aþτ┌ηÐη¶¤ƒ┼ετηι  τ┌Ð ηƒρη.
+011R 17 	     I
+021Spontaneamente infiammabile all'aria.
+011R 17 	     NL
+021Spontaan ontvlambaar in lucht.
+011R 17 	     P
+021Espontaneamente inflamável ao ar.
+011R 18 	     D
+021Bei Gebrauch Bildung explosionsfähiger/leichtent-
+031zündlicher Dampf/Luft-Gemische möglich.
+011R 18 	     DK
+021Ved brug kan brændbare dampe/eksplosive damp-
+031luftblandinger dannes.
+011R 18 	     E
+021Al usarlo pueden formarse mezclas aire-vapor
+031explosivas/inflamables.
+011R 18 	     F
+021Lors de l'utilisation, formation posssible de
+031mélange vapeur-air inflammable/explosif.
+011R 18 	     GB
+021In use, may form flammable/explosive vapour-air
+031mixture.
+011R 18 	     GR
+021Kητρ τη ¯ρη η ð█┌ρε¬ Ðη  ¯ηðητ¬ ει εª¶¤εκτη/
+031εκρηκτικρ ðε¬┼ðητη ητð┌ª-ηƒρ┌┬.
+011R 18 	     I
+021Durante l'uso può formare con aria miscele
+031esplosive/infiammabili.
+011R 18 	     NL
+021Kan bij gebruik een ontvlambaar/ontplofbaar damp-
+031lluchtmengse vormen.
+011R 18 	     P
+021Pode formar mistura vapor-ar explosiva/inflamável
+031durante a utilização.
+011R 19 	     D
+021Kann explosionsfähige Peroxide bilden.
+011R 19 	     DK
+021Kan danne eksplosive peroxider.
+011R 19 	     E
+021Puede formar peróxidos explosivos.
+011R 19 	     F
+021Peut former des peroxydes explosifs.
+011R 19 	     GB
+021May form explosive peroxides.
+011R 19 	     GR
+021M█┌ρε¬ Ðη  ¯ηðητ¬ ει εκρηκτικρ þ█ερ┌σε¬╚ιη.
+011R 19 	     I
+021Può formare perossidi esplosivi.
+011R 19 	     NL
+021Kan ontplofbare peroxiden vormen.
+011R 19 	     P
+021Pode formar peróxidos explosivos.
+011R 2		     D
+021Durch Schlag, Reibung, Feuer oder andere
+031Zündquellen explosionsgefährlich.
+011R 2		     DK
+021Eksplosionsfarlig ved stød, gnidning, ild
+031eller andre antændelseskilder.
+011R 2		     E
+021Riesgo de explosión por choque, fricción,
+031fuego u otras fuentes de ignición.
+011R 2		     F
+021Risque d'explosion par le choc, la friction,
+031le feu ou d'autres sources d'ignition.
+011R 2		     GB
+021Risk of explosion by shock, friction, fire
+031or other sources of ignition.
+011R 2		     GR
+021K¬Ð╚þÐ┌┬ εκρησε­┬ η█ό κρ┌ªρη, τρι─η, ¶­τιρ
+031η ρ¤¤ε┬ █η┼ƒ┬ ηÐη¶¤ƒσε­┬.
+011R 2		     I
+021Rischio di esplosione per urto, sfregamento,
+031fuoco o altre sorgenti d'ignizione.
+011R 2		     NL
+021Ontploffingsgevaar door schok, wrijving, vuur
+031of andere ontstekingsoorzaken.
+011R 2		     P
+021Risco de explosão por choque, fricção, fogo
+031ou outras fontes de ignição.
+011R 20 	     D
+021Gesundheitsschädlich beim Einatmen.
+011R 20 	     DK
+021Farlig ved indånding.
+011R 20 	     E
+021Nocivo per inhalación.
+011R 20 	     F
+021Nocif par inhalation.
+011R 20 	     GB
+021Harmful by inhalation.
+011R 20 	     GR
+021E█ι─¤η─ƒ┬ ότηÐ ει █Ðƒετηι.
+011R 20 	     I
+021Nocivo per inalazione.
+011R 20 	     NL
+021Schadelijk bij inademing.
+011R 20 	     P
+021Nocivo por inalação.
+011R 20/21	     D
+021Gesundheitsschädlich beim Einatmen und bei
+031Berührung mit der Haut.
+011R 20/21	     DK
+021Farlig ved indånding og ved hudkontakt.
+011R 20/21	     E
+021Nocivo por inhalación y en contacto con la piel.
+011R 20/21	     F
+021Nocif par inhalation et par contact avec la peau.
+011R 20/21	     GB
+021Harmful by inhalation and in contact with skin.
+011R 20/21	     GR
+021E█ι─¤η─ƒ┬ ότηÐ ει █Ðƒετηι κηι  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011R 20/21	     I
+021Nocivo per inalazione e contatto con la pelle.
+011R 20/21	     NL
+021Schadelijk bij inademing en bij aanraking met
+031de huid.
+011R 20/21	     P
+021Nocivo por inalação e em contacto com a pele.
+011R 20/21/22	     D
+021Gesundheitsschädlich beim Einatmen, Verschlucken
+031und Berührung mit der Haut.
+011R 20/21/22	     DK
+021Farlig ved indånding, ved hudkontakt og ved
+031indtagelse.
+011R 20/21/22	     E
+021Nocivo por inhalación, por ingestión y en contacto
+031con la piel.
+011R 20/21/22	     F
+021Nocif par inhalation, par contact avec la peau et
+031par ingestion.
+011R 20/21/22	     GB
+021Harmful by inhalation, in contact with skin and if
+031swallowed.
+011R 20/21/22	     GR
+021E█ι─¤η─ƒ┬ ότηÐ ει █Ðƒετηι,  ε ε█η¶η ðε τ┌ ╚ƒρðη
+031κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 20/21/22	     I
+021Nocivo per inalazione, contatto con la pelle e per
+031ingestione.
+011R 20/21/22	     NL
+021Schadelijk bij inademing, opname door de mond en
+031aanraking met de huid.
+011R 20/21/22	     P
+021Nocivo por inalação, em contacto com a pele e por
+031ingestão.
+011R 20/22	     D
+021Gesundheitsschädlich beim Einatmen und
+031Verschlucken.
+011R 20/22	     DK
+021Farlig ved indånding og ved indtagelse.
+011R 20/22	     E
+021Nocivo por inhalación y por ingestión.
+011R 20/22	     F
+021Nocif par inhalation et par ingestion.
+011R 20/22	     GB
+021Harmful by inhalation and if swallowed.
+011R 20/22	     GR
+021E█ι─¤η─ƒ┬ ότηÐ ει █Ðƒετηι κηι  ε █ερ¬█τ­ η
+031κητη█ό ε­┬.
+011R 20/22	     I
+021Nocivo per inalazione e ingestione.
+011R 20/22	     NL
+021Schadelijk bij inademing en opname door de mond.
+011R 20/22	     P
+021Nocivo por inalação e ingestão.
+011R 21 	     D
+021Gesundheitsschädlich bei Berührung mit der Haut.
+011R 21 	     DK
+021Farlig ved hudkontakt.
+011R 21 	     E
+021Nocivo en contacto con la piel.
+011R 21 	     F
+021Nocif par contact avec la peau.
+011R 21 	     GB
+021Harmful in contact with skin.
+011R 21 	     GR
+021E█ι─¤η─ƒ┬  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011R 21 	     I
+021Nocivo a contatto con la pelle.
+011R 21 	     NL
+021Schadelijk bij aanraking met de huid.
+011R 21 	     P
+021Nocivo em contacto com a pele.
+011R 21/22	     D
+021Gesundheitsschädlich bei Berührung mit der Haut
+031und beim Verschlucken.
+011R 21/22	     DK
+021Farlig ved hudkontakt og ved indtagelse.
+011R 21/22	     E
+021Nocivo en contacto con la piel y por ingestión.
+011R 21/22	     F
+021Nocif par contact avec la peau et par ingestion.
+011R 21/22	     GB
+021Harmful in contact with skin and if swallowed.
+011R 21/22	     GR
+021E█ι─¤η─ƒ┬  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η
+031κητη█ό ε­┬.
+011R 21/22	     I
+021Nocivo a contatto con la pelle e per ingestione.
+011R 21/22	     NL
+021Schadelijk bij aanraking met de huid en bij opname
+031door de mond.
+011R 21/22	     P
+021Nocivo em contacto com a pele e por ingestão.
+011R 22 	     D
+021Gesundheitsschädlich beim Verschlucken.
+011R 22 	     DK
+021Farlig ved indtagelse.
+011R 22 	     E
+021Nocivo por ingestión.
+011R 22 	     F
+021Nocif en cas d'ingestion.
+011R 22 	     GB
+021Harmful if swallowed.
+011R 22 	     GR
+021E█ι─¤η─ƒ┬  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 22 	     I
+021Nocivo per ingestione.
+011R 22 	     NL
+021Schadelijk bij opname door de mond.
+011R 22 	     P
+021Nocivo por ingestão.
+011R 23 	     D
+021Giftig beim Einatmen.
+011R 23 	     DK
+021Giftig ved indånding.
+011R 23 	     E
+021Tóxico por inhalación.
+011R 23 	     F
+021Toxique par inhalation.
+011R 23 	     GB
+021Toxic by inhalation.
+011R 23 	     GR
+021T┌σικό ότηÐ ει █Ðƒετηι.
+011R 23 	     I
+021Tossico per inalazione.
+011R 23 	     NL
+021Vergiftig bij inademing.
+011R 23 	     P
+021Tóxico por inalação.
+011R 23/24	     D
+021Giftig beim Einatmen und bei Berührung mit der
+031Haut.
+011R 23/24	     DK
+021Giftig ved indånding og ved hudkontakt.
+011R 23/24	     E
+021Tóxico por inhalación y en contacto con la piel.
+011R 23/24	     F
+021Toxique par inhalation et par contact avec la peau.
+011R 23/24	     GB
+021Toxic by inhalation and in contact with skin.
+011R 23/24	     GR
+021T┌σικό ότηÐ ει █Ðƒετηι κηι  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011R 23/24	     I
+021Tossico per inalazione e contatto con la pelle.
+011R 23/24	     NL
+021Vergiftig bij inademing en bij aanraking met de
+031huid.
+011R 23/24	     P
+021Tóxico por inalação e em contacto com a pele.
+011R 23/24/25	     D
+021Giftig beim Einatmen, Verschlucken und Berührung
+031mit der Haut.
+011R 23/24/25	     DK
+021Giftig ved indånding, ved hudkontakt og ved
+031indtagelse.
+011R 23/24/25	     E
+021Tóxico por inhalación, por ingestión y en contacto
+031con la piel.
+011R 23/24/25	     F
+021Toxique par inhalation, par contact avec la peau et
+031par ingestion.
+011R 23/24/25	     GB
+021Toxic by inhalation, in contact with skin and if
+031swallowed.
+011R 23/24/25	     GR
+021T┌σικό ότηÐ ει █Ðƒετηι,  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι
+031 ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 23/24/25	     I
+021Tossico per inalazione, contatto con la pelle e
+031per ingestione.
+011R 23/24/25	     NL
+021Vergiftig bij inademing, opname door de mond en
+031aanraking met de huid.
+011R 23/24/25	     P
+021Tóxico por inalação, em contacto com a pele e por
+031ingestão.
+011R 23/25	     D
+021Giftig beim Einatmen und Verschlucken.
+011R 23/25	     DK
+021Giftig ved indånding og ved indtagelse.
+011R 23/25	     E
+021Tóxico por inhalación y por ingestión.
+011R 23/25	     F
+021Toxique par inhalation et par ingestion.
+011R 23/25	     GB
+021Toxic by inhalation and if swallowed.
+011R 23/25	     GR
+021T┌σικό ότηÐ ει █Ðƒετηι κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 23/25	     I
+021Tossico per inalazione e ingestione.
+011R 23/25	     NL
+021Vergiftig bij inademing en opname door de mond.
+011R 23/25	     P
+021Tóxico por inalação e ingestão.
+011R 24 	     D
+021Giftig bei Berührung mit der Haut.
+011R 24 	     DK
+021Giftig ved hudkontakt.
+011R 24 	     E
+021Tóxico en contacto con la piel.
+011R 24 	     F
+021Toxique par contact avec la peau.
+011R 24 	     GB
+021Toxic in contact with skin.
+011R 24 	     GR
+021T┌σικό  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011R 24 	     I
+021Tossico a contatto con la pelle.
+011R 24 	     NL
+021Vergiftig bij aanraking met de huid.
+011R 24 	     P
+021Tóxico em contacto com a pele.
+011R 24/25	     D
+021Giftig bei Berührung mit der Haut und beim
+031Verschlucken.
+011R 24/25	     DK
+021Giftig ved hudkontakt og ved indtagelse.
+011R 24/25	     E
+021Tóxico en contacto con la piel y por ingestión.
+011R 24/25	     F
+021Toxique par contact avec la peau et par ingestion.
+011R 24/25	     GB
+021Toxic in contact with skin and if swallowed.
+011R 24/25	     GR
+021T┌σικό  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η
+031κητη█ό ε­┬.
+011R 24/25	     I
+021Tossico a contatto con la pelle e per ingestione.
+011R 24/25	     NL
+021Vergiftig bij aanraking met de huid en bij opname
+031door de mond.
+011R 24/25	     P
+021Tóxico em contacto com a pele e por ingestão.
+011R 25 	     D
+021Giftig beim Verschlucken.
+011R 25 	     DK
+021Giftig ved indtagelse.
+011R 25 	     E
+021Tóxico por ingestión.
+011R 25 	     F
+021Toxique en cas d'ingestion.
+011R 25 	     GB
+021Toxic if swallowed.
+011R 25 	     GR
+021T┌σικό  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 25 	     I
+021Tossico per ingestione.
+011R 25 	     NL
+021Vergiftig bij opname door de mond.
+011R 25 	     P
+021Tóxico por ingestão.
+011R 26 	     D
+021Sehr giftig beim Einatmen.
+011R 26 	     DK
+021Meget giftig ved indånding.
+011R 26 	     E
+021Muy tóxico por inhalación.
+011R 26 	     F
+021Très toxique par inhalation.
+011R 26 	     GB
+021Very toxic by inhalation.
+011R 26 	     GR
+021╣┌¤ª τ┌σικό ότηÐ ει █Ðƒετηι.
+011R 26 	     I
+021Molto tossico per inalazione.
+011R 26 	     NL
+021Zeer vergiftig bij inademing.
+011R 26 	     P
+021Muito tóxico por inalação.
+011R 26/27	     D
+021Sehr giftig beim Einatmen und bei Berührung
+031mit der Haut.
+011R 26/27	     DK
+021Meget giftig ved indånding og ved hudkontakt.
+011R 26/27	     E
+021Muy tóxico por inhalación y en contacto con
+031la piel.
+011R 26/27	     F
+021Très toxique par inhalation et par contact avec
+031la peau.
+011R 26/27	     GB
+021Very toxic by inhalation and in contact with skin.
+011R 26/27	     GR
+021╣┌¤ª τ┌σικό ότηÐ ει █Ðƒετηι κηι  ε ε█η¶η ðε τ┌
+031╚ƒρðη.
+011R 26/27	     I
+021Molto tossico per inalazione e contatto con
+031la pelle.
+011R 26/27	     NL
+021Zeer vergiftig bij inademing en bij aanraking
+031met de huid.
+011R 26/27	     P
+021Muito tóxico por inalação e em contacto com a pele.
+011R 26/27/28	     D
+021Sehr giftig beim Einatmen, Verschlucken und
+031Berührung mit der Haut.
+011R 26/27/28	     DK
+021Meget giftig ved indånding, ved hudkontakt og ved
+031indtagelse.
+011R 26/27/28	     E
+021Muy tóxico por inhalación, por ingestión y en
+031contacto con la piel.
+011R 26/27/28	     F
+021Très toxique par inhalation, par contact avec la
+031peau et par ingestion.
+011R 26/27/28	     GB
+021Very toxic by inhalation, in contact with skin and
+031if swallowed.
+011R 26/27/28	     GR
+021╣┌¤ª τ┌σικό ότηÐ ει █Ðƒετηι,  ε ε█η¶η ðε τ┌ ╚ƒρðη
+031κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 26/27/28	     I
+021Molto tossico per inalazione, contatto con la
+031pelle e per ingestione.
+011R 26/27/28	     NL
+021Zeer vergiftig bij inademing, opname door de mond
+031en aanraking met de huid.
+011R 26/27/28	     P
+021Muito tóxico por inalação, em contacto com a pele
+031e por ingestão.
+011R 26/28	     D
+021Sehr giftig beim Einatmen und Verschlucken.
+011R 26/28	     DK
+021Meget giftig ved indånding og ved indtagelse.
+011R 26/28	     E
+021Muy tóxico por inhalación y por ingestión.
+011R 26/28	     F
+021Très toxique par inhalation et par ingestion.
+011R 26/28	     GB
+021Very toxic by inhalation and if swallowed.
+011R 26/28	     GR
+021╣┌¤ª τ┌σικό ότηÐ ει █Ðƒετηι κηι  ε █ερ¬█τ­ η
+031κητη█ό ε­┬.
+011R 26/28	     I
+021Molto tossico per inalazione e per ingestione.
+011R 26/28	     NL
+021Zeer vergiftig bij inademing en opname door
+031de mond.
+011R 26/28	     P
+021Muito tóxico por inalação e ingestão.
+011R 27 	     D
+021Sehr giftig bei Berührung mit der Haut.
+011R 27 	     DK
+021Meget giftig ved hudkontakt.
+011R 27 	     E
+021Muy tóxico en contacto con la piel.
+011R 27 	     F
+021Très toxique par contact avec la peau.
+011R 27 	     GB
+021Very toxic in contact with skin.
+011R 27 	     GR
+021╣┌¤ª τ┌σικό  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011R 27 	     I
+021Molto tossico a contatto con la pelle.
+011R 27 	     NL
+021Zeer vergiftig bij aanraking met de huid.
+011R 27 	     P
+021Muito tóxico em contacto com a pele.
+011R 27/28	     D
+021Sehr giftig bei Berührung mit der Haut und beim
+031Verschlucken.
+011R 27/28	     DK
+021Meget giftig ved hudkontakt og ved indtagelse.
+011R 27/28	     E
+021Muy tóxico en contacto con la piel y por ingestión.
+011R 27/28	     F
+021Très toxique par contact avec la peau et par
+031ingestion.
+011R 27/28	     GB
+021Very toxic in contact with skin and if swallowed.
+011R 27/28	     GR
+021╣┌¤ª τ┌σικό  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η
+031κητη█ό ε­┬.
+011R 27/28	     I
+021Molto tossico a contatto con la pelle e per
+031ingestione.
+011R 27/28	     NL
+021Zeer vergiftig bij aanraking met de huid en bij
+031opname door de mond.
+011R 27/28	     P
+021Muito tóxico em contacto com a pele e por ingestão.
+011R 28 	     D
+021Sehr giftig beim Verschlucken.
+011R 28 	     DK
+021Meget giftig ved indtagelse.
+011R 28 	     E
+021Muy tóxico por ingestión.
+011R 28 	     F
+021Très toxique en cas d'ingestion.
+011R 28 	     GB
+021Very toxic if swallowed.
+011R 28 	     GR
+021╣┌¤ª τ┌σικό  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 28 	     I
+021Molto tossico per ingestione.
+011R 28 	     NL
+021Zeer vergiftig bij opname door de mond.
+011R 28 	     P
+021Muito tóxico por ingestão.
+011R 29 	     D
+021Entwickelt bei Berührung mit Wasser giftige Gase.
+011R 29 	     DK
+021Udvikler giftig gas ved kontakt med vand.
+011R 29 	     E
+021En contacto con agua libera gases tóxicos.
+011R 29 	     F
+021Au contact de l'eau, dégage des gaz toxique.
+011R 29 	     GB
+021Contact with water liberates toxic gas.
+011R 29 	     GR
+021║ε ε█η¶η ðε τ┌ Ðερό ε¤εþ‗ερ×Ð┌Ðτηι τ┌σικρ ηƒριη.
+011R 29 	     I
+021A contatto con l'acqua libera gas tossici.
+011R 29 	     NL
+021Vormt vergiftig gas in contact met water.
+011R 29 	     P
+021Em contacto com a água liberta gases tóxicos.
+011R 3		     D
+021Durch Schlag, Reibung, Feuer oder andere
+031Zündquellen besonders explosionsgefährlich.
+011R 3		     DK
+021Meget eksplosionsfarlig ved stød, gnidning,
+031ild eller andreantændelseskilder.
+011R 3		     E
+021Alto riesgo de explosión por choque, fricción,
+031fuego u otras fuentes de ignición.
+011R 3		     F
+021Grand risque d'explosion par le choc, la friction,
+031le feu ou d'autres sources d'ignition.
+011R 3		     GB
+021Extreme risk of explosion by shock, friction,
+031fire or other sources of ignition.
+011R 3		     GR
+021╣┌¤ª ðε┼ρ¤┌┬ κ¬Ð╚þÐ┌┬ εκρησε­┬ η█ό κρ┌ª η, τρι─η,
+031¶­τιρ η ρ¤¤ε┬ █η┼ƒ┬ ηÐη¶¤ƒσε­┬.
+011R 3		     I
+021Elevato rischio di esplosione per urto,
+031sfregamento, fuoco o altre sorgenti d'ignizione.
+011R 3		     NL
+021Ernstig ontploffingsgevaar door schok, wrijving,
+031vuur of andere ontstekingsoorzaken.
+011R 3		     P
+021Grande risco de explosão por choque, fricção,
+031fogo ou outras fontes de ignição.
+011R 30 	     D
+021Kann bei Gebrauch leicht entzündlich werden.
+011R 30 	     DK
+021Kan blive meget brandfarlig under brug.
+011R 30 	     E
+021Puede inflamarse fácilmente al usarlo.
+011R 30 	     F
+021Peut devenir facilement inflammable pendant
+031l'utilisition.
+011R 30 	     GB
+021Can become highly flammable in use.
+011R 30 	     GR
+021Kητρ τη ¯ρη η ┼¬Ðετηι █┌¤ª εª¶¤εκτ┌.
+011R 30 	     I
+021Può divenire facilmente infiammabile durante l'uso.
+011R 30 	     NL
+021Kan bij gebruik licht ontvlambaar worden.
+011R 30 	     P
+021Pode-se tornar facilmente inflamável durante o uso.
+011R 31 	     D
+021Entwickelt bei Berührung mit Säure giftige Gase.
+011R 31 	     DK
+021Udvikler giftig gas ved kontakt med syre.
+011R 31 	     E
+021En contacto con ácidos libera gases tóxicos.
+011R 31 	     F
+021Au contact d'un acide, dégage un gaz toxique.
+011R 31 	     GB
+021Contact with acids liberates toxic gas.
+011R 31 	     GR
+021║ε ε█η¶η ðε ┌σƒη ε¤εþ‗ερ×Ð┌Ðτηι τ┌σικρ ηƒριη.
+011R 31 	     I
+021A contatto con acidi libera gas tossico.
+011R 31 	     NL
+021Vormt vergiftige gassen in contact met zuren.
+011R 31 	     P
+021Em contacto com ácidos liberta gases tóxicos.
+011R 32 	     D
+021Entwickelt bei Berührung mit Säure sehr giftige
+031Gase.
+011R 32 	     DK
+021Udvikler meget giftig gas ved kontakt med syre.
+011R 32 	     E
+021En contacto con ácidos libera gases muy tóxicos.
+011R 32 	     F
+021Au contact d'un acide, dégage un gaz très toxique.
+011R 32 	     GB
+021Contact with acids liberates very toxic gas.
+011R 32 	     GR
+021║ε ε█η¶η ðε	┌σƒη ε¤εþ‗ερ×Ð┌Ðτηι █┌¤ª τ┌σικρ ηƒριη.
+011R 32 	     I
+021A contatto con acidi libera gas molto tossico.
+011R 32 	     NL
+021Vormt zeer vergiftige gassen in contact met zuren.
+011R 32 	     P
+021Em contacto com ácidos liberta gases muito tóxicos.
+011R 33 	     D
+021Gefahr kumulativer Wirkungen.
+011R 33 	     DK
+021Kan ophobes i kroppen efter gentagen brug.
+011R 33 	     E
+021Peligro de efectos acumulativos.
+011R 33 	     F
+021Danger d'effets cumulatifs.
+011R 33 	     GB
+021Danger of cumulative effects.
+011R 33 	     GR
+021K¬Ð╚þÐ┌┬ η‗ρ┌ι τικ×Ð ε█ι╚ρρ ε­Ð.
+011R 33 	     I
+021Pericolo di effetti cumulativi.
+011R 33 	     NL
+021Gevaar voor cumulatieve effecten.
+011R 33 	     P
+021Perigo de efeitos cumulativos.
+011R 34 	     D
+021Verursacht Verätzungen.
+011R 34 	     DK
+021Ætsningsfare.
+011R 34 	     E
+021Provoca quemaduras.
+011R 34 	     F
+021Provoque des brûlures.
+011R 34 	     GB
+021Causes burns.
+011R 34 	     GR
+021╣ρ┌κη¤ε¬ ε┼κηªðητη.
+011R 34 	     I
+021Provoca ustioni.
+011R 34 	     NL
+021Veroorzaakt brandwonden.
+011R 34 	     P
+021Provoca queimaduras.
+011R 35 	     D
+021Verursacht schwere Verätzungen.
+011R 35 	     DK
+021Alvorlig ætsningsfare.
+011R 35 	     E
+021Provoca quemaduras graves.
+011R 35 	     F
+021Provoque de graves brûlures.
+011R 35 	     GB
+021Causes severe burns.
+011R 35 	     GR
+021╣ρ┌κη¤ε¬  ┌─ηρρ ε┼κηªðητη.
+011R 35 	     I
+021Provoca gravi ustioni.
+011R 35 	     NL
+021Veroorzaakt ernstige brandwonden.
+011R 35 	     P
+021Provoca queimaduras graves.
+011R 36 	     D
+021Reizt die Augen.
+011R 36 	     DK
+021Irriterer øjnene.
+011R 36 	     E
+021Irrita los ojos.
+011R 36 	     F
+021Irritant pour les yeux.
+011R 36 	     GB
+021Irritating to eyes.
+011R 36 	     GR
+021Eρε‗¬╩ει τη ðρτιη.
+011R 36 	     I
+021Irritante per gli occhi.
+011R 36 	     NL
+021Irriterend voor de ogen.
+011R 36 	     P
+021Irritante para os olhos.
+011R 36/37	     D
+021Reizt die Augen und die Atmungsorgane.
+011R 36/37	     DK
+021Irriterer øjnene og åndedrætsorganerne.
+011R 36/37	     E
+021Irrita los ojos y las vías respiratorias.
+011R 36/37	     F
+021Irritant pour les yeux et les voies respiratoires.
+011R 36/37	     GB
+021Irritating to eyes and respiratory system.
+011R 36/37	     GR
+021Eρε‗¬╩ει τη ðρτιη κηι τ┌ ηÐη█Ðεþ τικό  ª τηðη.
+011R 36/37	     I
+021Irritante per gli occhi e le vie respiratorie.
+011R 36/37	     NL
+021Irriterend voor de ogen en de ademhalingswegen.
+011R 36/37	     P
+021Irritante para os olhos e vias respiratórias.
+011R 36/37/38	     D
+021Reizt die Augen, Atmungsorgane und die Haut.
+011R 36/37/38	     DK
+021Irriterer øjnene, åndedrætsorganerne og huden.
+011R 36/37/38	     E
+021Irrita los ojos, la piel y las vías respiratorias.
+011R 36/37/38	     F
+021Irritant pour les yeux, les voies respiratoires et
+031la peau.
+011R 36/37/38	     GB
+021Irritating to eyes, respiratory system and skin.
+011R 36/37/38	     GR
+021Eρε‗¬╩ει τη ðρτιη, τ┌ ηÐη█Ðεþ τικό  ª τηðη κηι τ┌
+031╚ƒρðη.
+011R 36/37/38	     I
+021Irritante per gli occhi, le vie respiratorie e la
+031pelle.
+011R 36/37/38	     NL
+021Irriterend voor de ogen, de ademhalingswegen en de
+031huid.
+011R 36/37/38	     P
+021Irritante para os olhos, vias respiratórias e pele.
+011R 36/38	     D
+021Reizt die Augen und die Haut.
+011R 36/38	     DK
+021Irriterer øjnene og huden.
+011R 36/38	     E
+021Irrita los ojos y la piel.
+011R 36/38	     F
+021Irritant pour les yeux et la peau.
+011R 36/38	     GB
+021Irritating to eyes and skin.
+011R 36/38	     GR
+021Eρε‗¬╩ει τη ðρτιη κηι τ┌ ╚ƒρðη.
+011R 36/38	     I
+021Irritante per gli occhi e la pelle.
+011R 36/38	     NL
+021Irriterend voor de ogen en de huid.
+011R 36/38	     P
+021Irritante para os olhos e pele.
+011R 37 	     D
+021Reizt die Atmungsorgane.
+011R 37 	     DK
+021Irriterer åndedrætsorganerne.
+011R 37 	     E
+021Irrita las vías respiratorias.
+011R 37 	     F
+021Irritant pour les voies respiratoires.
+011R 37 	     GB
+021Irritating to respiratory system.
+011R 37 	     GR
+021Eρε‗¬╩ει τ┌ ηÐη█Ðεþ τικό  ª τηðη.
+011R 37 	     I
+021Irritante per le vie respiratorie.
+011R 37 	     NL
+021Irriterend voor de ademhalingswegen.
+011R 37 	     P
+021Irritante para as vias respiratórias.
+011R 37/38	     D
+021Reizt die Atmungsorgane und die Haut.
+011R 37/38	     DK
+021Irriterer åndedrætsorganerne og huden.
+011R 37/38	     E
+021Irrita las vías respiratorias y la piel.
+011R 37/38	     F
+021Irritant pour les voies respiratoires et la peau.
+011R 37/38	     GB
+021Irritating to respiratory system and skin.
+011R 37/38	     GR
+021Eρε‗¬╩ει τ┌ ηÐη█Ðεþ τικό  ª τηðη κηι τ┌ ╚ƒρðη.
+011R 37/38	     I
+021Irritante per le vie respiratorie e la pelle.
+011R 37/38	     NL
+021Irriterend voor de ademhalingswegen en de huid.
+011R 37/38	     P
+021Irritante para as vias respiratórias e pele.
+011R 38 	     D
+021Reizt die Haut.
+011R 38 	     DK
+021Irriterer huden.
+011R 38 	     E
+021Irrita la piel.
+011R 38 	     F
+021Irritant pour la peau.
+011R 38 	     GB
+021Irritating to skin.
+011R 38 	     GR
+021Eρε‗¬╩ει τ┌ ╚ƒρðη.
+011R 38 	     I
+021Irritante per la pelle.
+011R 38 	     NL
+021Irriterend voor de huid.
+011R 38 	     P
+021Irritante para a pele.
+011R 39 	     D
+021Ernste Gefahr irreversiblen Schadens.
+011R 39 	     DK
+021Fare for varig alvorlig skade på helbred.
+011R 39 	     E
+021Peligro de efectos irreversibles muy graves.
+011R 39 	     F
+021Danger d'effets irréversibles très graves.
+011R 39 	     GB
+021Danger of very serious irreversible effects.
+011R 39 	     GR
+021K¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ð┌Ð¬ð­Ð ε█ι╚ρρ ε­Ð.
+011R 39 	     I
+021Pericolo di effetti irreversibili molto gravi.
+011R 39 	     NL
+021Gevaar voor ernstige onherstelbare effecten.
+011R 39 	     P
+021Perigo de efeitos irreversíveis muito graves.
+011R 39/23	     D
+021Giftig: ernste Gefahr irreversiblen Schadens durch
+031Einatmen.
+011R 39/23	     DK
+021Giftig: fare for varig alvorlig skade på helbred
+031ved indånding.
+011R 39/23	     E
+021Tóxico: peligro de efectos irreversibles muy
+031graves por inhalación.
+011R 39/23	     F
+021Toxique: danger d'effets irréversibles très graves
+031par inhalation.
+011R 39/23	     GB
+021Toxic: danger of very serious irreversible effects
+031through inhalation.
+011R 39/23	     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð ε█ι╚ρρ ε­Ð
+031ότηÐ ει █Ðƒετηι.
+011R 39/23	     I
+021Tossico: pericolo di effetti irreversibili molto
+031gravi per inalazione.
+011R 39/23	     NL
+021Vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij inademing.
+011R 39/23	     P
+021Tóxico: perigo de efeitos irreversíveis muito
+031graves por inalação.
+011R 39/23/24	     D
+021Giftig: ernste Gefahr irreversiblen Schadens durch
+031Einatmen und bei Berührung mit der Haut.
+011R 39/23/24	     DK
+021Giftig: fare for varig alvorlig skade på helbred
+031ved indånding og hudkontakt.
+011R 39/23/24	     E
+021Tóxico: peligro de efectos irreversibles muy
+031graves por inhalación y contacto con la piel.
+011R 39/23/24	     F
+021Toxique: danger d'effets irréversibles très graves
+031par inhalion et par contact avec la peau.
+011R 39/23/24	     GB
+021Toxic: danger of very serious irreversible effects
+031through inhalation and in contact with skin.
+011R 39/23/24	     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð µόÐιµ­Ð ε█ι╚ρρ ε­Ð
+031ότηÐ ει █Ðƒετηι κηι  ε ε█η¶η µε τ┌ ╚ƒρµη.
+011R 39/23/24	     I
+021Tossico: pericolo di effetti irreversibili molto
+031gravi per inalazione e a contatto con la pelle.
+011R 39/23/24	     NL
+021Vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij inademing en aanraking met de huid.
+011R 39/23/24	     P
+021Tóxico: perigo de efeitos irreversíveis muito
+031graves por inalação e em contacto com a pele.
+011R 39/23/24/25     D
+021Giftig: ernste Gefahr irreversiblen Schadens durch
+031Einatmen, Berührung mit der Haut und durch
+041Verschlucken.
+011R 39/23/24/25     DK
+021Giftig: fare for varig alvorlig skade på helbred
+031ved indånding, hudkontakt og indtagelse.
+011R 39/23/24/25     E
+021Tóxico: peligro de efectos irreversibles muy
+031graves por inhalación, contacto con la piel e
+041ingestión.
+011R 39/23/24/25     F
+021Toxique: danger d'effets irréversibles très graves
+031par inhalation, par contact avec la peau et par
+041ingestion.
+011R 39/23/24/25     GB
+021Toxic: danger of very serious irreversible effects
+031through inhalation, in contact with skin and if
+041swallowed.
+011R 39/23/24/25     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð ε█ι╚ρρ ε­Ð
+031ότηÐ ει █Ðƒετηι,  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε
+041█ερ¬█τ­ η κητη█ό ε­┬.
+011R 39/23/24/25     I
+021Tossico: pericolo di effetti irreversibili molto
+031gravi per inalazione, a contatto con la pelle e
+041per ingestione.
+011R 39/23/24/25     NL
+021Vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij inademing, aanraking met de huid en
+041opname door de mond.
+011R 39/23/24/25     P
+021Tóxico: perigo de efeitos irreversíveis muito
+031graves por inalação, em contacto com a pele e
+041por ingestão.
+011R 39/23/25	     D
+021Giftig: ernste Gefahr irreversiblen Schadens durch
+031Einatmen und durch Verschlucken.
+011R 39/23/25	     DK
+021Giftig: fare for varig alvorlig skade på helbred
+031ved indånding og indtagelse.
+011R 39/23/25	     E
+021Tóxico: peligro de efectos irreversibles muy
+031graves por inhalación e ingestión.
+011R 39/23/25	     F
+021Toxique: danger d'effets irréversibles très graves
+031par inhalation et par ingestion.
+011R 39/23/25	     GB
+021Toxic: danger of very serious irreversible effects
+031through inhalation and if swallowed.
+011R 39/23/25	     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð ε█ι╚ρρ ε­Ð
+031ότηÐ ει █Ðƒετηι κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 39/23/25	     I
+021Tossico: pericolo di effetti irreversibili molto
+031gravi per inalazione ed ingestione.
+011R 39/23/25	     NL
+021Vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij inademing en opname door de mond.
+011R 39/23/25	     P
+021Tóxico: perigo de efeitos irreversíveis muito
+031graves por inalação e ingestão.
+011R 39/24	     D
+021Giftig: ernste Gefahr irreversiblen Schadens bei
+031Berührung mit der Haut.
+011R 39/24	     DK
+021Giftig: fare for varig alvorlig skade på helbred
+031ved hudkontakt.
+011R 39/24	     E
+021Tóxico: peligro de efectos irreversibles muy
+031graves por contacto con la piel.
+011R 39/24	     F
+021Toxique: danger d'effets irréversibles très graves
+031par contact avec la peau.
+011R 39/24	     GB
+021Toxic: danger of very serious irreversible effects
+031in contact with skin.
+011R 39/24	     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð ε█ι╚ρρ ε­Ð
+031 ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011R 39/24	     I
+021Tossico: pericolo di effetti irreversibili molto
+031gravi a contatto con la pelle.
+011R 39/24	     NL
+021Vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij aanraking met de huid.
+011R 39/24	     P
+021Tóxico: perigo de efeitos irreversíveis muito
+031graves em contacto com a pele.
+011R 39/24/25	     D
+021Giftig: ernste Gefahr irreversiblen Schadens bei
+031Berührung mit der Haut und durch Verschlucken.
+011R 39/24/25	     DK
+021Giftig: fare for varig alvorlig skade på helbred
+031ved hudkontakt og indtagelse.
+011R 39/24/25	     E
+021Tóxico: peligro de efectos irreversibles muy
+031graves por contacto con la piel e ingestión.
+011R 39/24/25	     F
+021Toxique: danger d'effets irréversibles très graves
+031par contact avec la peau et par ingestion.
+011R 39/24/25	     GB
+021Toxic: danger of very serious irreversible effects
+031in contact with skin and if swallowed.
+011R 39/24/25	     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð ε█ι╚ρρ ε­Ð
+031 ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 39/24/25	     I
+021Tossico: pericolo di effetti irreversibili molto
+031gravi a contatto con la pelle e per ingestione.
+011R 39/24/25	     NL
+021Vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij aanraking met de huid en opname door
+041de mond.
+011R 39/24/25	     P
+021Tóxico: perigo de efeitos irreversíveis muito
+031graves em contacto com a pele e por ingestão.
+011R 39/25	     D
+021Giftig: ernste Gefahr irreversiblen Schadens durch
+031Verschlucken.
+011R 39/25	     DK
+021Giftig: fare for varig alvorlig skade på helbred
+031ved indtagelse.
+011R 39/25	     E
+021Tóxico: peligro de efectos irreversibles muy
+031graves por ingestión.
+011R 39/25	     F
+021Toxique: danger d'effets irréversibles très graves
+031par ingestion.
+011R 39/25	     GB
+021Toxic: danger of very serious irreversible effects
+031if swallowed.
+011R 39/25	     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð ε█ι╚ρρ ε­Ð
+031 ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 39/25	     I
+021Tossico: pericolo di effetti irreversibili molto
+031gravi per ingestione.
+011R 39/25	     NL
+021Vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij opname door de mond.
+011R 39/25	     P
+021Tóxico: perigo de efeitos irreversíveis muito
+031graves por ingestão.
+011R 39/26	     D
+021Sehr giftig: ernste Gefahr irreversiblen Schadens
+031durch Einatmen.
+011R 39/26	     DK
+021Meget giftig: fare for varig alvorlig skade på
+031helbred ved indånding.
+011R 39/26	     E
+021Muy tóxico: peligro de efectos irreversibles muy
+031graves por nhalación.
+011R 39/26	     F
+021Très toxique: danger d'effets irréversibles très
+031graves par inhalation.
+011R 39/26	     GB
+021Very toxic: danger of very serious irreversible
+031effects through inhalation.
+011R 39/26	     GR
+021╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð
+031ε█ι╚ρρ ε­Ð ότηÐ ε ι █Ðƒετηι.
+011R 39/26	     I
+021Molto tossico: pericolo di effetti irreversibili
+031molto gravi per inalazione.
+011R 39/26	     NL
+021Zeer vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij inademing.
+011R 39/26	     P
+021Muito tóxico: perigo de efeitos irreversíveis
+031muito graves por inalação.
+011R 39/26/27	     D
+021Sehr giftig: ernste Gefahr irreversiblen Schadens
+031durch Einatmen und bei Berührung mit der Haut.
+011R 39/26/27	     DK
+021Meget giftig: fare for varig alvorlig skade på
+031helbred ved indånding og hudkontakt.
+011R 39/26/27	     E
+021Muy tóxico: peligro de efectos irreversibles muy
+031graves por inhalación y contacto con la piel.
+011R 39/26/27	     F
+021Très toxique: danger d'effets irréversibles très
+031graves par inhalation et par contact avec la peau.
+011R 39/26/27	     GB
+021Very toxic: danger of very serious irreversible
+031effects through inhalation and in contact with
+041skin.
+011R 39/26/27	     GR
+021╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð
+031ε█ι╚ρρ ε­Ð ότηÐ ε ι █Ðƒετηι κηι  ε ε█η¶η ðε τ┌
+041╚ƒρðη.
+011R 39/26/27	     I
+021Molto tossico: pericolo di effetti irreversibili
+031molto gravi per inalazione e a contatto con la
+041pelle.
+011R 39/26/27	     NL
+021Zeer vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij inademing en aanraking met de huid.
+011R 39/26/27	     P
+021Muito tóxico: perigo de efeitos irreversíveis
+031muito graves por inalação e em contacto com a
+041pele.
+011R 39/26/27/28     D
+021Sehr giftig: ernste Gefahr irreversiblen Schadens
+031durch Einatmen, Berührung mit der Haut und durch
+041Verschlucken.
+011R 39/26/27/28     DK
+021Meget giftig: fare for varig alvorlig skade på
+031helbred ved indånding, hudkontakt og indtagelse.
+011R 39/26/27/28     E
+021Muy tóxico: peligro de efectos irreversibles muy
+031graves por inhalación, contacto con la piel e
+041ingestión.
+011R 39/26/27/28     F
+021Très toxique: danger d'effets irréversibles très
+031graves par inhalation, par contact avec la peau
+041et par ingestion.
+011R 39/26/27/28     GB
+021Very toxic: danger of very serious irreversible
+031effects through inhalation, in contact with skin
+041and if swallowed.
+011R 39/26/27/28     GR
+021╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð
+031ε█ι╚ρρ ε­Ð ότηÐ ει █Ðƒετηι,  ε ε█η¶η ðε τ┌
+041╚ƒρðη κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 39/26/27/28     I
+021Molto tossico: pericolo di effetti irreversibili
+031molto gravi per inalazione, a contatto con la
+041pelle e per ingestione.
+011R 39/26/27/28     NL
+021Zeer vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij inademing, aanraking met de huid en
+041opname door de mond.
+011R 39/26/27/28     P
+021Muito tóxico: perigo de efeitos irreversíveis
+031muito graves por inalação, em contacto com a pele
+041e por ingestão.
+011R 39/26/28	     D
+021Sehr giftig: ernste Gefahr irreversiblen Schadens
+031durch Einatmen und durch Verschlucken.
+011R 39/26/28	     DK
+021Meget giftig: fare for varig alvorlig skade på
+031helbred ved indånding og indtagelse.
+011R 39/26/28	     E
+021Muy tóxico: peligro de efectos irreversibles muy
+031graves por inhalación e ingestión.
+011R 39/26/28	     F
+021Très toxique: danger d'effets irréversibles très
+031graves par inhalation et par ingestion.
+011R 39/26/28	     GB
+021Very toxic: danger of very serious irreversible
+031effects through inhalation and if swallowed.
+011R 39/26/28	     GR
+021╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð
+031ε█ι╚ρρ ε­Ð ότηÐ ει █Ðƒετηι κηι  ε █ερ¬█τ­ η
+041κητη█ό ε­┬.
+011R 39/26/28	     I
+021Molto tossico: pericolo di effetti irreversibili
+031molto gravi per inalazione ed ingestione.
+011R 39/26/28	     NL
+021Zeer vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij inademing en opname door de mond.
+011R 39/26/28	     P
+021Muito tóxico: perigo de efeitos irreversíveis
+031muito graves por inalação e ingestão.
+011R 39/27	     D
+021Sehr giftig: ernste Gefahr irreversiblen Schadens
+031bei Berührung mit der Haut.
+011R 39/27	     DK
+021Meget giftig: fare for varig alvorlig skade på
+031helbred ved hudkontakt.
+011R 39/27	     E
+021Muy tóxico: peligro de efectos irreversibles muy
+031graves por contacto con la piel.
+011R 39/27	     F
+021Très toxique: danger d'effets irréversibles très
+031graves par contact avec la peau.
+011R 39/27	     GB
+021Very toxic: danger of very serious irreversible
+031effects in contact with skin.
+011R 39/27	     GR
+021╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð
+031ε█ι╚ρρ ε­Ð  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011R 39/27	     I
+021Molto tossico: pericolo di effetti irreversibili
+031molto gravi a contatto con la pelle.
+011R 39/27	     NL
+021Zeer vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij aanraking met de huid.
+011R 39/27	     P
+021Muito tóxico: perigo de efeitos irreversíveis
+031muito graves em contacto com a pele.
+011R 39/27/28	     D
+021Sehr giftig: ernste Gefahr irreversiblen Schadens
+031bei Berührung mit der Haut und durch Verschlucken.
+011R 39/27/28	     DK
+021Meget giftig: fare for varig alvorlig skade på
+031helbred ved hudkontakt og indtagelse.
+011R 39/27/28	     E
+021Muy tóxico: peligro de efectos irreversibles muy
+031graves por contacto con la piel e ingestión.
+011R 39/27/28	     F
+021Très toxique: danger d'effets irréversibles très
+031graves par contact avec la peau et par ingestion.
+011R 39/27/28	     GB
+021Very toxic: danger of very serious irreversible
+031effects in contact with skin and if swallowed.
+011R 39/27/28	     GR
+021╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð
+031ε█ι╚ρρ ε­Ð  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η
+041κητη█ό ε­┬.
+011R 39/27/28	     I
+021Molto tossico: pericolo di effetti irreversibili
+031molto gravi a contatto con la pelle e per
+041ingestione.
+011R 39/27/28	     NL
+021Zeer vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij aanraking met de huid en opname door
+041de mond.
+011R 39/27/28	     P
+021Muito tóxico: perigo de efeitos irreversíveis
+031muito graves em contacto com a pele e por ingestão.
+011R 39/28	     D
+021Sehr giftig: ernste Gefahr irreversiblen Schadens
+031durch Verschlucken.
+011R 39/28	     DK
+021Meget giftig: fare for varig alvorlig skade på
+031helbred ved indtagelse.
+011R 39/28	     E
+021Muy tóxico: peligro de efectos irreversibles muy
+031graves por ingestión.
+011R 39/28	     F
+021Très toxique: danger d'effets irréversibles très
+031graves par ingestion.
+011R 39/28	     GB
+021Very toxic: danger of very serious irreversible
+031effects if swallowed.
+011R 39/28	     GR
+021╣┌¤ª τ┌σικό: κ¬Ð╚þÐ┌┬ █┌¤ª  ┌─ηρ×Ð ðόÐιð­Ð
+031ε█ι╚ρρ ε­Ð  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 39/28	     I
+021Molto tossico: pericolo di effetti irreversibili
+031molto gravi	per ingestione.
+011R 39/28	     NL
+021Zeer vergiftig: gevaar voor ernstige onherstelbare
+031effecten bij opname door de mond.
+011R 39/28	     P
+021Muito tóxico: perigo de efeitos irreversíveis muito
+031graves por ingestão.
+011R 4		     D
+021Bildet hochempfindliche explosionsgefährliche
+031Metallverbindungen.
+011R 4		     DK
+021Danner meget følsomme eksplosive metalforbindelser.
+011R 4		     E
+021Forma compuestos metálicos explosivos muy
+031sensibles.
+011R 4		     F
+021Forme des composés métalliques explosifs très
+031sensibles.
+011R 4		     GB
+021Forms very sensitive explosive metallic compounds.
+011R 4		     GR
+021║¯ηðητ¬╩ει █┌¤ª εþη¬ ‗ητε┬ εκρηκτικƒ┬ ðετη¤¤ικƒ┬
+031εÐ× ει┬.
+011R 4		     I
+021Forma composti metallici esplosivi molto
+031sensibili.
+011R 4		     NL
+021Vormt met metalen zeer gemakkelijk ontplofbare
+031verbindingen.
+011R 4		     P
+021Forma compostos metálicos explosivos muito
+031sensíveis.
+011R 40 	     D
+021Irreversibler Schaden möglich.
+011R 40 	     DK
+021Mulighed for varig skade på helbred.
+011R 40 	     E
+021Posibilidad de efectos irreversibles.
+011R 40 	     F
+021Possibilité d'effets irréversibles.
+011R 40 	     GB
+021Possible risks of irreversible effects.
+011R 40 	     GR
+021╣ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ð┌Ð¬ð­Ð ε█ι╚ρρ ε­Ð.
+011R 40 	     I
+021Possibilità di effetti irreversibili.
+011R 40 	     NL
+021Onherstelbare effecten zijn niet uitgesloten.
+011R 40 	     P
+021Possibilidades de efeitos irreversíveis.
+011R 40/20	     D
+021Gesundheitsschädlich: Möglichkeit irreversiblen
+031Schadens durch Einatmen.
+011R 40/20	     DK
+021Farlig: mulighed for varig skade på helbred
+031ved indånding.
+011R 40/20	     E
+021Nocivo: posibilidad de efectos irreversibles
+031por inhalación.
+011R 40/20	     F
+021Nocif: possibilité d'effets irréversibles
+031par inhalation.
+011R 40/20	     GB
+021Harmful: possible risk of irreversible effects
+031through inhalation.
+011R 40/20	     GR
+021E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð
+031ότηÐ ει █Ðƒετηι.
+011R 40/20	     I
+021Nocivo: possibilità di effetti irreversibili per
+031inalazione.
+011R 40/20	     NL
+021Schadelijk: bij inademing zijn onherstelbare
+031effecten niet uitgesloten.
+011R 40/20	     P
+021Nocivo: possibilidade de efeitos irreversíveis
+031por inalação.
+011R 40/20/21	     D
+021Gesundheitsschädlich: Möglichkeit irreversiblen
+031Schadens durch Einatmen und bei Berührung mit
+041der Haut.
+011R 40/20/21	     DK
+021Farlig: mulighed for varig skade på helbred ved
+031indånding og hudkontakt.
+011R 40/20/21	     E
+021Nocivo: posibilidad de efectos irreversibles por
+031inhalación y contacto con la piel.
+011R 40/20/21	     F
+021Nocif: possibilité d'effets irréversibles par
+031inhalation et par contact avec la peau.
+011R 40/20/21	     GB
+021Harmful: possible risk of irreversible effects
+031through inhalation and in contact with skin.
+011R 40/20/21	     GR
+021E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð
+031ότηÐ ει █Ðƒετηι κηι  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011R 40/20/21	     I
+021Nocivo: possibilità di effetti irreversibili per
+031inalazione e a contatto con la pelle.
+011R 40/20/21	     NL
+021Schadelijk: bij inademing en aanraking met de huid
+031zijn onherstelbare effecten niet uitgesloten.
+011R 40/20/21	     P
+021Nocivo: possibilidade de efeitos irreversíveis por
+031inalaçãoe em contacto com a pele.
+011R 40/20/21/22     D
+021Gesundheitsschädlich: Möglichkeit irreversiblen
+031Schadens durch Einatmen, Berührung mit der Haut
+041und durch Verschlucken.
+011R 40/20/21/22     DK
+021Farlig: mulighed for varig skade på helbred ved
+031indånding, hudkontakt og indtagelse.
+011R 40/20/21/22     E
+021Nocivo: posibilidad de efectos irreversibles por
+031inhalación, contacto con la piel e ingestión.
+011R 40/20/21/22     F
+021Nocif: possibilité d'effets irréversibles par
+031inhalation, par contact avec la peau et par
+041ingestion.
+011R 40/20/21/22     GB
+021Harmful: possible risk of irreversible effects
+031through inhalation, in contact with skin and if
+041swallowed.
+011R 40/20/21/22     GR
+021E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð
+031ότηÐ ει █Ðƒετηι,  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε
+041█ερ¬█τ­ η κητη█ό ε­┬.
+011R 40/20/21/22     I
+021Nocivo: possibilità di effetti irreversibili per
+031inalazione, a contatto con la pelle e per
+041ingestione.
+011R 40/20/21/22     NL
+021Schadelijk: bij inademing, aanraking met de huid
+031en opname door de mond zijn onherstelbare effecten
+041niet uitgesloten.
+011R 40/20/21/22     P
+021Nocivo: possibilidade de efeitos irreversíveis por
+031inalação, em contacto com a pele e por ingestão.
+011R 40/20/22	     D
+021Gesundheitsschädlich: Möglichkeit irreversiblen
+031Schadens durch Einatmen und durch Verschlucken.
+011R 40/20/22	     DK
+021Farlig: mulighed for varig skade på helbred ved
+031indånding og indtagelse.
+011R 40/20/22	     E
+021Nocivo: posibilidad de efectos irreversibles por
+031inhalación e ingestión.
+011R 40/20/22	     F
+021Nocif: possibilité d'effets irréversibles par
+031inhalation et par ingestion.
+011R 40/20/22	     GB
+021Harmful: possible risk of irreversible effects
+031through inhalation and if swallowed.
+011R 40/20/22	     GR
+021E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð
+031ότηÐ ει █Ðƒετηι κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 40/20/22	     I
+021Nocivo: possibilità di effetti irreversibili per
+031inalazione ed ingestione.
+011R 40/20/22	     NL
+021Schadelijk: bij inademing en opname door de mond
+031zijn onherstelbare effecten niet uitgesloten.
+011R 40/20/22	     P
+021Nocivo: possibilidade de efeitos irreversíveis por
+031inalação e ingestão.
+011R 40/21	     D
+021Gesundheitsschädlich: Möglichkeit irreversiblen
+031Schadens bei Berührung mit der Haut.
+011R 40/21	     DK
+021Farlig: mulighed for varig skade på helbred ved
+031hudkontakt.
+011R 40/21	     E
+021Nocivo: posibilidad de efectos irreversibles en
+031contacto con la piel.
+011R 40/21	     F
+021Nocif: possibilité d'effets irréversibles par
+031contact avec la peau.
+011R 40/21	     GB
+021Harmful: possible risk of irreversible effects in
+031contact with skin.
+011R 40/21	     GR
+021E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð  ε
+031ε█η¶η ðε τ┌ ╚ƒρðη.
+011R 40/21	     I
+021Nocivo: possibilità di effetti irreversibili a
+031contatto con la pelle.
+011R 40/21	     NL
+021Schadelijk: bij aanraking met de huid zijn
+031onherstelbare effecten niet uitgesloten.
+011R 40/21	     P
+021Nocivo: possibilidade de efeitos irreversíveis em
+031contacto com a pele.
+011R 40/21/22	     D
+021Gesundheitsschädlich: Möglichkeit irreversiblen
+031Schadens bei Berührung mit der Haut und durch
+041Verschlucken.
+011R 40/21/22	     DK
+021Farlig: mulighed for varig skade på helbred ved
+031hudkontakt og indtagelse.
+011R 40/21/22	     E
+021Nocivo: posibilidad de efectos irreversibles en
+031contacto con la piel e ingestión.
+011R 40/21/22	     F
+021Nocif: possibilité d'effets irréversibles par
+031contact avec la peau et par ingestion.
+011R 40/21/22	     GB
+021Harmful: possible risk of irreversible effects in
+031contact with skin and if swallowed.
+011R 40/21/22	     GR
+021E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð  ε
+031ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 40/21/22	     I
+021Nocivo: possibilità di effetti irreversibili a
+031contatto con la pelle e per ingestione.
+011R 40/21/22	     NL
+021Schadelijk: bij aanraking met de huid en opname
+031door de mond zijn onherstelbare effecten niet
+041uitgesloten.
+011R 40/21/22	     P
+021Nocivo: possibilidade de efeitos irreversíveis em
+031contacto com a pele e por ingestão.
+011R 40/22	     D
+021Gesundheitsschädlich: Möglichkeit irreversiblen
+031Schadens durch Verschlucken.
+011R 40/22	     DK
+021Farlig: mulighed for varig skade på helbred ved
+031indtagelse.
+011R 40/22	     E
+021Nocivo: posibilidad de efectos irreversibles por
+031ingestión.
+011R 40/22	     F
+021Nocif: possibilité d'effets irréversibles par
+031ingestion.
+011R 40/22	     GB
+021Harmful: possible risk of irreversible effects if
+031swallowed.
+011R 40/22	     GR
+021E█ι─¤η─ƒ┬: █ι‗ηÐ┌¬ κ¬Ð╚þÐ┌ι ðόÐιð­Ð ε█ι╚ρρ ε­Ð  ε
+031█ερ¬█τ­ ηκητη█ό ε­┬.
+011R 40/22	     I
+021Nocivo: possibilità di effetti irreversibili per
+031ingestione.
+011R 40/22	     NL
+021Schadelijk: bij opname door de mond zijn
+031onherstelbare effecten niet uitgesloten.
+011R 40/22	     P
+021Nocivo: possibilidade de efeitos irreversíveis
+031por ingestão.
+011R 41 	     D
+021Gefahr ernster Augenschäden.
+011R 41 	     DK
+021Risiko for alvorlig øjenskade.
+011R 41 	     E
+021Riesgo de lesiones oculares graves.
+011R 41 	     F
+021Risque de lésions oculaires graves.
+011R 41 	     GB
+021Risk of serious damage to eyes.
+011R 41 	     GR
+021K¬Ð╚þÐ┌┬  ┌─ηρ×Ð ┌¶‗η¤ðικ×Ð ─¤η─×Ð.
+011R 41 	     I
+021Rischio di gravi lesioni oculari.
+011R 41 	     NL
+021Gevaar voor ernstig oogletsel.
+011R 41 	     P
+021Risco de graves lesões oculares.
+011R 42 	     D
+021Sensibilisierung durch Einatmen möglich.
+011R 42 	     DK
+021Kan give overfølsomhed ved indånding.
+011R 42 	     E
+021Posibilidad de sensibilización por inhalación.
+011R 42 	     F
+021Peut entraîner une sensibilisation par inhalation.
+011R 42 	     GB
+021May cause sensitization by inhalation.
+011R 42 	     GR
+021M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει εþηι ‗ητ┌█┌¬η η
+031ότηÐ ει █Ðƒετηι.ει █Ðι.
+011R 42 	     I
+021Può provocare sensibilizzazione per inalazione.
+011R 42 	     NL
+021Kan overgevoeligheid veroorzaken bij inademing.
+011R 42 	     P
+021Pode causar sensibilização por inalação.
+011R 42/43	     D
+021Sensibilisierung durch Einatmen und Hautkontakt
+031möglich.
+011R 42/43	     DK
+021Kan give overfølsomhed ved indånding og ved
+031kontakt med huden.
+011R 42/43	     E
+021Posibilidad de sensibilización por inhalación y
+031en contacto con la piel.
+011R 42/43	     F
+021Peut entraîner une sensibilisation par inhalation
+031et par contact avec la peau.
+011R 42/43	     GB
+021May cause sensitization by inhaltion and skin
+031contact.
+011R 42/43	     GR
+021M█┌ρε¬ █η █ρ┌κη¤ƒ ει εþηι ‗ητ┌█┌¬η η ότηÐ
+031ει █Ðƒετηι κηι  εε█η¶η ðε τ┌ ╚ƒρðη.
+011R 42/43	     I
+021Può provocare sensibilizzazione per inalazione
+031e contatto con la pelle.
+011R 42/43	     NL
+021Kan overgevoeligheid veroorzaken bij inademing
+031of contact met de huid.
+011R 42/43	     P
+021Pode causar sensibilização por inalação e em
+031contacto com a pele.
+011R 43 	     D
+021Sensibilisierung durch Hautkontakt möglich.
+011R 43 	     DK
+021Kan give overfølsomhed ved kontakt med huden.
+011R 43 	     E
+021Posibilidad de sensibilización en contacto con la
+031piel.
+011R 43 	     F
+021Peut entraîner une sensibilisation par contact avec
+031la peau.
+011R 43 	     GB
+021May cause sensitization by skin contact.
+011R 43 	     GR
+021M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει εþηι ‗ητ┌█┌¬η η  ε ε█η¶η ðε
+031τ┌ ╚ƒρðη.
+011R 43 	     I
+021Può provocare sensibilizzazione per contatto con
+031la pelle.
+011R 43 	     NL
+021Kan overgevoeligheid veroorzaken bij contact met
+031de huid.
+011R 43 	     P
+021Pode causar sensibilização em contacto com a pele.
+011R 44 	     D
+021Explosionsgefahr bei Erhitzen unter Einschluß.
+011R 44 	     DK
+021Eksplosionsfarlig ved opvarmning under indeslutning.
+011R 44 	     E
+021Riesgo de explosión al calentarlo en ambiente
+031confinado.
+011R 44 	     F
+021Risque d'explosion si chauffé en ambiance confinée.
+011R 44 	     GB
+021Risk of explosion if heated under confinement.
+011R 44 	     GR
+021K¬Ð╚þÐ┌┬ εκρησε­┬ ερÐ ‗ερðηÐ‗ε¬ þ█ό █ερι┌ρι ðό.
+011R 44 	     I
+021Rischio di esplosione per riscaldamento in
+031ambiente confinato.
+011R 44 	     NL
+021Ontploffingsgevaar bij verwarming in afgesloten
+031toestand.
+011R 44 	     P
+021Risco de explosão se aquecido em ambiente fechado.
+011R 45 	     D
+021Kann Krebs erzeugen.
+011R 45 	     DK
+021Kan fremkalde kræft.
+011R 45 	     E
+021Puede causar cáncer.
+011R 45 	     F
+021Peut provoquer le cancer.
+011R 45 	     GB
+021May cause cancer.
+011R 45 	     GR
+021M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει κηρκ¬Ð┌.
+011R 45 	     I
+021Può provocare il cancro.
+011R 45 	     NL
+021Kan kanker veroorzaken.
+011R 45 	     P
+021Pode causar o cancro.
+011R 45/22	     D
+021Kann Krebs erzeugen./ Auch Gesundheitsschädlich
+031beim Verschlucken.
+011R 46 	     D
+021Kann vererbbare Schäden verursachen.
+011R 46 	     DK
+021Kan forårsage arvelige genetiske skader.
+011R 46 	     E
+021Puede causar alteraciones genéticas hereditarias.
+011R 46 	     F
+021Peut provoquer des altérations génétiques
+031héréditaires.
+011R 46 	     GB
+021May cause heritable genetic damage.
+011R 46 	     GR
+021M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει κ¤ηρ┌Ð┌ðικƒ┬ ┼εÐετικƒ┬ ─¤ρ─ε┬.
+011R 46 	     I
+021Può provocare alterazioni genetiche ereditarie.
+011R 46 	     NL
+021Kan erfelijke genetische schade veroorzaken.
+011R 46 	     P
+021Pode causar alterações genéticas hereditárias.
+011R 48 	     D
+021Gefahr ernster Gesundheitsschäden bei längerer
+031Exposition.
+011R 48 	     DK
+021Alvorlig sundhedsfare ved længere tids påvirkning.
+011R 48 	     E
+021Riesgo de efectos graves para la salud en caso de
+031exposición prolongada.
+011R 48 	     F
+021Risque d'effets graves pour la santé en cas
+031d'exposition prolongée.
+011R 48 	     GB
+021Danger of serious damage to health by prolonged
+031exposure.
+011R 48 	     GR
+021K¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη η█┌
+031█ηρητετηðƒÐη ƒ κ‗ε η.
+011R 48 	     I
+021Pericolo di gravi danni per la salute in caso di
+031esposizione prolungata.
+011R 48 	     NL
+021Gevaar voor ernstige schade aan de gezondheid bij
+031langdurige blootstelling.
+011R 48 	     P
+021Risco di efeitos graves para a saúde em caso de
+031exposição prolongada.
+011R 48/20	     D
+021Gesundheitsschädlich: Gefahr ernster Gesundheits-
+031schäden bei längerer Exposition durch Einatmen.
+011R 48/20	     DK
+021Farlig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved indånding.
+011R 48/20	     E
+021Nocivo: riesgo de efectos graves para la salud en
+031caso de exposición prolongada por inhalación.
+011R 48/20	     F
+021Nocif: risque d'effets graves pour la santé en cas
+031d'exposition prolongée par inhalation.
+011R 48/20	     GB
+021Harmful: danger of serious damage to health by
+031prolonged exposure through inhalation.
+011R 48/20	     GR
+021E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬
+031ª τερη η█ό █ηρ ητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι.
+011R 48/20	     I
+021Nocivo: pericolo di gravi danni per la salute in
+031caso di esposizione prolungata per inalazione.
+011R 48/20	     NL
+021Schadelijk: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij
+041inademing.
+011R 48/20	     P
+021Nocivo: risco de efeitos graves para a saúde em
+031caso de exposição prolongada por inalação.
+011R 48/20/21	     D
+021Gesundheitsschädlich: Gefahr ernster Gesundheits-
+031schäden bei längerer Exposition durch Einatmen und
+041durch Berührung mit der Haut.
+011R 48/20/21	     DK
+021Farlig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved indånding og hudkontakt.
+011R 48/20/21	     E
+021Nocivo: riesgo de efectos graves para la salud en
+031caso de exposición prolongada por inhalación y
+041contacto con la piel.
+011R 48/20/21	     F
+021Nocif: risque d'effets graves pour la santé en
+031cas d'exposition prolongée par inhalation et par
+041contact avec la peau.
+011R 48/20/21	     GB
+021Harmful: danger of serious damage to health by
+031prolonged exposure through inhalation and in
+041contact with skin.
+011R 48/20/21	     GR
+021E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬
+031ª τερη η█ό █ηρητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι
+041κηι  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011R 48/20/21	     I
+021Nocivo: pericolo di gravi danni alla salute in
+031caso di esposizione prolungata per inalazione e a
+041contatto con la pelle.
+011R 48/20/21	     NL
+021Schadelijk: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij
+041inademing en aanraking met de huid.
+011R 48/20/21	     P
+021Nocivo: risco de efeitos graves para a saúde em
+031caso de exposição prolongada por inalação e em
+041contacto com a pele.
+011R 48/20/21/22     D
+021Gesundheitsschädlich: Gefahr ernster Gesundheits-
+031schäden bei längerer Exposition durch Einatmen,
+041Berührung mit der Haut und durch Verschlucken.
+011R 48/20/21/22     DK
+021Farlig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved indånding, hudkontakt og indtagelse.
+011R 48/20/21/22     E
+021Nocivo: riesgo de efectos graves para la salud en
+031caso de exposición prolongada por inhalación,
+041contacto con la piel e ingestión.
+011R 48/20/21/22     F
+021Nocif: risque d'effets graves pour la santé en cas
+031d'exposition prolongée par inhalation, par contact
+041avec la peau et par ingestion.
+011R 48/20/21/22     GB
+021Harmful: danger of serious damage to health by
+031prolonged exposure through inhalation, in contact
+041with skin and if swallowed.
+011R 48/20/21/22     GR
+021E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬
+031ª τερη η█ό█ηρ ητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι,  ε
+041ε█η¶η ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 48/20/21/22     I
+021Nocivo: pericolo di gravi danni alla salute in
+031caso di esposizione prolungata per inalazione, a
+041contatto con la pelle e per ingestione.
+011R 48/20/21/22     NL
+021Schadelijk: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij inade
+041ming, aanraking met de huid en opname door de mond.
+011R 48/20/21/22     P
+021Nocivo: risco de efeitos graves para a saúde em
+031caso de exposição prolongada por inalação, em
+041contacto com a pele e por ingestão.
+011R 48/20/22	     D
+021Gesundheitsschädlich: Gefahr ernster Gesundheits-
+031schäden bei längerer Exposition durch Einatmen und
+041durch Verschlucken.
+011R 48/20/22	     DK
+021Farlig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved indånding og indtagelse.
+011R 48/20/22	     E
+021Nocivo: riesgo de efectos graves para la salud en
+031caso de exposición prolongada por inhalación e
+041ingestión.
+011R 48/20/22	     F
+021Nocif: risque d'effets graves pour la santé en cas
+031d'exposition prolongée par inhalation et par
+041ingestion.
+011R 48/20/22	     GB
+021Harmful: danger of serious damage to health by
+031prolonged exposure through inhalation and if
+041swallowed.
+011R 48/20/22	     GR
+021E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬
+031ª τερη η█ό █ηρητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι
+041κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 48/20/22	     I
+021Nocivo: pericolo di gravi danni alla salute in
+031caso di esposizione prolungata per inalazione e
+041ingestione.
+011R 48/20/22	     NL
+021Schadelijk: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij
+041inademing en opname door de mond.
+011R 48/20/22	     P
+021Nocivo: risco de efeitos graves para a saúde em
+031caso de exposição prolongada por inalação e
+041ingestão.
+011R 48/21	     D
+021Gesundheitsschädlich: Gefahr ernster Gesundheits-
+031schäden bei längerer Exposition durch Berührung
+041mit der Haut.
+011R 48/21	     DK
+021Farlig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved hudkontakt.
+011R 48/21	     E
+021Nocivo: riesgo de efectos graves para la salud en
+031caso de exposición prolongada por contacto con la
+041piel.
+011R 48/21	     F
+021Nocif: risque d'effets graves pour la santé en cas
+031d'exposition prolongée par contact avec la peau.
+011R 48/21	     GB
+021Harmful: danger of serious damage to health by
+031prolonged exposure in contact with skin.
+011R 48/21	     GR
+021E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬
+031ª τερη η█ό █ηρητετηðƒÐη ƒκ‗ε η  ε ε█η¶η ðε τ┌
+041╚ƒρðη.
+011R 48/21	     I
+021Nocivo: pericolo di gravi danni alla salute in
+031caso di esposizione prolungata a contatto con
+041la pelle.
+011R 48/21	     NL
+021Schadelijk: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij
+041aanraking met de huid.
+011R 48/21	     P
+021Nocivo: risco de efeitos graves para a saúde em
+031caso de exposição prolongada em contacto com a
+041pele.
+011R 48/21/22	     D
+021Gesundheitsschädlich: Gefahr ernster Gesundheits-
+031schäden bei längerer Exposition durch Berührung
+041mit der Haut und durch Verschlucken.
+011R 48/21/22	     DK
+021Farlig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved hudkontakt og indtagelse.
+011R 48/21/22	     E
+021Nocivo: riesgo de efectos graves para la salud en
+031caso de exposición prolongada por contacto con la
+041piel e ingestión.
+011R 48/21/22	     F
+021Nocif: risque d'effets graves pour la santé en cas
+031d'exposition prolongée par contact avec la peau et
+041par ingestion.
+011R 48/21/22	     GB
+021Harmful: danger of serious damage to health by
+031prolonged exposure in contact with skin and if
+041swallowed.
+011R 48/21/22	     GR
+021E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬
+031ª τερη η█ό █ηρητετηðƒÐη ƒκ‗ε η  ε ε█η¶η ðε τ┌
+041╚ƒρðη κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 48/21/22	     I
+021Nocivo: pericolo di gravi danni alla salute in
+031caso di esposizione prolungata a contatto con la pelle
+041e per ingestione.
+011R 48/21/22	     NL
+021Schadelijk: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij
+041aanraking met de huid en opname door de mond.
+011R 48/21/22	     P
+021Nocivo: risco de efeitos graves para a saúde em
+031caso de exposição prolongada em contacto com a
+041pele e por ingestão.
+011R 48/22	     D
+021Gesundheitsschädlich: Gefahr ernster Gesundheits-
+031schäden bei längerer Exposition durch Verschlucken.
+011R 48/22	     DK
+021Farlig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved indtagelse.
+011R 48/22	     E
+021Nocivo: riesgo de efectos graves para la salud en
+031caso de exposición prolongada por ingestión.
+011R 48/22	     F
+021Nocif: risque d'effets graves pour la santé en cas
+031d'exposition prolongée par ingestion.
+011R 48/22	     GB
+021Harmful: danger of serious damage to health by
+031prolonged exposure if swallowed.
+011R 48/22	     GR
+021E█ι─¤η─ƒ┬: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬
+031ª τερη η█ό █ηρητετηðƒÐη ƒκ‗ε η  ε █ερ¬█τ­ η
+041κητη█ό ε­┬.
+011R 48/22	     I
+021Nocivo: pericolo di gravi danni alla salute in
+031caso di esposizione prolungata per ingestione.
+011R 48/22	     NL
+021Schadelijk: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij
+041opname door de mond.
+011R 48/22	     P
+021Nocivo: risco de efeitos graves para a saúde em
+031caso de exposição prolongada por ingestão.
+011R 48/23	     D
+021Giftig: Gefahr ernster Gesundheitsschäden bei
+031längerer Exposition durch Einatmen.
+011R 48/23	     DK
+021Giftig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved indånding.
+011R 48/23	     E
+021Tóxico: riesgo de efectos graves para la salud en
+031caso de exposición prolongada por inhalación.
+011R 48/23	     F
+021Toxique: risque d'effets graves pour la santé en
+031cas d'exposition prolongée par inhalation.
+011R 48/23	     GB
+021Toxic: danger of serious damage to health by
+031prolonged exposure through inhalation.
+011R 48/23	     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη
+031η█ό █ηρητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι.
+011R 48/23	     I
+021Tossico: pericolo di gravi danni alla salute in
+031caso di esposizione prolungata per inalazione.
+011R 48/23	     NL
+021Vergiftig: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij
+041inademing.
+011R 48/23	     P
+021Tóxico: risco de efeitos graves para a saúde em
+031caso de exposição prolongada por inalação.
+011R 48/23/24	     D
+021Giftig: Gefahr ernster Gesundheitsschäden bei
+031längerer Exposition durch Einatmen und durch
+041Berührung mit der Haut.
+011R 48/23/24	     DK
+021Giftig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved indånding og hudkontakt.
+011R 48/23/24	     E
+021Tóxico: riesgo de efectos graves para la salud en
+031caso de exposición prolongada por inhalación y
+041contacto con la piel.
+011R 48/23/24	     F
+021Toxique: risque d'effets graves pour la santé en
+031cas d'exposition prolongée par inhalation et par
+041contact avec la peau.
+011R 48/23/24	     GB
+021Toxic: danger of serious damage to health by
+031prolonged exposure through inhalation and in
+041contact with skin.
+011R 48/23/24	     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη
+031η█ό █ηρητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι κηι  ε
+041ε█η¶η ðε τ┌ ╚ƒρðη.
+011R 48/23/24	     I
+021Tossico: pericolo di gravi danni alla salute in
+031caso di esposizione prolungata per inalazione e a
+041contatto con la pelle.
+011R 48/23/24	     NL
+021Vergiftig: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij
+041inademing en aanraking met de huid.
+011R 48/23/24	     P
+021Tóxico: risco de efeitos graves para a saúde em
+031caso de exposição prolongada por inalação e em
+041contacto com a pele.
+011R 48/23/24/25     D
+021Giftig: Gefahr ernster Gesundheitsschäden bei
+031längerer Exposition durch Einatmen, Berührung
+041mit der Haut und durch Verschlucken.
+011R 48/23/24/25     DK
+021Giftig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved indånding, hudkontakt og indtagelse.
+011R 48/23/24/25     E
+021Tóxico: riesgo de efectos graves para la salud en
+031caso de exposición prolongada por inhalación,
+041contacto con la piel e ingestión.
+011R 48/23/24/25     F
+021Toxique: risque d'effets graves pour la santé en
+031cas d'exposition prolongée par inhalation, par
+041contact avec la peau et par ingestion.
+011R 48/23/24/25     GB
+021Toxic: danger of serious damage to health by
+031prolonged exposure through inhalation, in contact
+041with skin and if swallowed.
+011R 48/23/24/25     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη
+031η█ό █ηρητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι,  ε ε█η¶η
+041ðε τ┌ ╚ƒρðη κηι  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 48/23/24/25     I
+021Tossico: pericolo di gravi danni alla salute in
+031caso di esposizione prolungata per inalazione, a
+041contatto con la pelle e per ingestione.
+011R 48/23/24/25     NL
+021Vergiftig: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij inade-
+041ming, aanraking met de huid en opname door de mond.
+011R 48/23/24/25     P
+021Tóxico: risco de efeitos graves para a saúde em
+031caso de exposição prolongada por inalação, em
+041contacto com a pele e poringestão.
+011R 48/23/25	     D
+021Giftig: Gefahr ernster Gesundheitsschäden bei
+031längerer Exposition durch Einatmen und durch
+041Verschlucken.
+011R 48/23/25	     DK
+021Giftig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved indånding og og indtagelse.
+011R 48/23/25	     E
+021Tóxico: riesgo de efectos graves para la salud
+031en caso de exposición prolongada por inhalación
+041e ingestión.
+011R 48/23/25	     F
+021Toxique: risque d'effets graves pour la santé en
+031cas d'exposition prolongée par inhalation et par
+041ingestion.
+011R 48/23/25	     GB
+021Toxic: danger of serious damage to health by
+031prolonged exposure through inhalation and if
+041swallowed.
+011R 48/23/25	     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη
+031η█ό █ηρητετηðƒÐη ƒκ‗ε η ότηÐ ει █Ðƒετηι κηι  ε
+041█ερ¬█τ­ η κητη█ό ε­┬.
+011R 48/23/25	     I
+021Tossico: pericolo di gravi danni alla salute in
+031caso di esposizione prolungata per inalazione ed
+041ingestione.
+011R 48/23/25	     NL
+021Vergiftig: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij
+041inademing en opname door de mond.
+011R 48/23/25	     P
+021Tóxico: risco de efeitos graves para a saúde em
+031caso de exposição prolongada por inalação e
+041ingestão.
+011R 48/24	     D
+021Giftig: Gefahr ernster Gesundheitsschäden bei
+031längerer Exposition durch Berührung mit der Haut.
+011R 48/24	     DK
+021Giftig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved hudkontakt.
+011R 48/24	     E
+021Tóxico: riesgo de efectos graves para la salud en
+031caso de exposición prolongada por contacto con la
+041piel.
+011R 48/24	     F
+021Toxique: risque d'effets graves pour la santé en
+031cas d'exposition prolongée par contact avec la
+041peau.
+011R 48/24	     GB
+021Toxic: danger of serious damage to health by
+031prolonged exposure in contact with skin.
+011R 48/24	     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη
+031η█ό █ηρητετηðƒÐη ƒκ‗ε η  ε ε█η¶η ðε τ┌ ╚ƒρðη.
+011R 48/24	     I
+021Tossico: pericolo di gravi danni alla salute in
+031caso di esposizione prolungata a contatto con la
+041pelle.
+011R 48/24	     NL
+021Vergiftig: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij
+041aanraking met de huid.
+011R 48/24	     P
+021Tóxico: risco de efeitos graves para a saúde em
+031caso de exposição prolongada em contacto com a
+041pele.
+011R 48/24/25	     D
+021Giftig: Gefahr ernster Gesundheitsschäden bei
+031längerer Exposition durch Berührung mit der Haut
+041und durch Verschlucken.
+011R 48/24/25	     DK
+021Giftig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved hudkontakt og indtagelse.
+011R 48/24/25	     E
+021Tóxico: riesgo de efectos graves para la salud
+031en caso de exposición prolongada por contacto
+041con la piel e ingestión.
+011R 48/24/25	     F
+021Toxique: risque d'effets graves pour la santé en
+031cas d'exposition prolongée par contact avec la
+041peau et par ingestion.
+011R 48/24/25	     GB
+021Toxic: danger of serious damage to health by
+031prolonged exposure in contact with skin and if
+041swallowed.
+011R 48/24/25	     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη
+031η█ό █ηρητετηðƒÐη ƒκ‗ε η  ε ε█η¶η ðε τ┌ ╚ƒρðη κηι
+041 ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 48/24/25	     I
+021Tossico: pericolo di gravi danni alla salute in
+031caso di esposizione prolungata a contatto con la
+041pelle e per ingestione.
+011R 48/24/25	     NL
+021Vergiftig: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij
+041aanraking met de huid en opname door de mond.
+011R 48/24/25	     P
+021Tóxico: risco de efeitos graves para a saúde em
+031caso de exposição prolongada em contacto com a
+041pele e por ingestão.
+011R 48/25	     D
+021Giftig: Gefahr ernster Gesundheitsschäden bei
+031längerer Exposition durch Verschlucken.
+011R 48/25	     DK
+021Giftig: alvorlig sundhedsfare ved længere tids
+031påvirkning ved indtagelse.
+011R 48/25	     E
+021Tóxico: riesgo de efectos graves para la salud en
+031caso de exposición prolongada por ingestión.
+011R 48/25	     F
+021Toxique: risque d'effets graves pour la santé en
+031cas d'exposition prolongée par ingestion.
+011R 48/25	     GB
+021Toxic: danger of serious damage to health by
+031prolonged exposure if swallowed.
+011R 48/25	     GR
+021T┌σικό: κ¬Ð╚þÐ┌┬  ┌─ηρη┬ ─¤ρ─η┬ τη┬ þ┼ε¬η┬ ª τερη
+031η█ό █ηρητετηðƒÐη ƒκ‗ε η  ε █ερ¬█τ­ η κητη█ό ε­┬.
+011R 48/25	     I
+021Tossico: pericolo di gravi danni alla salute in
+031caso di esposizione prolungata per ingestione.
+011R 48/25	     NL
+021Vergiftig: gevaar voor ernstige schade aan de
+031gezondheid bij langdurige blootstelling bij
+041opname door de mond.
+011R 48/25	     P
+021Tóxico: risco de efeitos graves para a saúde em
+031caso de exposição prolongada por ingestão.
+011R 49 	     D
+021Kann Krebs erzeugen beim Einatmen.
+011R 49 	     DK
+021Kan fremkalde kræft ved indånding.
+011R 49 	     E
+021Puede causar cáncer por inhalación.
+011R 49 	     F
+021Peut provoquer le cancer par inhalation.
+011R 49 	     GB
+021May cause cancer by inhalation.
+011R 49 	     GR
+021M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει κηρκ¬Ð┌ ότηÐ ει █Ðƒετηι.
+011R 49 	     I
+021Può provocare il cancro per inalazione.
+011R 49 	     NL
+021Kan kanker veroorzaken bij inademing.
+011R 49 	     P
+021Pode causar o cancro por inalação.
+011R 5		     D
+021Beim Erwärmen explosionsfähig.
+011R 5		     DK
+021Eksplosionsfarlig ved opvarmning.
+011R 5		     E
+021Peligro de explosión en caso de calentamiento.
+011R 5		     F
+021Danger d'explosion sous l'action de la chaleur.
+011R 5		     GB
+021Heating may cause an explosion.
+011R 5		     GR
+021▓ƒρðηÐ η ð█┌ρε¬ Ðη █ρ┌κη¤ƒ ει ƒκρηση.
+011R 5		     I
+021Pericolo di esplosione per riscaldamento.
+011R 5		     NL
+021Ontploffingsgevaar door verwarming.
+011R 5		     P
+021Perigo de explosão sob a acção do calor.
+011R 50 	     D
+021Sehr giftig für Wasserorganismen.
+011R 50 	     DK
+021Meget giftig for organismer, der lever i vand.
+011R 50 	     E
+021Muy tóxico para los organismos acuáticos.
+011R 50 	     F
+021Très toxique pour les organismes aquatiques.
+011R 50 	     GB
+021Very toxic to aquatic organisms.
+011R 50 	     GR
+021╣┌¤ª τ┌σικό ┼ιη τ┌þ┬ þ╚ρό─ι┌þ┬ ┌ρ┼ηÐι ð┌ª┬.
+011R 50 	     I
+021Altamente tossico per gli organismi acquatici.
+011R 50 	     NL
+021Zeer vergiftig voor in het water levende
+031organismen.
+011R 50 	     P
+021Muito tóxico para organismos aquáticos.
+011R 50/53	     D
+021Sehr giftig für Wasserorganismen, kann in
+031Gewässern längerfristig schädliche Wirkungen haben.
+011R 50/53	     DK
+021Meget giftig for organismer, der lever i vand; kan
+031forårsage uønskede langtidsvirkninger i
+041vandmiljøet.
+011R 50/53	     E
+021Muy tóxico para los organismos acuáticos, puede
+031provocar a largo plazo efectos negativos en el
+041medio ambiente acuático.
+011R 50/53	     F
+021Très toxique pour les organismes aquatiques, peut
+031entraîner des effets néfastes à long terme pour
+041l'environnement aquatique.
+011R 50/53	     GB
+021Very toxic to aquatic organisms, may cause long-
+031term adverse effects in the aquatic environment.
+011R 50/53	     GR
+021╣┌¤ª τ┌σικό ┼ιη τ┌þ┬ þ╚ρό─ι┌þ┬ ┌ρ┼ηÐι ð┌ª┬, ð█┌ρε¬
+031Ðη █ρ┌κη¤ƒ ει ðηκρ┌¯ρόÐιε┬ ╚þ ðεÐε¬┬ ε█ι█τ× ει┬
+041 τ┌ þ╚ρτιÐ┌ █ερι─ρ¤¤┌Ð.
+011R 50/53	     I
+021Altamente tossico per gli organismi acquatici, può
+031provocare a lungo termine effetti negativi per
+041l'ambiente acquatico.
+011R 50/53	     NL
+021Zeer vergiftig voor in het water levende
+031organismen; kan in het aquatisch milieu op lange
+041termijn schadelijke effecten veroorzaken.
+011R 50/53	     P
+021Muito tóxico para os organismos aquáticos, podendo
+031causar efeitos nefastos a longo prazo no ambiente
+041aquático.
+011R 51 	     D
+021Giftig für Wasserorganismen.
+011R 51 	     DK
+021Giftig for organismer, der lever i vand.
+011R 51 	     E
+021Tóxico para los organismos acuáticos.
+011R 51 	     F
+021Toxique pour les organismes aquatiques.
+011R 51 	     GB
+021Toxic to aquatic organisms.
+011R 51 	     GR
+021T┌σικό ┼ιη τ┌þ┬ þ╚ρό─ι┌þ┬ ┌ρ┼ηÐι ð┌ª┬.
+011R 51 	     I
+021Tossico per gli organismi acquatici.
+011R 51 	     NL
+021Vergiftig voor in het water levende organismen.
+011R 51 	     P
+021Tóxico para os organismos aquáticos.
+011R 51/53	     D
+021Giftig für Wasserorganismen, kann in Gewässern
+031längerfristig schädliche Wirkungen haben.
+011R 51/53	     DK
+021Giftig for organismer, der lever i vand; kan
+031forårsage uønskede langtidsvirkninger i
+041vandmiljøet.
+011R 51/53	     E
+021Tóxico para los organismos acuáticos, puede
+031provocar a largo plazo efectos negativos en el
+041medio ambiente acuático.
+011R 51/53	     F
+021Toxique pour les organismes aquatiques, peut
+031entraîner des effets néfastes à long terme pour
+041l'environnement aquatique.
+011R 51/53	     GB
+021Toxic to aquatic organisms, may cause long-term
+031adverse effects in the aquatic environment.
+011R 51/53	     GR
+021T┌σικό ┼ιη τ┌þ┬ þ╚ρό─ι┌þ┬ ┌ρ┼ηÐι ð┌ª┬, ð█┌ρε¬ Ðη
+031█ρ┌κη¤ƒ ειðηκρ┌¯ρόÐιε┬ ╚þ ðεÐε¬┬ ε█ι█τ× ει┬  τ┌
+041þ╚ρτιÐ┌ █ερι─ρ¤¤┌Ð.
+011R 51/53	     I
+021Tossico per gli organismi acquatici, può provocare
+031a lungo termine effetti negativi per l'ambiente
+041acquatico.
+011R 51/53	     NL
+021Vergiftig voor in het water levende organismen;
+031kan in het aquatisch milieu op lange termijn
+041schadelijke effecten veroorzaken.
+011R 51/53	     P
+021Tóxico para os organismos aquáticos, podendo
+031causar efeitos nefastos a longo prazo no ambiente
+041aquático.
+011R 52 	     D
+021Schädlich für Wasserorganismen.
+011R 52 	     DK
+021Skadelig for organismer, der lever i vand.
+011R 52 	     E
+021Nocivo para los organismos acuáticos.
+011R 52 	     F
+021Nocif pour les organismes aquatiques.
+011R 52 	     GB
+021Harmful to aquatic organisms.
+011R 52 	     GR
+021E█ι─¤η─ƒ┬ ┼ιη τ┌þ┬ þ╚ρό─ι┌þ┬ ┌ρ┼ηÐι ð┌ª┬.
+011R 52 	     I
+021Nocivo per gli organismi acquatici.
+011R 52 	     NL
+021Schadelijk voor in het water levende organismen.
+011R 52 	     P
+021Nocivo para os organismos aquáticos.
+011R 52/53	     D
+021Schädlich für Wasserorganismen, kann in Gewässern
+031längerfristig schädliche Wirkungen haben.
+011R 52/53	     DK
+021Skadelig for organismer, der lever i vand; kan
+031forårsage uønskede langtidsvirkninger i
+041vandmiljøet.
+011R 52/53	     E
+021Nocivo para los organismos acuáticos, puede
+031provocar a largo plazo efectos negativos en el
+041medio ambiente acuático.
+011R 52/53	     F
+021Nocif pour les organismes aquatiques, peut
+031entraîner des effets néfastes à long terme pour
+041l'environnement aquatique.
+011R 52/53	     GB
+021Harmful to aquatic organisms, may cause long-term
+031adverse effects in the aquatic environment.
+011R 52/53	     GR
+021E█ι─¤η─ƒ┬ ┼ιη τ┌þ┬ þ╚ρό─ι┌þ┬ ┌ρ┼ηÐι ð┌ª┬, ð█┌ρε¬
+031Ðη █ρ┌κη¤ƒ ει ðηκρ┌¯ρόÐιε┬ ╚þ ðεÐε¬┬ ε█ι█τ× ει┬
+041 τ┌ þ╚ρτιÐ┌ █ερι─ρ¤¤┌Ð.
+011R 52/53	     I
+021Nocivo per gli organismi acquatici, può provocare
+031a lungo termine effetti negativi per l'ambiente
+041acquatico.
+011R 52/53	     NL
+021Schadelijk voor in het water levende organismen;
+031kan in het aquatisch milieu op lange termijn
+041schadelijke effecten veroorzaken.
+011R 52/53	     P
+021Nocivo para os organismos aquáticos, podendo
+031causar efeitos nefastos a longo prazo no ambiente
+041aquático.
+011R 53 	     D
+021Kann in Gewässern längerfristig schädliche Wirkungen
+031haben.
+011R 53 	     DK
+021Kan forårsage uønskede langtidsvirkninger i
+031vandmiljøet.
+011R 53 	     E
+021Puede provocar a largo plazo efectos negativos en
+031el medio ambiente acuático.
+011R 53 	     F
+021Peut entraîner des effets néfastes à long terme
+031pour l'environnement aquatique.
+011R 53 	     GB
+021May cause long-term adverse effects in the aquatic
+031environment.
+011R 53 	     GR
+021M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει ðηκρ┌¯ρόÐιε┬
+031╚þ ðεÐε¬┬ ε█ι█τ× ει┬  τ┌ þ╚ρτιÐ┌ █ερι─ρ¤¤┌Ð.
+011R 53 	     I
+021Può provocare a lungo termine effetti negativi per
+031l'ambiente acquatico.
+011R 53 	     NL
+021Kan in het aquatisch milieu op lange termijn
+031schadelijke effecten veroorzaken.
+011R 53 	     P
+021Pode causar efeitos nefastos a longo prazo no
+031ambiente aquático.
+011R 54 	     D
+021Giftig für Pflanzen.
+011R 54 	     DK
+021Giftig for planter.
+011R 54 	     E
+021Tóxico para la flora.
+011R 54 	     F
+021Toxique pour la flore.
+011R 54 	     GB
+021Toxic to flora.
+011R 54 	     GR
+021T┌σικό ┼ιη τη ¯¤­ρ¬╚η.
+011R 54 	     I
+021Tossico per la flora.
+011R 54 	     NL
+021Vergiftig voor planten.
+011R 54 	     P
+021Tóxico para a flora.
+011R 55 	     D
+021Giftig für Tiere.
+011R 55 	     DK
+021Giftig for dyr.
+011R 55 	     E
+021Tóxico para la fauna.
+011R 55 	     F
+021Toxique pour la faune.
+011R 55 	     GB
+021Toxic to fauna.
+011R 55 	     GR
+021T┌σικό ┼ιη τηÐ █ηÐ¬╚η.
+011R 55 	     I
+021Tossico per la fauna.
+011R 55 	     NL
+021Vergiftig voor dieren.
+011R 55 	     P
+021Tóxico para a fauna.
+011R 56 	     D
+021Giftig für Bodenorganismen.
+011R 56 	     DK
+021Giftig for organismer i jordbunden.
+011R 56 	     E
+021Tóxico para los organismos del suelo.
+011R 56 	     F
+021Toxique pour les organismes du sol.
+011R 56 	     GB
+021Toxic to soil organisms.
+011R 56 	     GR
+021T┌σικό ┼ιη τ┌þ┬ ┌ρ┼ηÐι ð┌ª┬ τ┌þ ε╚ρ¶┌þ┬.
+011R 56 	     I
+021Tossico per gli organismi del terreno.
+011R 56 	     NL
+021Vergiftig voor bodemorganismen.
+011R 56 	     P
+021Tóxico para os organismos do solo.
+011R 57 	     D
+021Giftig für Bienen.
+011R 57 	     DK
+021Giftig for bier.
+011R 57 	     E
+021Tóxico para las abejas.
+011R 57 	     F
+021Toxique pour les abeilles.
+011R 57 	     GB
+021Toxic to bees.
+011R 57 	     GR
+021T┌σικό ┼ιη τι┬ ðƒ¤ι  ε┬.
+011R 57 	     I
+021Tossico per le api.
+011R 57 	     NL
+021Vergiftig voor bijen.
+011R 57 	     P
+021Tóxico para as abelhas.
+011R 58 	     D
+021Kann längerfristig schädliche Wirkungen auf die
+031Umwelt haben.
+011R 58 	     DK
+021Kan forårsage uønskede langtidsvirkninger i
+031miljøet.
+011R 58 	     E
+021Puede provocar a largo plazo efectos negativos en
+031el medio ambiente.
+011R 58 	     F
+021Peut entraîner des effets néfastes à long terme
+031pour l'environnement.
+011R 58 	     GB
+021May cause long-term adverse effects in the
+031environment.
+011R 58 	     GR
+021M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει ðηκρ┌¯ρόÐιε┬ ╚þ ðεÐε¬┬
+031ε█ι█τ× ει┬  τ┌ █ερι─ρ¤¤┌Ð.
+011R 58 	     I
+021Può provocare a lungo termine effetti negativi per
+031l'ambiente.
+011R 58 	     NL
+021Kan in het milieu op lange termijn schadelijke
+031effecten veroorzaken.
+011R 58 	     P
+021Pode causar efeitos nefastos a longo prazo no
+031ambiente.
+011R 59 	     D
+021Gefährlich für die Ozonschicht.
+011R 59 	     DK
+021Farlig for ozonlaget.
+011R 59 	     E
+021Peligroso para la capa de ozono.
+011R 59 	     F
+021Dangereux pour la couche d'ozone.
+011R 59 	     GB
+021Dangerous for the ozone layer.
+011R 59 	     GR
+021E█ικ¬Ð╚þÐ┌ ┼ιη τη  τι─ρ╚η τ┌þ ό╩┌Ðτ┌┬.
+011R 59 	     I
+021Pericoloso per lo strato di ozono.
+011R 59 	     NL
+021Gevaarlijk voor de ozonlaag.
+011R 59 	     P
+021Perigoso para a camada de ozónio.
+011R 6		     D
+021Mit und ohne Luft explosionsfähig.
+011R 6		     DK
+021Eksplosiv ved og uden kontakt med luft.
+011R 6		     E
+021Peligro de explosión, en contacto o sin contacto
+031con el aire.
+011R 6		     F
+021Danger d'explosion en contact ou sans contact
+031avec l'air.
+011R 6		     GB
+021Explosive with or without contact with air.
+011R 6		     GR
+021Eκρηκτικό  ε ε█η¶η η ¯­ρ¬┬ ε█η¶η ðε τ┌Ð ηƒρη.
+011R 6		     I
+021Esplosivo a contatto o senza contatto con l'aria.
+011R 6		     NL
+021Ontplofbaar met en zonder lucht.
+011R 6		     P
+021Perigo de explosão com ou sem contacto com o ar.
+011R 60 	     D
+021Kann die Fortpflanzungsfähigkeit beeinträchtigen.
+011R 60 	     DK
+021Kan skade forplantningsevnen.
+011R 60 	     E
+021Puede perjudicar la fertilidad.
+011R 60 	     F
+021Peut altérer la fertilité.
+011R 60 	     GB
+021May impair fertility.
+011R 60 	     GR
+021M█┌ρε¬ Ðη εση ‗εÐ¬ ει τη ┼┌Ðιðότητη.
+011R 60 	     I
+021Può ridurre la fertilità.
+011R 60 	     NL
+021Kan de vruchtbaarheid schaden.
+011R 60 	     P
+021Pode comprometer a fertilidade.
+011R 61 	     D
+021Kann das Kind im Mutterleib schädigen.
+011R 61 	     DK
+021Kan skade barnet under graviditeten.
+011R 61 	     E
+021Riesgo durante el embarazo de efectos adversos
+031para el fet.
+011R 61 	     F
+021Risque pendant la grossesse d'effets néfastes
+031pour l'enfant.
+011R 61 	     GB
+021May cause harm to the unborn child.
+011R 61 	     GR
+021M█┌ρε¬ Ðη ─¤ρ´ει τ┌ ƒð─ρþ┌ κητρ τη ╚ιρρκειη τη┬
+031κªη η┬.
+011R 61 	     I
+021Può danneggiare i bambini non ancora nati.
+011R 61 	     NL
+021Kan het ongeboren kind schaden.
+011R 61 	     P
+021Risco durante a gravidez com efeitos adversos na
+031descendência.
+011R 62 	     D
+021Kann möglicherweise die Fortpflanzungsfähigkeit
+031beeinträchtigen.
+011R 62 	     DK
+021Mulighed for skade på forplantningsevnen.
+011R 62 	     E
+021Posible riesgo de perjudicar la fertilidad.
+011R 62 	     F
+021Risque possible d'altération de la fertilité.
+011R 62 	     GB
+021Possible risk of impaired fertility.
+011R 62 	     GR
+021╣ι‗ηÐό┬ κ¬Ð╚þÐ┌┬ ┼ιη εση ‗ƒÐη η τη┬ ┼┌Ðιðότητη┬.
+011R 62 	     I
+021Possibile rischio di ridotta fertilità.
+011R 62 	     NL
+021Mogelijk gevaar voor verminderde vruchtbaarheid.
+011R 62 	     P
+021Possíveis riscos de comprometer a fertilidade.
+011R 63 	     D
+021Kann das Kind im Mutterleib möglicherweise
+031schädigen.
+011R 63 	     DK
+021Mulighed for skade på barnet under graviditeten.
+011R 63 	     E
+021Posible riesgo durante el embarazo de efectos
+031adversos para el feto.
+011R 63 	     F
+021Risque possible pendant la grossesse d'effets
+031néfastes pour l'enfant.
+011R 63 	     GB
+021Possible risk of harm to the unborn child.
+011R 63 	     GR
+021╣ι‗ηÐό┬ κ¬Ð╚þÐ┌┬ ╚þ ðεÐ×Ð ε█ι╚ρρ ε­Ð  τ┌ ƒð─ρþ┌
+031κητρ τη ╚ιρρ κειη τη┬ κªη η┬.
+011R 63 	     I
+021Possibile rischio di danni ai bambini non ancora
+031nati.
+011R 63 	     NL
+021Mogelijk gevaar voor beschadiging van het
+031ongeboren kind.
+011R 63 	     P
+021Possíveis riscos durante a gravidez de efeitos
+031indesejáveis na descendência.
+011R 64 	     D
+021Kann Säuglinge über die Muttermilch schädigen.
+011R 64 	     DK
+021Kan skade børn i ammeperioden.
+011R 64 	     E
+021Puede perjudicar a los niños alimentados con
+031leche materna.
+011R 64 	     F
+021Risque possible pour les bébés nourris au lait
+031maternel.
+011R 64 	     GB
+021May cause harm to breastfed babies.
+011R 64 	     GR
+021M█┌ρε¬ Ðη ─¤ρ´ει τη ─ρƒ¶η █┌þ τρƒ¶┌Ðτηι ðε ðητρικό
+031┼ρ¤η.
+011R 64 	     I
+021Possibile rischio per i bambini allattati al seno.
+011R 64 	     NL
+021Kan schadelijk zijn via de borstvoeding.
+011R 64 	     P
+021Pode causar danos nas crianças alimentadas com
+031leite materno.
+011R 65 	     D
+021Gesundheitsschädlich, kann beim Verschlucken Lungenschäden
+031verursachen.
+011R 7		     D
+021Kann Brand verursachen.
+011R 7		     DK
+021Kan foråsage brand.
+011R 7		     E
+021Puede provocar incendios.
+011R 7		     F
+021Peut provoquer un incendie.
+011R 7		     GB
+021May cause fire.
+011R 7		     GR
+021M█┌ρε¬ Ðη █ρ┌κη¤ƒ ει █þρκη┼ιρ.
+011R 7		     I
+021Può provocare un incendio.
+011R 7		     NL
+021Kan brand veroorzaken.
+011R 7		     P
+021Pode provocar incêndio.
+011R 8		     D
+021Feuergefahr bei Berührung mit brennbaren Stoffen.
+011R 8		     DK
+021Brandfarlig ved kontakt med brændbare stoffer.
+011R 8		     E
+021Peligro de fuego en contacto con materias
+031combustibles.
+011R 8		     F
+021Favorise l'inflammation des matières combustibles.
+011R 8		     GB
+021Contact with combustible material may cause fire.
+011R 8		     GR
+021H ε█η¶η ðε κηª ιð┌ þ¤ικό ð█┌ρε¬ Ðη █ρ┌κη¤ƒ ει
+031█þρκη┼ιρ.
+011R 8		     I
+021Può provocare l'accensione di materie combustibili.
+011R 8		     NL
+021Bevordert de ontbranding van brandbare stoffen.
+011R 8		     P
+021Favorece a inflamação de matérias combustíveis.
+011R 9		     D
+021Explosionsgefahr bei Mischung mit brennbaren
+031Stoffen.
+011R 9		     DK
+021Eksplosionsfarlig ved blanding med brændbare
+031stoffer.
+011R 9		     E
+021Peligro de explosión al mezclar con materias
+031combustibles.
+011R 9		     F
+021Peut exploser en mélange avec des matières
+031combustibles.
+011R 9		     GB
+021Explosive when mixed with combustible material.
+011R 9		     GR
+021Eκρηκτικό ότηÐ ηÐηðι¯‗ε¬ ðε κηª ιðη þ¤ικρ.
+011R 9		     I
+021Esplosivo in miscela con materie combustibili.
+011R 9		     NL
+021Ontploffinsgevaar bij menging met brandbare
+031stoffen.
+011R 9		     P
+021Pode explodir quando misturado com matérias
+031combustíveis.

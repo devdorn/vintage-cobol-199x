@@ -1,0 +1,17 @@
+000010*    Datensatz für die Datei D05-ABGANG
+000020*    Element: S05.CBL
+000030
+000040 01  S05-SATZ.
+000050     05 S05-ABGANGS-KENN         PIC X(15).
+000060     05 S05-ARTIKEL-KENN         PIC X(06).
+000070     05 S05-ABGANG               PIC 9(06).
+000080     05 S05-ABGANG-DATUM.
+000090        10 S05-ABGANG-JAHR       PIC 99.
+000100        10 S05-ABGANG-MONAT      PIC 99.
+000110        10 S05-ABGANG-TAG        PIC 99.
+000120     05 S05-REALER-ABGANG        PIC X.
+000130     05 S05-ORT.
+000140        10 S05-REGAL             PIC 9(03).
+000150        10 S05-EBENE             PIC 9(02).
+000160        10 S05-FACH              PIC 9(02).
+000170     05 S05-KUNDE                PIC X(08).

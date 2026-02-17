@@ -1,0 +1,19 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID.    RSATZ.
+       AUTHOR.        B.Dorn.
+       DATE-WRITTEN.  03.11.1998.
+       ENVIRONMENT DIVISION.
+       CONFIGURATION SECTION.
+       SOURCE-COMPUTER. IBM-PC.
+       OBJECT-COMPUTER. IBM-PC.
+       SPECIAL-NAMES.
+           DECIMAL-POINT IS COMMA,
+           CONSOLE IS CRT.
+       INPUT-OUTPUT SECTION.
+       DATA DIVISION.
+       FILE SECTION.
+       WORKING-STORAGE SECTION.
+       PROCEDURE DIVISION.
+       call "command.com"
+           EXIT.
+

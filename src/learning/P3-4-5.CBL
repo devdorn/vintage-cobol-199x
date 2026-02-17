@@ -1,0 +1,18 @@
+000010 IDENTIFICATION DIVISION.
+000020 PROGRAM-ID. P3-4-5.
+000030* Erläuterung: Beispiel zur GO TO-Anweisung
+000040 ENVIRONMENT DIVISION.
+000050 SOURCE-COMPUTER.  IBM-PC.
+000060 OBJECT-COMPUTER.  IBM-PC.
+000070 DATA DIVISION.
+000080*-----------------------------------------------
+000090 PROCEDURE DIVISION.
+000100 ANFANG.
+000110     DISPLAY "Programm P3-4-5".
+000120 ANZEIGE.
+000130     DISPLAY "Programm P3-4-5 läuft ...".
+000140     GO TO ANZEIGE.
+000150     DISPLAY "Programm P3-4-5 läuft immer noch!?!".
+000160 ENDE.
+000170     STOP RUN.
+000180*-----------------------------------------------

@@ -1,0 +1,21 @@
+# OS generated files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+
+# Thumbnails
+._*
+
+# Files that might appear in the future
+.history/
+.vscode/
+
+# COBOL specific binary remains (just in case they reappear)
+*.IDY
+*.INT
+*.GNT
+*.OBJ
+*.EXE
+*.LBR

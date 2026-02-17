@@ -1,0 +1,1 @@
+SEL-LIEF.CBL                                                     0000000000 000: * 250 STATUS field LIEFERANTEN-STATUS missing or illegal

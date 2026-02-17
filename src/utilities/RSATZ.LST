@@ -1,0 +1,168 @@
+* Micro Focus Personal COBOL v2.0.02 L2.0 revision 002 09-Nov-98 15:56 Page   1
+*                                      RSATZ.CBL
+* Options: WB ERRQ EDITOR(MF) LIST() ANIM ENSUITE(2) CONFIRM
+     1 IDENTIFICATION DIVISION.
+     2 PROGRAM-ID.    RSATZ.
+     3 AUTHOR.        B.Dorn.
+     4 DATE-WRITTEN.  03.11.1998.
+     5 ENVIRONMENT DIVISION.
+     6 CONFIGURATION SECTION.
+     7 SOURCE-COMPUTER. IBM-PC.
+     8 OBJECT-COMPUTER. IBM-PC.
+     9 SPECIAL-NAMES.
+    10     DECIMAL-POINT IS COMMA.
+    11 INPUT-OUTPUT SECTION.
+    12 FILE-CONTROL.
+    13     SELECT       EINGABE ASSIGN TO "r.txt",
+    14                  ORGANIZATION IS LINE SEQUENTIAL.
+    15
+    16     SELECT       AUSGABE ASSIGN TO "rsatz1.TXT",
+    17                  ORGANIZATION IS LINE SEQUENTIAL.
+    18*----------------------------------------------------
+    19 DATA DIVISION.
+    20 FILE SECTION.
+    21 FD EINGABE.
+    22 01  E-SATZ1.
+    23     05   E-ZNR1       PIC X(3).
+    24        88   E-ZNRX1   VALUE "011".
+    25     05   E-BEZ1       PIC X(18).
+    26     05   E-LKZ1       PIC X(3).
+    27
+    28 01  E-SATZ2.
+    29     05 E-ZNR2         PIC X(3).
+    30        88   E-ZNRX2   VALUE "021".
+    31     05   E-BEZ2       PIC X(51).
+    32
+    33 01  E-SATZ3.
+    34     05 E-ZNR3         PIC X(3).
+    35        88   E-ZNRX3   VALUE "031".
+    36     05   E-BEZ3       PIC X(51).
+    37
+    38 01  E-SATZ4.
+    39     05 E-ZNR4         PIC X(3).
+    40        88   E-ZNRX4   VALUE "041".
+    41     05   E-BEZ4       PIC X(51).
+    42
+    43
+    44 FD AUSGABE.
+    45 01  A-SATZ.
+    46     05   A-ZNR        PIC X(3).
+    47     05   FILLER       PIC X(2).
+    48     05   A-BEZ1       PIC X(20).
+    49     05   A-LKZ        PIC X(3).
+    50     05   A-BEZ2       PIC X(51).
+    51     05   A-BEZ3       PIC X(51).
+    52     05   A-BEZ4       PIC X(51).
+    53
+    54 01  A-PROT.
+    55     05   TEXT1        PIC X(11).
+    56     05   A-SUM1       PIC 9(5).
+    57     05   TEXT2        PIC X(11).
+* Micro Focus Personal COBOL v2.0.02 L2.0 revision 002 09-Nov-98 15:56 Page   2
+*                                      RSATZ.CBL
+    58     05   A-SUM2       PIC 9(5).
+    59     05   TEXT3        PIC X(11).
+    60     05   A-SUM3       PIC 9(5).
+    61     05   TEXT4        PIC X(11).
+    62     05   A-SUM4       PIC 9(5).
+    63*----------------------------------------------------
+    64 WORKING-STORAGE SECTION.
+    65 01  SCHALTER         PIC 9 VALUE 0.
+    66 88  DATEI-ENDE       VALUE 1.
+    67 01  ZÄHLER1          PIC 9(5) VALUE 0.
+    68 01  ZÄHLER2          PIC 9(5) VALUE 0.
+    69 01  ZÄHLER3          PIC 9(5) VALUE 0.
+    70 01  ZÄHLER4          PIC 9(5) VALUE 0.
+    71*---------------------------------------------------
+    72 PROCEDURE DIVISION.
+    73 PROGRAMM-STEUERUNG SECTION.
+    74 PR-1000.
+    75     PERFORM VORLAUF.
+    76     PERFORM VERARBEITUNG UNTIL DATEI-ENDE.
+    77     PERFORM NACHLAUF.
+    78 PR-9999.
+    79     STOP RUN.
+    80*---------------------------------------------------
+    81 VORLAUF SECTION.
+    82 VOR-1000.
+    83     OPEN INPUT EINGABE,
+    84          OUTPUT AUSGABE.
+    85     MOVE ZEROS TO ZÄHLER1 ZÄHLER2 ZÄHLER3 ZÄHLER4.
+    86     PERFORM LESEN.
+    87 VOR-9999.
+    88     EXIT.
+    89*---------------------------------------------------
+    90 VERARBEITUNG SECTION.
+    91 VER-1000.
+    92
+    93         IF E-ZNR1 = "011" THEN PERFORM 011.
+    94         IF E-ZNR2 = "021" THEN PERFORM 021.
+    95         IF E-ZNR3 = "031" THEN PERFORM 031.
+    96         IF E-ZNR4 = "041" THEN PERFORM 041.
+    97         WRITE A-SATZ.
+    98         IF DATEI-ENDE
+    99         Stop run.
+   100 VER-9999.
+   101     EXIT.
+   102
+   103 011 SECTION.
+   104 011-1000.
+   105     ADD 1 TO ZÄHLER1
+   106     MOVE E-ZNR1 TO A-ZNR
+   107     MOVE E-BEZ1 TO A-BEZ1
+   108     MOVE E-LKZ1 TO A-LKZ
+   109     PERFORM LESEN.
+   110 011-9999.
+   111     EXIT.
+   112
+   113 021 SECTION.
+   114 021-1000.
+   115     ADD 1 TO ZÄHLER2
+* Micro Focus Personal COBOL v2.0.02 L2.0 revision 002 09-Nov-98 15:56 Page   3
+*                                      RSATZ.CBL
+   116     MOVE E-BEZ2 TO A-BEZ2
+   117     MOVE SPACES TO E-BEZ2
+   118     PERFORM LESEN.
+   119 021-9999.
+   120     EXIT.
+   121
+   122 031 SECTION.
+   123 031-1000.
+   124     ADD 1 TO ZÄHLER3
+   125     MOVE E-BEZ3 TO A-BEZ3
+   126     MOVE SPACES TO E-BEZ3
+   127     PERFORM LESEN.
+   128 031-9999.
+   129     EXIT.
+   130
+   131 041 SECTION.
+   132 041-1000.
+   133     ADD 1 TO ZÄHLER4
+   134     MOVE E-BEZ4 TO A-BEZ4
+   135     MOVE SPACES TO E-BEZ4
+   136     PERFORM LESEN.
+   137 041-9999.
+   138     EXIT.
+   139
+   140*---------------------------------------------------
+   141 LESEN SECTION.
+   142 LES-1000.
+   143     READ EINGABE AT END MOVE 1 TO SCHALTER.
+   144 LES-9999.
+   145     EXIT.
+   146*---------------------------------------------------
+   147 NACHLAUF SECTION.
+   148 NAC-1000.
+   149     MOVE SPACE TO A-SATZ.
+   150     MOVE  ZÄHLER1 TO A-SUM1
+   151     MOVE  ZÄHLER2 TO A-SUM2
+   152     MOVE  ZÄHLER3 TO A-SUM3
+   153     MOVE  ZÄHLER4 TO A-SUM4
+   154     WRITE A-SATZ.
+   155     CLOSE EINGABE, AUSGABE.
+   156 NAC-9999.
+   157     EXIT.
+* Micro Focus Personal COBOL v2.0.02 L2.0 revision 002
+*
+* Total Messages:     0
+* Data:        1196     Code:         580     Dictionary:        2963
